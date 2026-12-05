@@ -1,0 +1,137 @@
+{
+  "protocol": {
+    "attempts": 16,
+    "completed_attempts": 16,
+    "posebusters": "0.6.5 mol configuration, saved coordinates unchanged; disconnected graphs fail the official connectivity check and skip remaining checks; missing attempts and missing/invalid SDF count as failure",
+    "evaluator_sha256": "2af93d7334d6960df56908421a72594a03213ff3905e7e04ea6e5b42317959b7",
+    "scope": "Molecule validity and geometry; receptor-aware checks and affinity are separate"
+  },
+  "missing_attempts": 0,
+  "valid_connected": 0,
+  "raw_posebusters_pass": 0,
+  "joint_chemistry_and_geometry_pass": 0,
+  "unique_connected_smiles": 0,
+  "internal_diversity": null,
+  "per_attempt": [
+    {
+      "attempt": 0,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/000_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 1,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/001_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 2,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/002_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 3,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/003_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 4,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/004_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 5,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/005_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 6,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/006_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 7,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "posebusters_checks": {
+        "all_atoms_connected": false
+      },
+      "posebusters_skipped": "Remaining checks skipped after PoseBusters connectivity failure",
+      "sdf_sha256": "adde199fe29bc5ad983d0a363039375fbf6b630ebf280f5bcfa0d72d100c4e5e",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 8,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/008_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 9,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/009_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 10,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/010_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 11,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/011_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 12,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/012_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 13,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/013_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 14,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "error": "[Errno 2] No such file or directory: 'evaluation/protein_to_ligand/014_ligand.sdf'",
+      "joint_chemistry_and_geometry_pass": false
+    },
+    {
+      "attempt": 15,
+      "valid_connected": false,
+      "posebusters_molecule_pass": false,
+      "posebusters_checks": {
+        "all_atoms_connected": false
+      },
+      "posebusters_skipped": "Remaining checks skipped after PoseBusters connectivity failure",
+      "sdf_sha256": "f66990e1f3d0b045a86cc01e91cd8c33a9ef285b9d1876574baf78c76bbf7682",
+      "joint_chemistry_and_geometry_pass": false
+    }
+  ]
+}

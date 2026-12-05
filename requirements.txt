@@ -1,0 +1,16 @@
+torch>=2.6,<3
+numpy>=1.26,<2
+biopython>=1.84,<2
+rdkit==2025.9.3
+requests>=2.32,<3
+python-dotenv>=1,<2
+pytest>=8,<10
+scipy>=1.15,<2
+posebusters==0.6.5
+transformers==4.57.3
+sentencepiece>=0.2,<0.3
+accelerate>=1,<2
+Pillow>=10,<13
+tmtools==0.3.0
+pydssp==0.9.1
+matplotlib>=3.9,<4

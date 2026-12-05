@@ -1,0 +1,7 @@
+{
+  "url": "https://deepchemdata.s3.us-west-1.amazonaws.com/datasets/qm9.tar.gz",
+  "archive_sha256": "4d32ce07954556ea0ccce6a86f153433951907893797207886efd8c78d698acd",
+  "source_paper": "https://www.nature.com/articles/sdata201422",
+  "geometry": "Computed DFT, B3LYP/6-31G(2df,p)",
+  "source_loader": "https://github.com/deepchem/deepchem/blob/master/deepchem/molnet/load_function/qm9_datasets.py"
+}

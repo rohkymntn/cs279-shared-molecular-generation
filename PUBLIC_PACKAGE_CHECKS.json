@@ -1,0 +1,9 @@
+{
+  "scope": "Requested CS279 research model, training/sampling entry points, public upstream dependencies, scientific results, report and Overleaf sources",
+  "excluded_operational_files": 252,
+  "metadata_files_with_absolute_paths_replaced": 10,
+  "credential_and_private_path_scan": "passed, including nested download archives",
+  "author_email": "Only rohk@stanford.edu, explicitly supplied by the user for this report",
+  "third_party_licenses": "retained",
+  "internal_operational_history": "excluded from the reachable Git history"
+}

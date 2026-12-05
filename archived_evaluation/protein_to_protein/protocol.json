@@ -1,0 +1,133 @@
+{
+  "args": {
+    "checkpoint": "weights.pt",
+    "data": "data/multimodal_qm9",
+    "out": "evaluation/protein_to_protein",
+    "task": "protein_to_protein",
+    "split": "val",
+    "record": null,
+    "count": 16,
+    "steps": 500,
+    "temperature": 0.1,
+    "sequence_noise": 20.0,
+    "bond_noise": 20.0,
+    "seed": 4000,
+    "context_seed": 1729,
+    "batch_size": 4,
+    "protein_length": 96,
+    "max_tokens": 256,
+    "device": "cuda",
+    "weights": "ema_adapters",
+    "empty_text": false
+  },
+  "checkpoint_step": 3100,
+  "checkpoint_sha256": "4bbfbc4bd33c686f74be4f5ee7efea6c122ef3550715d59024b651ad43fb6fe6",
+  "model": {
+    "source": "Released Multiflow, Zenodo 10714631",
+    "checkpoint_sha256": "35097cb28db21265618e0eb32a04ceaac3010af64af2cf0e51af43fde887f971",
+    "upstream_revision": "6278899970523bad29953047e7a42b32a41dc813",
+    "parameters": 25335852,
+    "trainable_parameters": 25335852,
+    "atom_distance_features": "Per-block continuous fine/coarse radial features, 0-6 and 0-30 Angstroms",
+    "protein_backbone_frozen": false,
+    "atom_endpoint_updates": true,
+    "chain_aware_pairs": true,
+    "state": "Adapting the shared pretrained spatial transformer",
+    "new_adapter_parameters": [
+      "chain_pair"
+    ],
+    "batch_schedule": {
+      "schedule": "Homogeneous kind/length groups sampled by task probability; records uniform within each kind",
+      "complete_protein_only": true,
+      "protein_kind_weight": 0.25,
+      "excluded_protein_records": 18663,
+      "weighting": "One optimizer update per selected group. Per-task losses retain their definitions; mixed-batch and homogeneous-batch objectives have different effective task weights.",
+      "groups": [
+        {
+          "kind": "ligand",
+          "max_length_bucket": 192,
+          "records": 103467,
+          "batch_size": 64,
+          "step_probability": 0.25
+        },
+        {
+          "kind": "pl",
+          "max_length_bucket": 192,
+          "records": 475,
+          "batch_size": 8,
+          "step_probability": 0.25
+        },
+        {
+          "kind": "ppi",
+          "max_length_bucket": 192,
+          "records": 1891,
+          "batch_size": 8,
+          "step_probability": 0.25
+        },
+        {
+          "kind": "protein",
+          "max_length_bucket": 128,
+          "records": 1955,
+          "batch_size": 8,
+          "step_probability": 0.18015112421673424
+        },
+        {
+          "kind": "protein",
+          "max_length_bucket": 192,
+          "records": 758,
+          "batch_size": 8,
+          "step_probability": 0.06984887578326576
+        }
+      ]
+    },
+    "arguments": {
+      "data": "data/multimodal_qm9",
+      "out": "training",
+      "device": "cuda",
+      "steps": 6000,
+      "max_seconds": 1800.0,
+      "seed": 20261118,
+      "lr": 0.00015,
+      "batch_size": 8,
+      "ligand_batch_size": 64,
+      "max_tokens": 192,
+      "workers": 2,
+      "protein_weight": 0.25,
+      "teacher_weight": 20.0,
+      "teacher_scope": "unconditional",
+      "protein_geometry_weight": 1.0,
+      "context_clash_weight": 1.0,
+      "record": null,
+      "resume_adapters": "initial_weights.pt",
+      "initialize_radial": true,
+      "atom_endpoint_updates": true,
+      "chain_aware_pairs": true,
+      "train_backbone": true,
+      "backbone_lr_scale": 0.1
+    },
+    "objective": "Joint flow matching with pretrained protein teacher preservation",
+    "precision": "float32",
+    "initialization_sha256": "a7fdc98ff8a6a3494b430fe6c27ae259ab29195a940e2f02c23ecb8ce7f14cf2",
+    "source_sha256": {
+      "experiments/shared_multiflow.py": "6ec7963afbf001685bffd912c2faf2aa89dcba72bd068594406463c55b0673d9",
+      "experiments/shared_flow.py": "c6b47eaf59e2d0c21a9c2d1335391ce320a17de3012049bae3e8252ac81248f6",
+      "experiments/__init__.py": "923493b8650eb242de0ca860d8acee4d1aa9c0f8cca55bdc231fcca58101137f",
+      "experiments/shared_sample.py": "23eaf1606caa21d4a614f2a0ddf3031bfa828073efaebd84d6172c2fb84c4740",
+      "scripts/train_pretrained_shared.py": "559723cdf83ee094892afe0001da38734734cbf23baa19536f906c85ba26fa09"
+    },
+    "dataset_sha256": {
+      "split_exclusions.json": "3aaa01e03c7d390edd1954f4044c23ed568d2193e734195f4569fd1030375e48",
+      "extension_audit.json": "f50d0447781be7b0b90229407e35bdf918db183bc2fe4edff13a0a582bcf9828",
+      "qm9_source.json": "2f6e366420f15ccda1c8325d687d21141b51764e8b4581ab6558369cf35d2e3d",
+      "complex_manifest.json": "84e0a370860049de0e21bbe117b7d6580fb7014dad8ea252f08e9aa0087ed786",
+      "cath_manifest.json": "78bdcd6b58e290391be9d484fab96b37f3976df5fab12b28e097c714cd9864f3",
+      "ligand_manifest.json": "83799ac14b9556e78a2ed2fd596a8b1c4213a11dbc0c0ca2bdb084b2faef3877",
+      "text_encoder.json": "8fd6b2a9924272bb9f46404d276e884c03b2f33c5285fd08ebf53a2fd00216f2",
+      "qm9_preparation_report.json": "3aa976350bc7f4053bba6a17cc3e39dd8643bffd6c1c099eb0caaaa8bc18634e"
+    }
+  },
+  "protein_output": "Jointly generated sequence and raw backbone",
+  "coordinate_processing": "Native model decoder, without geometry relaxation",
+  "completed": true,
+  "completed_attempts": 16
+}

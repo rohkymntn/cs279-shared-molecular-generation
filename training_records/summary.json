@@ -1,0 +1,12 @@
+{
+  "steps": 3100,
+  "seconds": 1803.250868218,
+  "tasks_seen": {
+    "ligand_free": 48768,
+    "protein_completion": 1426,
+    "protein_free": 4630,
+    "ligand_to_protein": 3183,
+    "protein_to_ligand": 3153,
+    "protein_to_protein": 6312
+  }
+}

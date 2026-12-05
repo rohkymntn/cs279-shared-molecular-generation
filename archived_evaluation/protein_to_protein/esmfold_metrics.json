@@ -1,0 +1,208 @@
+{
+  "protocol": {
+    "model": "facebook/esmfold_v1",
+    "revision": "75a3841ee059df2bf4d56688166c8fb459ddd97a",
+    "criterion": "scRMSD < 2 A AND mean pLDDT >= 70",
+    "device": "cuda",
+    "esm_precision": "float16",
+    "folding_trunk_precision": "float32",
+    "scope": "Monomer sequence/backbone self-consistency; binder affinity is not measured",
+    "attempts": 16,
+    "generated_sequences": 16,
+    "missing_sequences_count_as_failure": true,
+    "limit": null,
+    "sequence_source": "Model-generated sequence; no inverse-folding redesign",
+    "native_structure_control": false,
+    "scTM": "TM-align, normalized by generated sequence length",
+    "tmtools_version": "0.3.0"
+  },
+  "threshold_counts": {
+    "attempts": 16,
+    "completed_refolds": 16,
+    "scRMSD_under_2A": 4,
+    "scTM_at_least_0_5": 14,
+    "pLDDT_at_least_70": 10,
+    "scRMSD_under_2A_and_pLDDT_at_least_70": 4
+  },
+  "missing_sequences": 0,
+  "successes": 4,
+  "joint_geometry_and_refolding_successes": 4,
+  "per_attempt": [
+    {
+      "attempt": 0,
+      "reference": "ppi_7DP2_0_1",
+      "success": false,
+      "scRMSD_A": 9.938290269551052,
+      "scTM": 0.5388038521887207,
+      "mean_pLDDT": 83.5711658000946,
+      "raw_sha256": "13258ae5535d6975bec1603ca5d38b0da6bce2201845e62513bb8c4e8f88e530",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 1,
+      "reference": "ppi_8I82_0_1",
+      "success": true,
+      "scRMSD_A": 0.8791364910124928,
+      "scTM": 0.9454993926429407,
+      "mean_pLDDT": 91.41749739646912,
+      "raw_sha256": "9b421899fa51447eed55e62d8d1896bfba48ba5f68ff6b6b7255653ef3dc687e",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 2,
+      "reference": "ppi_2WJU_0_1",
+      "success": true,
+      "scRMSD_A": 1.2157803372444924,
+      "scTM": 0.9111109613719118,
+      "mean_pLDDT": 85.3791892528534,
+      "raw_sha256": "77814f49a67095f6942f0eaf05524be48433d6e8faa9865745c715874d6aa0cd",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 3,
+      "reference": "ppi_3EQ5_0_1",
+      "success": false,
+      "scRMSD_A": 3.252455331036093,
+      "scTM": 0.7167200664737315,
+      "mean_pLDDT": 92.69845485687256,
+      "raw_sha256": "c581e921fce727125b6eea63657aa69d21a2ad36b7fbe68be48af3a08ca14384",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 4,
+      "reference": "ppi_1SB2_0_1",
+      "success": true,
+      "scRMSD_A": 1.8276466651488126,
+      "scTM": 0.8560889742671699,
+      "mean_pLDDT": 86.51232719421387,
+      "raw_sha256": "7edd3eb341bb5116cbbdd3e2ef12615d27c73fd88ee06e610de63c922412fc38",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 5,
+      "reference": "ppi_5ENR_0_3",
+      "success": false,
+      "scRMSD_A": 8.711047702362253,
+      "scTM": 0.5814621049029317,
+      "mean_pLDDT": 72.75084853172302,
+      "raw_sha256": "39a5f8989436174a937dce9d609295f3078fd8e137532c76b12ba0fb630f68df",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 6,
+      "reference": "ppi_9BHP_0_1",
+      "success": false,
+      "scRMSD_A": 2.4147732382679896,
+      "scTM": 0.8132232826685959,
+      "mean_pLDDT": 65.36509990692139,
+      "raw_sha256": "8d70d48c1eb583a7f0f3f9e54a6574e51ace197dfe2ccf8cac06578ca9d83ef9",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 7,
+      "reference": "ppi_6PEJ_0_1",
+      "success": false,
+      "scRMSD_A": 15.443271097678785,
+      "scTM": 0.4337135974262046,
+      "mean_pLDDT": 62.77379393577576,
+      "raw_sha256": "984f4e387e3e6425271610730016b930fd66fb25483399e0a95adc4b7dfab9bb",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 8,
+      "reference": "ppi_3ALU_0_1",
+      "success": false,
+      "scRMSD_A": 2.2478249815203064,
+      "scTM": 0.8356778377338602,
+      "mean_pLDDT": 85.29553413391113,
+      "raw_sha256": "be7cd24b9521527722b75223dd52637cb81627c809b2062cf009b9b5ccc48cba",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 9,
+      "reference": "ppi_6ZMC_0_1",
+      "success": false,
+      "scRMSD_A": 10.610342158706299,
+      "scTM": 0.7327139456605357,
+      "mean_pLDDT": 80.71627616882324,
+      "raw_sha256": "c3c371db37f26fe1cf9d5e13f937d5f45207a15cd17e23cca12d48e8b5df2d49",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 10,
+      "reference": "ppi_7BBN_1_2",
+      "success": false,
+      "scRMSD_A": 12.404152832865446,
+      "scTM": 0.43052323232272177,
+      "mean_pLDDT": 53.7264883518219,
+      "raw_sha256": "97b8dd1d77a175f09fe711abadecc966105ab1cfbde774127d73779708c1f689",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 11,
+      "reference": "ppi_4TZG_1_3",
+      "success": true,
+      "scRMSD_A": 1.2041992803660244,
+      "scTM": 0.9084725479908246,
+      "mean_pLDDT": 89.76149559020996,
+      "raw_sha256": "d5d5d96fc62150e0e1c0a19bdd051027f08cd232729afbde1bf695ca43a4a07a",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 12,
+      "reference": "ppi_2PYS_0_1",
+      "success": false,
+      "scRMSD_A": 3.7820267781516197,
+      "scTM": 0.6156508545392562,
+      "mean_pLDDT": 55.47109246253967,
+      "raw_sha256": "eba64a2625e53cde7b544ff9b4c7cb2715dda8924725c4149c23893d02512e15",
+      "raw_backbone_valid": false,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 13,
+      "reference": "ppi_1IND_0_1",
+      "success": false,
+      "scRMSD_A": 4.542897156325628,
+      "scTM": 0.5755661655728485,
+      "mean_pLDDT": 64.94642496109009,
+      "raw_sha256": "c9f723734a3c4d895d688268f40137c5052d5ad51e0767fb9c8e13ba04168700",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 14,
+      "reference": "ppi_7BGP_0_1",
+      "success": false,
+      "scRMSD_A": 3.4661060331420828,
+      "scTM": 0.7465851166399645,
+      "mean_pLDDT": 87.08113431930542,
+      "raw_sha256": "faaa2ccfb551193082be1382bb06f3d0f5221958c4d3ed631e7f111e9ced729f",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 15,
+      "reference": "ppi_2PJ1_0_1",
+      "success": false,
+      "scRMSD_A": 5.547781955988877,
+      "scTM": 0.6325888637817954,
+      "mean_pLDDT": 60.751283168792725,
+      "raw_sha256": "5036bc49d9a33704df9f2d6beda625fd58a09c488bb1a651273adcea955f529f",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+[
+  {
+    "attempt": 0,
+    "seed": 4000,
+    "reference": "pl_7QTY_FAD_0",
+    "source_group": "7QTY",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: X-RAY STRUCTURE OF FAD DOMAIN OF NQRF OF KLEBSIELLA PNEUMONIAE",
+    "context_unchanged": true,
+    "sequence": "SPLLLLVLGLVLLLLGLLLLLLGAGNPLLLALGALLLAAGLALLARALAALTGAAGAALAAAVAAAAAAVLAALAAPLLAAAAAAAAAAAAAAAAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.525999903678894,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3154758214950562,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 17.248716354370117,
+    "interface": {
+      "minimum_distance_A": 0.2905542254447937,
+      "atom_pairs_under_1_5A": 9,
+      "atom_pairs_under_5A": 305
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 1,
+    "seed": 4000,
+    "reference": "pl_4RZJ_NAG_0",
+    "source_group": "4RZJ",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: STRUCTURE OF THE COMPLEX OF TYPE 1 RIBOSOME INACTIVATING PROTEIN FROM MOMORDICA BALSAMINA WITH N-ACETYLGLUCOSAMINE AT 1.98 ANGSTROM RESOLUTION USING CRYSTALS GROWN IN DIFFERENT CONDITIONS",
+    "context_unchanged": true,
+    "sequence": "SLSEELLEKIEKIRKEIKEPIEIEIEIEVTEDNIEETLETIKKIIESLSPDDKVKIKIKYTGPEEDAEKLKKELEPYAEIEVEKDEELKKKLEELK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3208991289138794,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 14.76212215423584,
+    "interface": {
+      "minimum_distance_A": 1.5327389240264893,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 131
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 2,
+    "seed": 4000,
+    "reference": "pl_3A5N_ATP_1",
+    "source_group": "3A5N",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF A DICTYOSTELIUM P109A CA2+-ACTIN IN COMPLEX WITH HUMAN GELSOLIN SEGMENT 1",
+    "context_unchanged": true,
+    "sequence": "EEEKKKLEEIRKEIEKKLEEAVKDPSKKEEFKKEVEKELEELKKKVEEEKKKVEEEAKKLPEEEAEKKKKEIEKKEKEIEKELEEAKKEIEEKIEK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.309286117553711,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 18.078350067138672,
+    "interface": {
+      "minimum_distance_A": 1.6771818399429321,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 39
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 3,
+    "seed": 4000,
+    "reference": "pl_5ZAG_94I_0",
+    "source_group": "5ZAG",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: UPA-BB2-94F",
+    "context_unchanged": true,
+    "sequence": "MSEEEKEKKKLLEEAKKIEEELEKKLEEAKKDPSKKEEIEKELLEELEKIFSDPENRKKLEKLYEILKEIVSPEEFEKLKKEEEELKKKIEEKKKE",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3355991840362549,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 15.611814498901367,
+    "interface": {
+      "minimum_distance_A": 3.8291358947753906,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 15
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 4,
+    "seed": 4004,
+    "reference": "pl_7BBN_GDP_0",
+    "source_group": "7BBN",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF AN ANCIENT SEQUENCE-RECONSTRUCTED ELONGATION FACTOR TU (NODE 317)",
+    "context_unchanged": true,
+    "sequence": "SLLEELKKITNGKEITITIEATGEEALKKLKEELEKLKKVIKELKEKGIKINGKIKIILKADVPEEKKPEIEKLIEELEKLAKEAGIDIEIEVIFK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3198063373565674,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.838351249694824,
+    "interface": {
+      "minimum_distance_A": 2.993828058242798,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 70
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 5,
+    "seed": 4004,
+    "reference": "pl_9H0G_SAH_0",
+    "source_group": "9H0G",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF HALIDE METHYLTRANSFERASE FROM DICHOMITUS SQUALENS IN COMPLEX WITH SAH",
+    "context_unchanged": true,
+    "sequence": "APLTPAEAAAAAAAAAAAAAAAAAAALAATSTDPAALAAAARALLAALAAALAALRAAGREAEAAALLADPALQAALAAALAALAAADPALAAALA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.319936990737915,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 14.9658784866333,
+    "interface": {
+      "minimum_distance_A": 1.0556488037109375,
+      "atom_pairs_under_1_5A": 4,
+      "atom_pairs_under_5A": 213
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 6,
+    "seed": 4004,
+    "reference": "pl_6DBK_G5D_0",
+    "source_group": "6DBK",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: TYK2 WITH COMPOUND 8",
+    "context_unchanged": true,
+    "sequence": "SLSPEELAALVAAAVAAAAAAGAARLVLVAVTAADLVDAIEAALAAAAAAAPAAVEARVVVVAGKSPEEAAALVAAALAEAAARGAAVVVLVLSFE",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606143236160278,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3279645442962646,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.203319549560547,
+    "interface": {
+      "minimum_distance_A": 0.7195761799812317,
+      "atom_pairs_under_1_5A": 4,
+      "atom_pairs_under_5A": 352
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 7,
+    "seed": 4004,
+    "reference": "pl_2PYS_MAN_0",
+    "source_group": "2PYS",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF A FIVE SITE MUTATED CYANOVIRIN-N WITH A MANNOSE DIMER BOUND AT 1.8 A RESOLUTION",
+    "context_unchanged": true,
+    "sequence": "SEEEKKLEEIAKELAEEILKIYEENKGKISEEELKKKLLEISKKKLKELGITKEEDIEKLYEKLKEIIKKKVPEKAEEFEKLIEEVKKEIEEELKK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.299094319343567,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.20718002319336,
+    "interface": {
+      "minimum_distance_A": 3.7418711185455322,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 19
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 8,
+    "seed": 4008,
+    "reference": "pl_1Q3E_PCG_1",
+    "source_group": "1Q3E",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: HCN2J 443-645 IN THE PRESENCE OF CGMP",
+    "context_unchanged": true,
+    "sequence": "APTVTTSTSSSTSDGVTITTTTTTTGDTTTITITLKIDVKPGETKTITITYTSTKPSTITLKLEGIKGEVTVTTSTTVSDTSTTTTITITVKLKKE",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3763699531555176,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 15.932085990905762,
+    "interface": {
+      "minimum_distance_A": 0.7163335680961609,
+      "atom_pairs_under_1_5A": 5,
+      "atom_pairs_under_5A": 79
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 9,
+    "seed": 4008,
+    "reference": "pl_2WJU_GSH_0",
+    "source_group": "2WJU",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: GLUTATHIONE TRANSFERASE A2-2 IN COMPLEX WITH GLUTATHIONE",
+    "context_unchanged": true,
+    "sequence": "KEEEEKKKKEEEEKEKKEKEEEIEKEVKELKEELKKKYSEEEFKKIEEKLEKLLEIIKKNPELWEEIKKIIEEIKKNIDDKELIEKKLEELEKKLK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3198398351669312,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 16.143308639526367,
+    "interface": {
+      "minimum_distance_A": 0.5928875803947449,
+      "atom_pairs_under_1_5A": 7,
+      "atom_pairs_under_5A": 115
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 10,
+    "seed": 4008,
+    "reference": "pl_7MS6_ZPV_0",
+    "source_group": "7MS6",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: STRUCTURE OF USP5 ZINC-FINGER UBIQUITIN BINDING DOMAIN CO-CRYSTALLIZED WITH (2-FLUORO-4-((4-PHENYLPIPERIDIN-1-YL)SULFONYL)BENZOYL)GLYCINE",
+    "context_unchanged": true,
+    "sequence": "MTPATVTVTTSTSTEVDPETGTTTTTTTVTVTVDGVTITITVTTTKKKDGTIDITITVTVDDASAAPLVEKLLAEAKAELAAEAAATGVKVTVTVT",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606143236160278,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300001382827759,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3507287502288818,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 15.998327255249023,
+    "interface": {
+      "minimum_distance_A": 0.5079867243766785,
+      "atom_pairs_under_1_5A": 7,
+      "atom_pairs_under_5A": 126
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 11,
+    "seed": 4008,
+    "reference": "pl_4O7Z_5GP_0",
+    "source_group": "4O7Z",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: SAICAR SYNTHETASE (TYPE-2) IN COMPLEX WITH GMP",
+    "context_unchanged": true,
+    "sequence": "MAEEEALLRARLAAAGASPEEIAAALAALEARLATADAAGRAERLRELGALGIDVTETITVPADRAAEAAALRAAYDAVKAETSAPITVTVTVLPA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3267277479171753,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 15.412660598754883,
+    "interface": {
+      "minimum_distance_A": 4.990140914916992,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 1
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 12,
+    "seed": 4012,
+    "reference": "pl_8TG4_9SO_0",
+    "source_group": "8TG4",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: TRNA 2'-PHOSPHOTRANSFERASE (TPT1) FROM AEROPYRUM PERNIX IN COMPLEX WITH ADP-RIBOSE-2\"-PHOSPHATE AND 2'-OH RNA",
+    "context_unchanged": true,
+    "sequence": "KELEEIKKLAEEAEKILEEAKKLPEELKELKLKLLKLAAEKLAEAAEKLAELLKKEAEKLEKEGKEEEAKKLKEEAEKLKEEAKKLVEEAEKILKS",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.316835641860962,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 16.760473251342773,
+    "interface": {
+      "minimum_distance_A": 0.7297428846359253,
+      "atom_pairs_under_1_5A": 6,
+      "atom_pairs_under_5A": 314
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 13,
+    "seed": 4012,
+    "reference": "pl_9KFF_GDP_1",
+    "source_group": "9KFF",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: TRUNCATED FZO1 WITH MODIFIED LB, TRANSITION-LIKE STATE",
+    "context_unchanged": true,
+    "sequence": "MKVTVEPGAVYTAEVPGKGKVTVEFKDGKLILTDPKTKKTTELSEEEIKELEEKYKSIEVKAEEVDGKLKITITITTKDGKKLGESEVDGVKITVK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3644415140151978,
+        "fraction_in_range": 0.9789473684210527
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 14.514627456665039,
+    "interface": {
+      "minimum_distance_A": 5.002528667449951,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 0
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 14,
+    "seed": 4012,
+    "reference": "pl_9BHP_ZNI_0",
+    "source_group": "9BHP",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF KRAS G12C IN A TRANSITION STATE MIMETIC COMPLEX WITH CYPA AND RMC-7977",
+    "context_unchanged": true,
+    "sequence": "AAALAALEARLAALAADPAAAAAAAAAAAAAAAALAAATGGAAGLAAALAAAAAALLAALAAAGVTLTPEDLARLAALSPACAALLAALLAALAAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3236279487609863,
+        "fraction_in_range": 0.9789473684210527
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 15.265588760375977,
+    "interface": {
+      "minimum_distance_A": 0.8458570241928101,
+      "atom_pairs_under_1_5A": 12,
+      "atom_pairs_under_5A": 405
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 15,
+    "seed": 4012,
+    "reference": "pl_5VXE_CER_2",
+    "source_group": "5VXE",
+    "task": "ligand_to_protein",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF XANTHOMONAS CAMPESTRIS OLEA E117A BOUND WITH CERULENIN",
+    "context_unchanged": true,
+    "sequence": "PAAATTSTETIEFPDGGTATITTTTVDGKKIATVKVEGGPEAEEKALEKVAAKGATIIEKDADGTTTTYTVEVDADGKIKSITVTDEKTGKTTVLT",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3431293964385986,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 14.04350757598877,
+    "interface": {
+      "minimum_distance_A": 3.252342462539673,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 31
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  }
+]

@@ -1,0 +1,33 @@
+% NeurIPS 2026 preprint style.
+\documentclass{article}
+\usepackage[preprint]{neurips_2026}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,amsmath,amssymb,booktabs,url,hyperref}
+\hypersetup{hidelinks}
+\usepackage[labelsep=period,font=small]{caption}
+
+% Compact title spacing.
+\makeatletter
+\renewcommand{\@toptitlebar}{\hrule height 4\p@\vskip .12in\vskip -\parskip}
+\renewcommand{\@bottomtitlebar}{\vskip .18in\vskip -\parskip\hrule height 1\p@\vskip .04in}
+\renewcommand{\@maketitle}{%
+  \vbox{\hsize\textwidth\linewidth\hsize\vskip .05in
+    \@toptitlebar\centering{\LARGE\bf\@title\par}\@bottomtitlebar
+    \begin{tabular}[t]{c}\bf\rule{\z@}{14\p@}\@author\end{tabular}
+    \vskip .06in}}
+\makeatother
+
+\input{author}
+\input{captions}
+\title{Shared generation of protein structures and small molecules}
+\author{\ProjectAuthors\\Stanford University\\\texttt{\ProjectEmail}}
+\begin{document}
+\maketitle
+\input{abstract}
+\input{body}
+\begingroup\small
+\bibliographystyle{plainnat}
+\bibliography{references}
+\endgroup
+\end{document}

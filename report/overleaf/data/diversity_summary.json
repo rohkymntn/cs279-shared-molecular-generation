@@ -1,0 +1,38 @@
+{
+  "generated_count": 32,
+  "unique_sequences": 32,
+  "pair_count": 496,
+  "pairwise_identity": {
+    "median": 0.30120015485869145,
+    "min": 0.09701492537313433,
+    "max": 0.4807692307692308
+  },
+  "eligible_project_protein_training_records": 2713,
+  "nearest_by_alignment_score_identity": {
+    "median": 0.33003300330033003,
+    "min": 0.2708333333333333,
+    "max": 0.3904761904761905
+  },
+  "exact_matches_to_project_pool": 0,
+  "alignment": {
+    "mode": "global",
+    "match": 2,
+    "mismatch": -1,
+    "gap_open": -3,
+    "gap_extend": -0.5,
+    "identity": "identical aligned residues divided by total alignment columns, including gaps",
+    "nearest": "Maximum alignment score; first manifest record resolves ties"
+  },
+  "input_sha256": "6d87c59ff0a2a514f16346dbb87740ee1f74331afc8dc3d8076ac9d027d59432",
+  "archived_training_manifest_hash_checks": {
+    "split_exclusions.json": true,
+    "extension_audit.json": true,
+    "qm9_source.json": true,
+    "complex_manifest.json": true,
+    "cath_manifest.json": true,
+    "ligand_manifest.json": true,
+    "text_encoder.json": true,
+    "qm9_preparation_report.json": true
+  },
+  "claim_limit": "Project adaptation protein pool only; excludes the complete released pretraining corpus, complex-chain pools, and structural novelty. Pairwise comparisons are dependent; no confidence intervals or independent-pair tests."
+}

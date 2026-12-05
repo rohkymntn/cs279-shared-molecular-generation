@@ -1,0 +1,39 @@
+{
+  "eligible_training_records": {
+    "protein": 2713,
+    "ppi": 1891,
+    "pl": 475,
+    "ligand": 103467
+  },
+  "caption_examples": {
+    "protein": "Generate a mixed alpha and beta protein. CATH topology 3.30.930.",
+    "ppi": "Design a protein binding partner. Experimental complex context: STRUCTURE OF A PUTATIVE GH97 FROM CELLULOMONAS FIMI",
+    "pl": "Design an interacting protein and ligand system. Experimental complex context: ORF9B HOMODIMER IN COMPLEX WITH FRAGMENT ZINC000004218283",
+    "ligand": "Generate a small molecule with 4 heavy atoms: 3 C, 1 O."
+  },
+  "luciferase_caption_records": [
+    {
+      "id": "pl_8AQ6_NT0_7",
+      "pdb_id": "8AQ6",
+      "kind": "pl",
+      "caption": "Design an interacting protein and ligand system. Experimental complex context: NANOLUC LUCIFERASE WITH BOUND FURIMAMIDE IN SURFACE ALLOSTERIC SITE"
+    },
+    {
+      "id": "ppi_8AQ6_0_1",
+      "pdb_id": "8AQ6",
+      "kind": "ppi",
+      "caption": "Design a protein binding partner. Experimental complex context: NANOLUC LUCIFERASE WITH BOUND FURIMAMIDE IN SURFACE ALLOSTERIC SITE"
+    }
+  ],
+  "manifest_hashes_match_archived_training": {
+    "split_exclusions.json": true,
+    "extension_audit.json": true,
+    "qm9_source.json": true,
+    "complex_manifest.json": true,
+    "cath_manifest.json": true,
+    "ligand_manifest.json": true,
+    "text_encoder.json": true,
+    "qm9_preparation_report.json": true
+  },
+  "provenance": "Counts are record pools, not numbers of distinct experimentally measured functions or distinct structures."
+}

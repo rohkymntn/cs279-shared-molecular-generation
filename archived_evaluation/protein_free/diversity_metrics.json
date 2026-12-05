@@ -1,0 +1,2810 @@
+{
+  "attempts": 32,
+  "unique_sequences": 32,
+  "pairwise_TM_median": 0.3851568051178731,
+  "protocol": "Pairwise TM-align on raw generated C-alpha coordinates; score averaged over the two length normalizations. PyDSSP secondary structure is descriptive. No novelty or functional prompt-adherence claim.",
+  "per_attempt": [
+    {
+      "attempt": 0,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.40.20.",
+      "raw_sha256": "28cb634b97f65f657ee073d04384db737bedad33faf6a47bcaae693fcb4d7063",
+      "assignment": "-HHHHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHH----HHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHH-HHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8645833333333334,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.13541666666666666
+    },
+    {
+      "attempt": 1,
+      "prompt": "Generate a mainly beta-sheet protein. CATH topology 2.40.70.",
+      "raw_sha256": "aca3bcfc841673e24a16500447b22efecc82047f4cc71fde8022b37c0a0baa47",
+      "assignment": "-EEEEEEEEEEEE------EEEEEEEEE--EEEEEEEEE---EEEEEE----EEEEEE--------EEEEEEEEEE----EEEEEEEEEEEEE---",
+      "residues": 96,
+      "helix_fraction": 0.0,
+      "strand_fraction": 0.6770833333333334,
+      "loop_fraction": 0.3229166666666667
+    },
+    {
+      "attempt": 2,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.10.100.",
+      "raw_sha256": "7207456179c9d3a64ca9a988e254e178560d86cb4616f33b4f1bc28afaf4bc6b",
+      "assignment": "-HHHHHHHHHHHHHH----HHHHHHHHHHHHHHH----HHHHHHHHHHHH---HHHHHHHHHHHHH--HHHHHHH----HHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8020833333333334,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.19791666666666666
+    },
+    {
+      "attempt": 3,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.720.",
+      "raw_sha256": "72df2f7e9bc411d52a1efc89bb5d2faad08456180d3ebd9d15449562d192a96d",
+      "assignment": "-HHHHHHHHHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHHH----HHHHHHHHHHHHHHHHHHHHH-HHHHHHHHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8958333333333334,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.10416666666666667
+    },
+    {
+      "attempt": 4,
+      "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.20.1250.",
+      "raw_sha256": "dc6fe2de3a176fd9554818c3bf8297bcb2fbec2c83545095ef95b02d9e393df4",
+      "assignment": "--EEEEEEEEEE-----HHHHHHHHHHHHHHHHHHH-----EEEEEEEEE-----EEEEEEEEE----HHHHHHHHHHHHHHH--EEEEEEEEEE-",
+      "residues": 96,
+      "helix_fraction": 0.3541666666666667,
+      "strand_fraction": 0.3958333333333333,
+      "loop_fraction": 0.25
+    },
+    {
+      "attempt": 5,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.720.",
+      "raw_sha256": "9302bceb7d37c959f4c8d2e0237c6b4d8c489837e72a8afee69134614b15367d",
+      "assignment": "----EEEEEEEEE---EEEEEEEEEEE--EEEEEEEEEEE---EEEEEEEE---EEEEEEEEEEE--EEEEEEEEEEE------EEEEEEEEE---",
+      "residues": 96,
+      "helix_fraction": 0.0,
+      "strand_fraction": 0.7291666666666666,
+      "loop_fraction": 0.2708333333333333
+    },
+    {
+      "attempt": 6,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.720.",
+      "raw_sha256": "26942e4ec21bd6228169c6313f9a08f62e5c73d9df86b3cc10849494f68a6b3a",
+      "assignment": "-HHHHHHHHHHHHHHHHHH---HHHHHHHHHHH----HHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHHH-----HHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8229166666666666,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.17708333333333334
+    },
+    {
+      "attempt": 7,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.40.532.",
+      "raw_sha256": "2012516675e507102dea166667c4d525a28e4633d511ab5cbc48212b98c717d2",
+      "assignment": "-HHHHHHHHHHHHHHH--EEEEHHH----HHHHHHHHHHHHHHH---EEEEEEE--EEEEEEEEE-----EEEEEEE---HHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.5,
+      "strand_fraction": 0.28125,
+      "loop_fraction": 0.21875
+    },
+    {
+      "attempt": 8,
+      "prompt": "Generate a with few regular secondary structures protein. CATH topology 4.10.91.",
+      "raw_sha256": "7e6515fc22d46f6890cc92ab6abf1622407d8f8804d3d702acbcdb632cfd0310",
+      "assignment": "-HHHHHHHHHHHHHHHHH----EEEEEEEEEEE--HHHHHHHHHHHHHHHHHHHHH---EEEEEEEEE--EEEEEEEEEE--EEEEEEEEEEEE--",
+      "residues": 96,
+      "helix_fraction": 0.3958333333333333,
+      "strand_fraction": 0.4375,
+      "loop_fraction": 0.16666666666666666
+    },
+    {
+      "attempt": 9,
+      "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.20.1250.",
+      "raw_sha256": "bd605883b0b0211e93a504d224d192354e7a73811ab5a29473e8ac8629bf3464",
+      "assignment": "-HHHHHHHHHHHHHHHHHH----EEEEEEEEEE--EEEEEEEEEEHHHHHHHHHHHHH----EEEEEEE-----EEEEEEEEE--EEEEEEEEE--",
+      "residues": 96,
+      "helix_fraction": 0.3229166666666667,
+      "strand_fraction": 0.46875,
+      "loop_fraction": 0.20833333333333334
+    },
+    {
+      "attempt": 10,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.90.580.",
+      "raw_sha256": "e3496d5a9ce17b38123a1d1419f1909674ca216b38141172c24c738e763a774a",
+      "assignment": "-HHHHHHHHHHHHHHHHHHHHH----HHHHHHHHHHHHHHHHHHHHHH-----HHHHHHHHHHHHHHHHHHHH-HHHHHHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.875,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.125
+    },
+    {
+      "attempt": 11,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.40.600.",
+      "raw_sha256": "49afd8010003302984f268fdb0e26b14ef1bd4d0d5fd07c0fbda936e64539abc",
+      "assignment": "-HHHHHHHHHHHHHHHHHH-----HHHHHHHHHHHHH--HHHHHHHHHHHHHH----HHHHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8333333333333334,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.16666666666666666
+    },
+    {
+      "attempt": 12,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.10.100.",
+      "raw_sha256": "cc16e4b47ed2b27512452ce2b6edafded5422dd3c9809fd2a3f12538ed5f5e2d",
+      "assignment": "--HHHHHHHHHHHH----HHHHHHHHHHHHHHHHHH----------HHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.7916666666666666,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.20833333333333334
+    },
+    {
+      "attempt": 13,
+      "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.10.3680.",
+      "raw_sha256": "60c140f4ef631a4beda83e6579fc26499c3d1923c1b6b92944690599b100068a",
+      "assignment": "-HHHHHHHHHHHHHHH-----EEEEEEEE--HHHHHHHHHHHHHHHHH----EEEEEEEE---HHHHHHHHHHH-----EEEEE-HHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.5520833333333334,
+      "strand_fraction": 0.21875,
+      "loop_fraction": 0.22916666666666666
+    },
+    {
+      "attempt": 14,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.1120.",
+      "raw_sha256": "7dcd3072a056f7fdfa2fac667b3f6efff21541f9d48de70b9e567eb1af2d9817",
+      "assignment": "-EEEEEEE-HHHHHHHHHHHHHH-----HHHHHHHHHHHHH------EEEEEEEEEE----EEEEEEEEE-----EEEEEEEE-----EEEEEEE-",
+      "residues": 96,
+      "helix_fraction": 0.28125,
+      "strand_fraction": 0.4270833333333333,
+      "loop_fraction": 0.2916666666666667
+    },
+    {
+      "attempt": 15,
+      "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.10.860.",
+      "raw_sha256": "5ddde7e3d0516744dc63aa59b4500fa41d32e269f2a761bb2889124995c435a1",
+      "assignment": "-HHHHHHHHHHH---EEEE--HHHHHHHHHHHH---EEEEE-----HHHHHHHHHHHHHH-----EEEEE----HHHHHHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.6041666666666666,
+      "strand_fraction": 0.14583333333333334,
+      "loop_fraction": 0.25
+    },
+    {
+      "attempt": 16,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.900.",
+      "raw_sha256": "a7c0db7ff6a52a21a2a788f6f6a2cde3391761a3f6b26707386d42823671ba45",
+      "assignment": "---HHHHHHHHHHHHHHHHHHHHHHH-HHHHHHHHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHH-HHHHHHHHHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.90625,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.09375
+    },
+    {
+      "attempt": 17,
+      "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.20.1250.",
+      "raw_sha256": "d350df34fd0ad0796fb56dd0a1a6d5c7076aaf2bf2f586d084a9f7e547ca0718",
+      "assignment": "-HHHHHHHHHHHHHHHHHHHHHHH--HHHHHHHHHHHHHHHHH----HHHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHHHHHHHHH----",
+      "residues": 96,
+      "helix_fraction": 0.8541666666666666,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.14583333333333334
+    },
+    {
+      "attempt": 18,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.60.60.",
+      "raw_sha256": "d95e8ff1d8ca4b5175c9dae417e1f446daa0d7a68a25d8f6dccc795cc4640c64",
+      "assignment": "-HHHHHHHHHHHHHHHHHHHH-----EEEEEEEE---EEEEEEEEE----HHHHHHHHHHHHHHHH---EEEEEEEEEEEE--EEEEEEEEEEEE-",
+      "residues": 96,
+      "helix_fraction": 0.375,
+      "strand_fraction": 0.4270833333333333,
+      "loop_fraction": 0.19791666666666666
+    },
+    {
+      "attempt": 19,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.40.1550.",
+      "raw_sha256": "23b3f730c59eb566d0a7dbfafaa1e04b86baae630e4ebb2ead22ac3b267b8098",
+      "assignment": "-HHHHHHHHHHHHHH------EEEEEE--HHHHHHHHHHHHH-----EEEEEE---HHHHHHHHHHHHHHH---EEEEEEEEE--EEEEEEEEE--",
+      "residues": 96,
+      "helix_fraction": 0.4375,
+      "strand_fraction": 0.3125,
+      "loop_fraction": 0.25
+    },
+    {
+      "attempt": 20,
+      "prompt": "Generate a mainly beta-sheet protein. CATH topology 2.20.170, 1.10.506.",
+      "raw_sha256": "1d09f1848b635750c635de902c7e8bc2a08e0cd3335af7d8930510ba0bf4357f",
+      "assignment": "-HHHHHHHHHHHHHHH-HHHHHHHHHHH------HHHHHHHHH----HHHHHHHHHHHHHHH---HHHHHHHHHHHHHH---HHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8020833333333334,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.19791666666666666
+    },
+    {
+      "attempt": 21,
+      "prompt": "Generate a mainly beta-sheet protein. CATH topology 2.30.160, 2.170.180.",
+      "raw_sha256": "c92ed3fb339014a5dce1fc43cb5b34ee30ae997fe39e14db766368063d2d7021",
+      "assignment": "-HHHHHHHHHHHHHHHHH-----HHHHHHHHHHHHHHHH------HHHHHHHHHHHHHHHHHH----HHHHHHHHHHHHHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8229166666666666,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.17708333333333334
+    },
+    {
+      "attempt": 22,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.40.20.",
+      "raw_sha256": "82c5ddf3469f360b7a2054a7cf71f4a8ccaa150f93fa267e06e4355439e76bc0",
+      "assignment": "-HHHHHHHHHHHHHHHHH------HHHHHHHHHHHHHHHH----HHHHHHHHHHHHHH-HHHHHHHHHHHHHHH----HHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8229166666666666,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.17708333333333334
+    },
+    {
+      "attempt": 23,
+      "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.10.4180.",
+      "raw_sha256": "e67a3e982a24c4c7a5a82cb0edaa92e18a73ff9fcd7b91476afc84f6378da641",
+      "assignment": "-HHHHHHHHHHHHHHHHHHHHHHH----HHHHHHHHHH----HHHHHHHHHHHHHHHHH-HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8854166666666666,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.11458333333333333
+    },
+    {
+      "attempt": 24,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.10.110.",
+      "raw_sha256": "06ec12c2096314912d4a45cbd3827703089b94e303a47f35ec30bca9fe59ab02",
+      "assignment": "--HHHHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHHH------HHHHHHHHHHHHHHHH-HHHHHHHHHH---HHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8333333333333334,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.16666666666666666
+    },
+    {
+      "attempt": 25,
+      "prompt": "Generate a mainly beta-sheet protein. CATH topology 2.40.70.",
+      "raw_sha256": "546125b5e2ed88c734f623f7eff1f45795b4c598a6febf05d17fd11bd96c633c",
+      "assignment": "-HHHHHHHHHHHHHHHHH-HHHHHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHHHH---------",
+      "residues": 96,
+      "helix_fraction": 0.8229166666666666,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.17708333333333334
+    },
+    {
+      "attempt": 26,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.2380.",
+      "raw_sha256": "038beb91aae52bd29a1a3ff89b28334e73b84744ab6840fd9b79f0ccf58ebd9c",
+      "assignment": "----EEEEEE----HHHHHHHHHHHHHHH-HHHHHHHHHHHHH---------EEEEEEEE--EEEEEEEE--HHHHHHHHHHHHHH---EEEEEE-",
+      "residues": 96,
+      "helix_fraction": 0.4375,
+      "strand_fraction": 0.2916666666666667,
+      "loop_fraction": 0.2708333333333333
+    },
+    {
+      "attempt": 27,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.1120.",
+      "raw_sha256": "edbbd7c23c699443ce173315031c5cc5c275dabc526b493863c4a0651a7601d4",
+      "assignment": "-HHHHHHHH----HHHHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHH--HHHHHHHHHHHHHHHHH-----HHHHHHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8333333333333334,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.16666666666666666
+    },
+    {
+      "attempt": 28,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.10.100.",
+      "raw_sha256": "859ab0643697182d8235c5f59db8eb871658d20d14f859f0bcf49ce9225656c8",
+      "assignment": "--EEEEEE--HHHHHHHHHHHH----HHHHHHHHHHEEE-------EEEEEEEE--EEEEEEEE--HHHHHHHHHHHHHHHHHH---EEEEEEEE-",
+      "residues": 96,
+      "helix_fraction": 0.4166666666666667,
+      "strand_fraction": 0.34375,
+      "loop_fraction": 0.23958333333333334
+    },
+    {
+      "attempt": 29,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.60.110.",
+      "raw_sha256": "1c5526b7ec02ba8ca05652c27c534f3297b7b864546da97b36e9c32fda96c9ad",
+      "assignment": "-HHHHHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHHH------HHHHHHHHHHHHHHHHHH----------HHHHHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.78125,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.21875
+    },
+    {
+      "attempt": 30,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.1960.",
+      "raw_sha256": "374e86dd5a8a5ee6c8f40436ce88967198ab9c9472bcc3ea758190a4ce189bc3",
+      "assignment": "-EEEEEE-----HHHHHHHHHHHHHH----EEEEE-------EEEEEE----HHHHHHHHHHHHHHH-HHHHHHHHHHHHHHHHHHHHHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.5833333333333334,
+      "strand_fraction": 0.17708333333333334,
+      "loop_fraction": 0.23958333333333334
+    },
+    {
+      "attempt": 31,
+      "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.20.80.",
+      "raw_sha256": "7d36e3eb21c3cd953daa1bb6f564c836c63ce99285c9650784a71aff96982269",
+      "assignment": "-HHHHHHHHHHHHHHH-----HHHHHHHHHHHHHHH---HHHHHHHHHHHHHHHHHH----HHHHHHHHHHHHHHHHHHHHH-----HHHHHHHH-",
+      "residues": 96,
+      "helix_fraction": 0.8020833333333334,
+      "strand_fraction": 0.0,
+      "loop_fraction": 0.19791666666666666
+    }
+  ],
+  "pairs": [
+    {
+      "attempt_a": 1,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.3080743366432697
+    },
+    {
+      "attempt_a": 2,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.39832612706674825
+    },
+    {
+      "attempt_a": 2,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.3045950627434351
+    },
+    {
+      "attempt_a": 3,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.5481190922167108
+    },
+    {
+      "attempt_a": 3,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.2832967678315604
+    },
+    {
+      "attempt_a": 3,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.37948571785832624
+    },
+    {
+      "attempt_a": 4,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.3697869580334427
+    },
+    {
+      "attempt_a": 4,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.34090998846884374
+    },
+    {
+      "attempt_a": 4,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.37644071654598377
+    },
+    {
+      "attempt_a": 4,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.3923444632560413
+    },
+    {
+      "attempt_a": 5,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.31534154548534415
+    },
+    {
+      "attempt_a": 5,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.4509239099524159
+    },
+    {
+      "attempt_a": 5,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.24383458082069076
+    },
+    {
+      "attempt_a": 5,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.31315386974879134
+    },
+    {
+      "attempt_a": 5,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.4282874722917703
+    },
+    {
+      "attempt_a": 6,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.3709072836512297
+    },
+    {
+      "attempt_a": 6,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.27175448889024517
+    },
+    {
+      "attempt_a": 6,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.3881648042832817
+    },
+    {
+      "attempt_a": 6,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.3301668336341275
+    },
+    {
+      "attempt_a": 6,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.3173289839306747
+    },
+    {
+      "attempt_a": 6,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.27797887497366036
+    },
+    {
+      "attempt_a": 7,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.3101302443346902
+    },
+    {
+      "attempt_a": 7,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.36997904696906775
+    },
+    {
+      "attempt_a": 7,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.4361794793547309
+    },
+    {
+      "attempt_a": 7,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.2925952344476902
+    },
+    {
+      "attempt_a": 7,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.40053174199464264
+    },
+    {
+      "attempt_a": 7,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.30804047951717634
+    },
+    {
+      "attempt_a": 7,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.3175166046958398
+    },
+    {
+      "attempt_a": 8,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.4087904419012612
+    },
+    {
+      "attempt_a": 8,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.4729574788451585
+    },
+    {
+      "attempt_a": 8,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.32709915535862216
+    },
+    {
+      "attempt_a": 8,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.3460688673428098
+    },
+    {
+      "attempt_a": 8,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.38867199478882747
+    },
+    {
+      "attempt_a": 8,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.4885646180664636
+    },
+    {
+      "attempt_a": 8,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.34658790155919555
+    },
+    {
+      "attempt_a": 8,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.38935384742804097
+    },
+    {
+      "attempt_a": 9,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.4081926014983805
+    },
+    {
+      "attempt_a": 9,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.36144367928754967
+    },
+    {
+      "attempt_a": 9,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.33324892586280436
+    },
+    {
+      "attempt_a": 9,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.4256496791688457
+    },
+    {
+      "attempt_a": 9,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.3803748857956532
+    },
+    {
+      "attempt_a": 9,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.47412380332757786
+    },
+    {
+      "attempt_a": 9,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.3399342074872745
+    },
+    {
+      "attempt_a": 9,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.4569189864626411
+    },
+    {
+      "attempt_a": 9,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.36951135774376737
+    },
+    {
+      "attempt_a": 10,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.4309267786147466
+    },
+    {
+      "attempt_a": 10,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.2518675935330484
+    },
+    {
+      "attempt_a": 10,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.39282830240599953
+    },
+    {
+      "attempt_a": 10,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.5162209124322312
+    },
+    {
+      "attempt_a": 10,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.39945944002398887
+    },
+    {
+      "attempt_a": 10,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.28471853213512066
+    },
+    {
+      "attempt_a": 10,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.36680580530148704
+    },
+    {
+      "attempt_a": 10,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.3658684539048948
+    },
+    {
+      "attempt_a": 10,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.32854876459844157
+    },
+    {
+      "attempt_a": 10,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3957114420248291
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.4851211909342996
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.32857925060358756
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.4080369296038553
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.4466604648908256
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.43731294110799884
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.30251232707687675
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.3614379954732443
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.3574142433349674
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.4042966895293533
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3317614249704051
+    },
+    {
+      "attempt_a": 11,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.35806543742460667
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.41556679434990923
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.28718405263316765
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.35863698073464967
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.44484817511966446
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.4388803714387004
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.3203517196138896
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.345182288575584
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.3357179591467314
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.38346187841925133
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3915359213890846
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.47665576746574373
+    },
+    {
+      "attempt_a": 12,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.4790314163679832
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.3683340398177586
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.31684315050059736
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.3579126387949143
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.3573458100038584
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.34451433813996973
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.2950467050445226
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.3127999873531208
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.4046648339632482
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.4396831299128756
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.41791394253986797
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.3193180477188282
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.3721749850759917
+    },
+    {
+      "attempt_a": 13,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.32606092750392923
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.4068962711011712
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.4181694787282375
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.391810959902805
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.37301729419762797
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.33257069192854943
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.4437815817705057
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.396885750879457
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.3972078991295204
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.44914439990356286
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.4892039197589597
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.44448816554373566
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.36062716153090074
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.34024386532406026
+    },
+    {
+      "attempt_a": 14,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.30666055610376913
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.3720800486076305
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.29878356521570465
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.35492794051551635
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.3715510911118569
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.3706787934958311
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.2731736744268986
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.33337710674715987
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.45688725569140903
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.4096839647153348
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3269478823450145
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.3473965006913104
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.3757191574589216
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.38168547853141893
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.4685989914631377
+    },
+    {
+      "attempt_a": 15,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.2848131661566893
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.4535423972315895
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.26353401471648874
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.40126242315969246
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.44845447144324785
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.36879371617111995
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.3148125141437578
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.43951168530920914
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.36671383120305623
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.4998176312602374
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3037733351874961
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.3891115869409311
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.5504392095439651
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.38450440964074417
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.4212031129557969
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.35775218832869027
+    },
+    {
+      "attempt_a": 16,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.48077895251928804
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.6790471511636319
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.2848183297246562
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.3802871063873014
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.5029805069395621
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.35635178501520154
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.31523719069190553
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.4153699594826871
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.344702482625556
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.37070259435062
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.41201866480021637
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.392805799284026
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.43339396786106715
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.47081949776213644
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.3579971468290281
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.4106552504213136
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.3838298537095605
+    },
+    {
+      "attempt_a": 17,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.4175195548177783
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.43286181155490455
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.36134596560811705
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.35278376756506585
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.43479415545724137
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.5256604011942413
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.4129737302840158
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.32461013100501696
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.39759638171863765
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.5442467731735494
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.34478083236710644
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.40214539798501275
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.5580874055533183
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.46974179356414064
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.3282811111131502
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.38396634207949715
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.35645217557613845
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.36896652923745243
+    },
+    {
+      "attempt_a": 18,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.41399867963145237
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.3380400358795514
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.358695878249314
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.3530895906187881
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.3189705001015975
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.3847053242365201
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.3704482585745681
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.38340980278840103
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.547327384059761
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.4364159447355031
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3965989531995688
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.2914634654596862
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.36876886582665175
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.3302604151656707
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.43973286552811786
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.45676655168806884
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.49066240388431953
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.36225929058231743
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.32948592029945617
+    },
+    {
+      "attempt_a": 19,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.36808138759743675
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.46095655352880516
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.27423737894621986
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.3609230721814163
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.44232220814500395
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.3657435784806218
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.30403995810846807
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.3586972014688214
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.3900481675857637
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.30021669408403656
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.38667628325729914
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.3852245041660028
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.4743006659008611
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.4977045656635753
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.30304133221752805
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.3312345112883341
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.3277451000921256
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.3932634791020509
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.3827958493944006
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.3686191194766455
+    },
+    {
+      "attempt_a": 20,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.34191958993749316
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.42058168090947284
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.26556789698417677
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.3865092627331123
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.4278013137885787
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.36018166574085037
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.2528168728922768
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.3650275327946424
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.34840460617399266
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.4575044354730176
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.32606444196494283
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.4293583167941251
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.5089620772526279
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.47373572485757065
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.430191649441777
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.36166040811273503
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.4752091330966846
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.7278708122821079
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.4240128269133177
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.40523738227521905
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.4259059666753425
+    },
+    {
+      "attempt_a": 21,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.37985669753602996
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.41705071581267955
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.23276605667376848
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.44547110445307286
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.4257756235635363
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.35802209064769824
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.2505556536930032
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.37923932599100785
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.37846348902199933
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.3860083054028585
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.41682547181385576
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.37021305834304274
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.4613131783451942
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.405858507149319
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.4470460156092721
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.3267120936572348
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.48288603961814425
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.579488281989109
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.4024151872242315
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.3479079594949965
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.38375900964301285
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.3823215426446551
+    },
+    {
+      "attempt_a": 22,
+      "attempt_b": 21,
+      "TM_mean_normalized": 0.5227130878464658
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.41800281758831764
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.3139827610117187
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.43199552716508544
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.5745392530368475
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.4353475260639575
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.3289431957228706
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.3387065666245473
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.31934068250372544
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.40155634331576945
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3091445439474386
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.4276238504464496
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.5184088047740726
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.6303327580673237
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.34802367240474075
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.3214574650412179
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.40388368412982995
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.4386798134055032
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.4749602486499776
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.47979964641460193
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.29932905067403687
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.5099976355171915
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 21,
+      "TM_mean_normalized": 0.47406490036402155
+    },
+    {
+      "attempt_a": 23,
+      "attempt_b": 22,
+      "TM_mean_normalized": 0.4092922741398664
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.3651861490202796
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.2722975640977276
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.4751654154308044
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.3643101725341216
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.3572335329203922
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.31117607788139606
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.37448622282285166
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.37264991149271376
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.3279553949667252
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3481717905140673
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.45680694154933144
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.4096937887277281
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.5182795407938183
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.2973146206179294
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.32692479752260684
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.3711720658859199
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.40421577442398565
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.3523424675995261
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.3155741975240881
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.33538641613832015
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.4734442054594117
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 21,
+      "TM_mean_normalized": 0.39801404949916236
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 22,
+      "TM_mean_normalized": 0.4280132479730872
+    },
+    {
+      "attempt_a": 24,
+      "attempt_b": 23,
+      "TM_mean_normalized": 0.4132287353534459
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.45928736481102095
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.3246427387275724
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.4587156493839995
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.5048254338588705
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.4031310495806019
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.354352751206749
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.451552505459784
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.35092632512418437
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.38691027153087565
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.44386745126824406
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.4253878640892834
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.49140044048594533
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.447094654330523
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.4321184350133675
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.33979006635366504
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.3447280278958585
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.49762807036395573
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.499014179810029
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.40901421211366434
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.3767918163433864
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.416634039476597
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 21,
+      "TM_mean_normalized": 0.4387343580486422
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 22,
+      "TM_mean_normalized": 0.4422765459339871
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 23,
+      "TM_mean_normalized": 0.44421774213189913
+    },
+    {
+      "attempt_a": 25,
+      "attempt_b": 24,
+      "TM_mean_normalized": 0.37124662541678277
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.3945092656820623
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.3994168300649395
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.41590318359731837
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.3332852857528112
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.38087128355624117
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.4699125982050217
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.36204248607193895
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.4652958950506698
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.41030800599555256
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.42287825192774475
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.38273638847304287
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.4235071216574897
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.34602213267209825
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.34157051757123286
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.40771391839476756
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.339377619211264
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.32220492858202304
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.40651205047539096
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.3897730094484746
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.40087100598350767
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.3716154553985999
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 21,
+      "TM_mean_normalized": 0.33648823263940547
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 22,
+      "TM_mean_normalized": 0.29823852683237284
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 23,
+      "TM_mean_normalized": 0.34871948121275825
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 24,
+      "TM_mean_normalized": 0.3383422139147149
+    },
+    {
+      "attempt_a": 26,
+      "attempt_b": 25,
+      "TM_mean_normalized": 0.36535277567868013
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.6038266629033704
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.3096875482760854
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.3783837511257975
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.6748604543318147
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.3621872156410318
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.31567045656253917
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.3747268340418472
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.3270062194315513
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.3784539299481247
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3863638111200413
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.44087836442010014
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.48223524008209545
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.505713702215849
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.3397464323027695
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.40849064483020325
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.35942865176984057
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.4504416378979514
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.5281439587693605
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.4240239537242831
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.3308290817933358
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.42032621199959386
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 21,
+      "TM_mean_normalized": 0.4886033010204313
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 22,
+      "TM_mean_normalized": 0.4240962049220205
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 23,
+      "TM_mean_normalized": 0.5634682650996289
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 24,
+      "TM_mean_normalized": 0.37021897111769614
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 25,
+      "TM_mean_normalized": 0.48796555666456093
+    },
+    {
+      "attempt_a": 27,
+      "attempt_b": 26,
+      "TM_mean_normalized": 0.40133391120289624
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.39555237996096365
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.4012130095457187
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.39738502798320013
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.3708000790564599
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.3308528693644292
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.3992750775340763
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.4218294581951793
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.4327452825691768
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.31644268587400093
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.38102615433217557
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.4306832853605389
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.3557018534971728
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.3276577817433864
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.3682840187664236
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.39118010374781026
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.34882765384445896
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.36682646368900557
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.38585772793857703
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.32298876675983934
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.3491972363269131
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.3558197188831577
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 21,
+      "TM_mean_normalized": 0.33882971086952013
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 22,
+      "TM_mean_normalized": 0.35637060431122775
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 23,
+      "TM_mean_normalized": 0.37317744565283567
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 24,
+      "TM_mean_normalized": 0.3350212791741674
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 25,
+      "TM_mean_normalized": 0.32993593387202197
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 26,
+      "TM_mean_normalized": 0.4498072309916128
+    },
+    {
+      "attempt_a": 28,
+      "attempt_b": 27,
+      "TM_mean_normalized": 0.3886946126586796
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.3674897031802917
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.2991008283093181
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.40086061340102436
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.3461916112876912
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.3367993557335134
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.26443662199788337
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.41359631639073585
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.3257545437094082
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.3845541679917009
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3327147304434949
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.32802376573684044
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.4196738211158488
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.44650414184959936
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.342127361447911
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.3054241814556387
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.3673252817385497
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.44193106533615717
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.37867060456486956
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.3947842014156162
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.3039966850260601
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.4175387957721706
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 21,
+      "TM_mean_normalized": 0.40780839142767733
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 22,
+      "TM_mean_normalized": 0.3730771217358708
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 23,
+      "TM_mean_normalized": 0.31042084742876086
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 24,
+      "TM_mean_normalized": 0.36920387576782376
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 25,
+      "TM_mean_normalized": 0.43145065551724776
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 26,
+      "TM_mean_normalized": 0.3925870715234099
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 27,
+      "TM_mean_normalized": 0.3732386620482999
+    },
+    {
+      "attempt_a": 29,
+      "attempt_b": 28,
+      "TM_mean_normalized": 0.3341020461836938
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.41996863956789987
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.37277105885311945
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.4185755807664768
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.459259866373851
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.5018135065154677
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.33356910398107337
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.3497387731768786
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.3070954118049369
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.391443846668802
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3726531879688362
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.4108938985874995
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.5656159721271558
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.4578426151205955
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.3390465381601346
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.33142095636799035
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.41568297594326276
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.44199848017609317
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.39310850447289836
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.5039973626370926
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.38508910606974345
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.4792554558573415
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 21,
+      "TM_mean_normalized": 0.4528140845056124
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 22,
+      "TM_mean_normalized": 0.39753977825490766
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 23,
+      "TM_mean_normalized": 0.5204797327811118
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 24,
+      "TM_mean_normalized": 0.3829278197982195
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 25,
+      "TM_mean_normalized": 0.517599019014239
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 26,
+      "TM_mean_normalized": 0.36669383304334763
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 27,
+      "TM_mean_normalized": 0.4847015471664106
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 28,
+      "TM_mean_normalized": 0.3775685111040225
+    },
+    {
+      "attempt_a": 30,
+      "attempt_b": 29,
+      "TM_mean_normalized": 0.39736267946652987
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 0,
+      "TM_mean_normalized": 0.4623139399678566
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 1,
+      "TM_mean_normalized": 0.3195341024140101
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 2,
+      "TM_mean_normalized": 0.3889094597601925
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 3,
+      "TM_mean_normalized": 0.34943589630271404
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 4,
+      "TM_mean_normalized": 0.3922017413149452
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 5,
+      "TM_mean_normalized": 0.27835002043832086
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 6,
+      "TM_mean_normalized": 0.49598369611480736
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 7,
+      "TM_mean_normalized": 0.3892140597739548
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 8,
+      "TM_mean_normalized": 0.3891130795085038
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 9,
+      "TM_mean_normalized": 0.3778661156556782
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 10,
+      "TM_mean_normalized": 0.4636458048237548
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 11,
+      "TM_mean_normalized": 0.4414908085339655
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 12,
+      "TM_mean_normalized": 0.3397637893120314
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 13,
+      "TM_mean_normalized": 0.3353599618896212
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 14,
+      "TM_mean_normalized": 0.4270216833756801
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 15,
+      "TM_mean_normalized": 0.3899156876187511
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 16,
+      "TM_mean_normalized": 0.48072869050439526
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 17,
+      "TM_mean_normalized": 0.562372482245069
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 18,
+      "TM_mean_normalized": 0.40081549456254023
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 19,
+      "TM_mean_normalized": 0.3319487474838295
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 20,
+      "TM_mean_normalized": 0.3822498780159749
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 21,
+      "TM_mean_normalized": 0.3902777287271247
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 22,
+      "TM_mean_normalized": 0.40335077775292466
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 23,
+      "TM_mean_normalized": 0.4045552397321308
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 24,
+      "TM_mean_normalized": 0.4000195813712073
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 25,
+      "TM_mean_normalized": 0.47862626329381347
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 26,
+      "TM_mean_normalized": 0.4794445959531035
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 27,
+      "TM_mean_normalized": 0.4235306804420109
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 28,
+      "TM_mean_normalized": 0.4108497237675304
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 29,
+      "TM_mean_normalized": 0.4780540169177348
+    },
+    {
+      "attempt_a": 31,
+      "attempt_b": 30,
+      "TM_mean_normalized": 0.41602845730736343
+    }
+  ]
+}

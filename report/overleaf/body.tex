@@ -1,0 +1,69 @@
+\section{Introduction}
+Protein and small-molecule design both require compatible chemical identities and three-dimensional coordinates. We investigated whether a pretrained protein generator could support both tasks through shared spatial attention. We extended MultiFlow with representations for ligand atoms and bonds, then evaluated protein folding consistency, molecular geometry and responses to text and structural context.
+
+\section{Background}
+MultiFlow generates protein sequences and backbones through coupled discrete and continuous flows \citep{multiflow}. Its pretrained folding prior offers a starting point for adding another molecular representation. Separate protein and ligand generators provide an alternative with task-specific architectures. Shared attention allows residues and ligand atoms to interact within the same model, at the cost of coordinating different geometric and chemical objectives.
+
+\section{Methods}
+\textbf{Representation and architecture.} We extended the \href{https://github.com/jasonkyuyim/multiflow}{released MultiFlow code} with ligand atom and bond embeddings, distance features, chain-aware pair features and text cross-attention (Figure~\ref{fig:model}). A protein residue is represented by its amino-acid identity, C$\alpha$ position $x_i$ and local backbone orientation $R_i\in SO(3)$. Each ligand heavy atom has an element identity and position. Bond types form a symmetric matrix. Residues and atoms share the spatial transformer, with separate outputs for amino acids, elements and bonds. Protein updates act on local backbone frames. Atom updates combine relative-position vectors with learned scalar weights and a cross-product term, preserving equivariance under global rotations and translations.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/figure1_model_structures.pdf}
+\caption{\ModelCaption}\label{fig:model}
+\end{figure}
+
+\textbf{Generative flow.} Training interpolates from a noisy state at $t=0$ toward a molecular structure at $t=1$. For generated positions and protein orientations,
+\begin{equation}
+ x_t=(1-t)x_0+t x_1,\qquad
+ R_t=R_0\exp\!\left[t\log(R_0^{\mathsf T}R_1)\right].
+ \label{eq:path}
+\end{equation}
+Here $x_0$ is coupled Gaussian coordinate noise, and $R_0$ is a noisy rotation. The matrix exponential and logarithm interpolate along a rotational path. Discrete amino-acid, element and bond identities are masked with probability $1-t$. Supplied molecular context stays fixed while generated components are updated. The variable $t$ indexes generative progress. Sampling integrates the coordinate and rotation flows while updating discrete identities \citep{multiflow}.
+
+A frozen T5-small encoder maps a caption to text features $E$ \citep{t5}. Each transformer block adds gated multihead cross-attention to its molecular features $H$. One head has the form
+\begin{equation}
+ H' = H + g\,\operatorname{softmax}\!\left(\frac{(\bar H W_Q)(EW_K)^{\mathsf T}}{\sqrt{d}}\right)EW_VW_O,
+ \label{eq:text}
+\end{equation}
+where $\bar H=\operatorname{LayerNorm}(H)$, the $W$ matrices are learned projections, $d$ is the query width and $g$ is a learned gate that depends on molecular type. Protein and ligand geometry then interact through the shared spatial-attention blocks.
+
+\textbf{Training objective.} The network predicts the clean endpoint $\hat x_1$. Its coordinate loss is
+\begin{equation}
+ \mathcal L_x=\mathbb E\!\left[\frac{\|\hat x_1-x_1\|^2}{\max(1-t,0.1)^2}\right].
+ \label{eq:translation}
+\end{equation}
+The expectation averages over training examples, sampled times and generated tokens. Rotation loss $\mathcal L_R$ uses the squared rotation-log error with the same time weighting. The full-model continuation used
+\begin{equation}
+\begin{split}
+ \mathcal L={}&\mathcal L_x+\mathcal L_R+\mathcal L_{\mathrm{AA}}+\mathcal L_{\mathrm{element}}+\mathcal L_{\mathrm{bond}}\\
+ &+0.1\mathcal L_{\mathrm{bond\ length}}+0.1\mathcal L_{\mathrm{clash}}
+ +\mathcal L_{\mathrm{backbone}}+\mathcal L_{\mathrm{context}}+20\mathcal L_{\mathrm{teacher}}.
+\end{split}
+\label{eq:loss}
+\end{equation}
+Identity and bond losses are cross-entropies. Geometric terms penalize bond-length errors, ligand overlaps, backbone distortions and clashes with fixed context. Teacher preservation penalizes differences from the pretrained model's coordinates, rotations and amino-acid probabilities on unconditional protein examples. Losses are averaged over the relevant generated tokens or pairs. The spatial model contained 25.3 million trainable parameters, including 3.55 million added parameters. A 3,100-update continuation from an earlier adaptation checkpoint updated the full model. Transferred parameters used one tenth of the learning rate of new modules.
+
+\textbf{Data.} Training drew from 2,713 complete CATH-derived proteins, 1,891 protein-complex records, 475 protein-ligand records and 103,467 QM9 molecules \citep{cath,qm9}. Protein captions described structural classes. Ligand captions specified element counts. Complex captions included PDB titles.
+
+\textbf{Evaluation.} We generated 32 proteins and 64 small molecules. ESMFold predicted each generated sequence's structure \citep{esmfold}. Protein acceptance required valid backbone geometry, C$\alpha$ RMSD below 2 \AA\ between the generated and predicted structures, and mean ESMFold confidence of at least 70. Ligand acceptance required a connected chemical graph and passing PoseBusters geometry checks \citep{posebusters}. Conditional tests generated one molecule alongside a fixed protein or ligand, with 16 attempts per direction. A separate 11,311-update continuation targeted ligand chemistry. Matched tests varied the supplied protein and ligand size. Text tests compared instructions using eight protein seeds and 16 ligand seeds. Analysis used PyTorch, Biopython, RDKit, PyDSSP, Matplotlib and PyMOL \citep{software}.
+
+
+\begin{figure}[t]
+\centering\includegraphics[width=.77\linewidth]{figures/figure2_results.pdf}
+\caption{\ResultsCaption}\label{fig:results}
+\end{figure}
+
+\section{Results and Analysis}
+\textbf{Generation quality.} Protein acceptance reached 29/32, with median backbone RMSD of 0.924 \AA. Ligand geometry passed in 50/64 attempts (Figure~\ref{fig:results}A). All 32 sequences were distinct, with median pairwise identity of 30.1\%. Their best alignment matches among the 2,713 adaptation proteins had median identity of 33.0\% (Figure~\ref{fig:similarity}).
+
+\textbf{Molecular context.} Protein generation alongside a protein or ligand yielded 4/16 and 8/16 refolding passes. Ligands generated alongside a protein initially yielded 0/16 geometry passes. Further training raised this to 7/16 for nine-heavy-atom ligands supplied with their original protein. Supplying a different protein yielded 5/16, while omitting the protein yielded 13/16. Ligands with 12 to 62 heavy atoms reached 1/16 with the original protein (Figure~\ref{fig:results}B). Complete-protein checks, including side chains, rejected every generated ligand. Experimental ligand coordinates passed in 15/16 cases (Figure~\ref{fig:results}C). Internal geometry improved more than compatibility with the surrounding protein.
+
+\textbf{Text control.} Prompts requesting seven carbons and two oxygens, seven carbons and two nitrogens, or nine carbons produced the requested composition in 14/16, 12/16 and 16/16 attempts. Adding chemistry and geometry criteria reduced these counts to 10/16, 9/16 and 5/16 (Figure~\ref{fig:results}D). Atom count was supplied separately. Protein prompts requesting helices or sheets produced a mean requested structural change of $-1.0$ percentage points (95\% interval $-3.5$ to $0.4$, $p=0.875$).
+
+
+\begin{figure}[t]
+\centering\includegraphics[width=.67\linewidth]{figures/figureS1_sequence_similarity.pdf}
+\caption{\SimilarityCaption}\label{fig:similarity}
+\end{figure}
+
+\textbf{Interpretation and next steps.} The model retained protein folding consistency while learning small-molecule geometry. Protein context contained backbone atoms, leaving side-chain steric constraints absent during generation. The teacher objective may also restrict protein responses to text. Further tests should add side-chain context, vary teacher supervision and compare shared and separate models at matched compute. Overlap between foundation-model training and validation structures motivates evaluation on independent structural families.

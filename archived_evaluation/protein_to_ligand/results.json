@@ -1,0 +1,308 @@
+[
+  {
+    "attempt": 0,
+    "seed": 4000,
+    "reference": "pl_7QTY_FAD_0",
+    "source_group": "7QTY",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: X-RAY STRUCTURE OF FAD DOMAIN OF NQRF OF KLEBSIELLA PNEUMONIAE",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 50 C, 5, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 0.3352176547050476,
+      "atom_pairs_under_1_5A": 25,
+      "atom_pairs_under_5A": 772
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 1,
+    "seed": 4000,
+    "reference": "pl_4RZJ_NAG_0",
+    "source_group": "4RZJ",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: STRUCTURE OF THE COMPLEX OF TYPE 1 RIBOSOME INACTIVATING PROTEIN FROM MOMORDICA BALSAMINA WITH N-ACETYLGLUCOSAMINE AT 1.98 ANGSTROM RESOLUTION USING CRYSTALS GROWN IN DIFFERENT CONDITIONS",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 14 C, 6, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 0.6797307729721069,
+      "atom_pairs_under_1_5A": 2,
+      "atom_pairs_under_5A": 112
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 2,
+    "seed": 4000,
+    "reference": "pl_3A5N_ATP_1",
+    "source_group": "3A5N",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF A DICTYOSTELIUM P109A CA2+-ACTIN IN COMPLEX WITH HUMAN GELSOLIN SEGMENT 1",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 26 C, 5, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 0.29738903045654297,
+      "atom_pairs_under_1_5A": 5,
+      "atom_pairs_under_5A": 315
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 3,
+    "seed": 4000,
+    "reference": "pl_5ZAG_94I_0",
+    "source_group": "5ZAG",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: UPA-BB2-94F",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 0 C, 6, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 1.492127537727356,
+      "atom_pairs_under_1_5A": 1,
+      "atom_pairs_under_5A": 369
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 4,
+    "seed": 4004,
+    "reference": "pl_7BBN_GDP_0",
+    "source_group": "7BBN",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF AN ANCIENT SEQUENCE-RECONSTRUCTED ELONGATION FACTOR TU (NODE 317)",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Can't kekulize mol.  Unkekulized atoms: 13 16 17 23 24",
+    "interface": {
+      "minimum_distance_A": 1.8563156127929688,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 76
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 5,
+    "seed": 4004,
+    "reference": "pl_9H0G_SAH_0",
+    "source_group": "9H0G",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF HALIDE METHYLTRANSFERASE FROM DICHOMITUS SQUALENS IN COMPLEX WITH SAH",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 4 C, 6, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 1.723803162574768,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 166
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 6,
+    "seed": 4004,
+    "reference": "pl_6DBK_G5D_0",
+    "source_group": "6DBK",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: TYK2 WITH COMPOUND 8",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 0 C, 6, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 0.2961559295654297,
+      "atom_pairs_under_1_5A": 27,
+      "atom_pairs_under_5A": 599
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 7,
+    "seed": 4004,
+    "reference": "pl_2PYS_MAN_0",
+    "source_group": "2PYS",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF A FIVE SITE MUTATED CYANOVIRIN-N WITH A MANNOSE DIMER BOUND AT 1.8 A RESOLUTION",
+    "context_unchanged": true,
+    "sanitizable": true,
+    "connected": false,
+    "smiles": "CC.CC=O.CCCCCC=O",
+    "interface": {
+      "minimum_distance_A": 6.725800037384033,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 0
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 8,
+    "seed": 4008,
+    "reference": "pl_1Q3E_PCG_1",
+    "source_group": "1Q3E",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: HCN2J 443-645 IN THE PRESENCE OF CGMP",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Can't kekulize mol.  Unkekulized atoms: 0 6 18 19 22",
+    "interface": {
+      "minimum_distance_A": 1.001094102859497,
+      "atom_pairs_under_1_5A": 5,
+      "atom_pairs_under_5A": 160
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 9,
+    "seed": 4008,
+    "reference": "pl_2WJU_GSH_0",
+    "source_group": "2WJU",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: GLUTATHIONE TRANSFERASE A2-2 IN COMPLEX WITH GLUTATHIONE",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 1 C, 6, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 0.5806655883789062,
+      "atom_pairs_under_1_5A": 20,
+      "atom_pairs_under_5A": 362
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 10,
+    "seed": 4008,
+    "reference": "pl_7MS6_ZPV_0",
+    "source_group": "7MS6",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: STRUCTURE OF USP5 ZINC-FINGER UBIQUITIN BINDING DOMAIN CO-CRYSTALLIZED WITH (2-FLUORO-4-((4-PHENYLPIPERIDIN-1-YL)SULFONYL)BENZOYL)GLYCINE",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 12 C, 7, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 0.9618567824363708,
+      "atom_pairs_under_1_5A": 5,
+      "atom_pairs_under_5A": 243
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 11,
+    "seed": 4008,
+    "reference": "pl_4O7Z_5GP_0",
+    "source_group": "4O7Z",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: SAICAR SYNTHETASE (TYPE-2) IN COMPLEX WITH GMP",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 0 C, 6, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 1.7234277725219727,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 149
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 12,
+    "seed": 4012,
+    "reference": "pl_8TG4_9SO_0",
+    "source_group": "8TG4",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: TRNA 2'-PHOSPHOTRANSFERASE (TPT1) FROM AEROPYRUM PERNIX IN COMPLEX WITH ADP-RIBOSE-2\"-PHOSPHATE AND 2'-OH RNA",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 2 C, 8, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 1.7128945589065552,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 353
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 13,
+    "seed": 4012,
+    "reference": "pl_9KFF_GDP_1",
+    "source_group": "9KFF",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: TRUNCATED FZO1 WITH MODIFIED LB, TRANSITION-LIKE STATE",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 3 C, 6, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 3.362537145614624,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 20
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 14,
+    "seed": 4012,
+    "reference": "pl_9BHP_ZNI_0",
+    "source_group": "9BHP",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF KRAS G12C IN A TRANSITION STATE MIMETIC COMPLEX WITH CYPA AND RMC-7977",
+    "context_unchanged": true,
+    "sanitizable": false,
+    "error": "Explicit valence for atom # 0 C, 7, is greater than permitted",
+    "interface": {
+      "minimum_distance_A": 0.49160832166671753,
+      "atom_pairs_under_1_5A": 14,
+      "atom_pairs_under_5A": 1062
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 15,
+    "seed": 4012,
+    "reference": "pl_5VXE_CER_2",
+    "source_group": "5VXE",
+    "task": "protein_to_ligand",
+    "prompt": "Design an interacting protein and ligand system. Experimental complex context: CRYSTAL STRUCTURE OF XANTHOMONAS CAMPESTRIS OLEA E117A BOUND WITH CERULENIN",
+    "context_unchanged": true,
+    "sanitizable": true,
+    "connected": false,
+    "smiles": "CC(CC=O)CCCO.CCC=O.O=CO",
+    "interface": {
+      "minimum_distance_A": 2.4299399852752686,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 89
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  }
+]

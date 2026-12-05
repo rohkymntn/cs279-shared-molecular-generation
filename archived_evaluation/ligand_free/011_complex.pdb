@@ -1,0 +1,11 @@
+REMARK RAW GENERATED COMPLEX; PROTEINS REPRESENTED BY BACKBONE ATOMS
+HETATM    1 C1   LIG A   1      -0.267   1.325   0.715  1.00  0.00           C
+HETATM    2 C2   LIG A   1       0.314  -1.509   0.925  1.00  0.00           C
+HETATM    3 N3   LIG A   1       0.634   0.267  -2.267  1.00  0.00           N
+HETATM    4 N4   LIG A   1      -0.367   1.124   1.844  1.00  0.00           N
+HETATM    5 C5   LIG A   1       0.314  -0.854  -0.329  1.00  0.00           C
+HETATM    6 C6   LIG A   1       1.073  -0.952  -1.646  1.00  0.00           C
+HETATM    7 O7   LIG A   1       0.072  -2.214   1.764  1.00  0.00           O
+HETATM    8 C8   LIG A   1      -0.560   0.955  -1.707  1.00  0.00           C
+HETATM    9 N9   LIG A   1      -0.739   0.436  -0.295  1.00  0.00           N
+END

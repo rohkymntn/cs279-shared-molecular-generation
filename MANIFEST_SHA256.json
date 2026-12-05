@@ -1,0 +1,2930 @@
+{
+  "STARTER_CODE.md": {
+    "sha256": "de318f6297ac80365f638cd999601238d165113b60a6d3a32bf2ecb50a349a35",
+    "bytes": 1928
+  },
+  "requirements.txt": {
+    "sha256": "508e12f381425280b28a6c21602cdc7556cbb90f18018c8c7c67fc8a222cf21b",
+    "bytes": 275
+  },
+  "README.md": {
+    "sha256": "8ba7590203359864fd0a81ed0e365ccac9b00e220d2e8c63aa985dfe078a044c",
+    "bytes": 3091
+  },
+  ".gitignore": {
+    "sha256": "378208abae8c8433a604c12fee97ec74892ac050a8a1f63f00c888f066fbbecc",
+    "bytes": 124
+  },
+  "requirements-local.lock.txt": {
+    "sha256": "4f5949e35f53070119bd3fc6f598001c1fa4a47a7efa7bd93c561ece7aff8fd5",
+    "bytes": 497
+  },
+  "OMITTED_FILES.json": {
+    "sha256": "deb23a872d8dd2bed3a512723a028eccda9f9c723ac187b651b5109a91353f16",
+    "bytes": 613
+  },
+  "README_CODE.md": {
+    "sha256": "ee6b29dc583d27279816e33916f86abf791cff5fd70e41b826cd18488cd8fc73",
+    "bytes": 3982
+  },
+  "paper/make_figures.py": {
+    "sha256": "f9ce0a90ecf4d95f464d412b95ca699be0c8db0c3723c198a73b6df98af4e5ee",
+    "bytes": 7391
+  },
+  "experiments/shared_multiflow.py": {
+    "sha256": "3370a4bce73800db185a3d40e464fc89b1d88be337d09b9d406bb8745fee04ba",
+    "bytes": 18845
+  },
+  "experiments/__init__.py": {
+    "sha256": "602127f79a5f34e8ef8fc773fb737e84fec56825ee40d973724873e10be0ae70",
+    "bytes": 137
+  },
+  "experiments/shared_sample.py": {
+    "sha256": "e4d8684c5425282cfb7f746d6e23f13410aae78065239ca9307ce3cf819bd738",
+    "bytes": 12141
+  },
+  "experiments/shared_flow.py": {
+    "sha256": "42ec3d4bf599dfe7fb82aea3ca22c029f52eaede209b0dfb24112b2c65ef990a",
+    "bytes": 13120
+  },
+  "experiments/bond_refinement.py": {
+    "sha256": "a79edc92c1c261444762322b3694d535ffd041075d7a5d4f7a0068a5c1d06f89",
+    "bytes": 1673
+  },
+  "moldit/encodings.py": {
+    "sha256": "42b77aefb78f4593053526b454af32479384d3426f9fa3ca9c5830b12ea65dc9",
+    "bytes": 3787
+  },
+  "moldit/__init__.py": {
+    "sha256": "7d66e0898223386bc0766c3205ecf26e6dc5324747da27d7b710dfd42d7781d9",
+    "bytes": 104
+  },
+  "moldit/model.py": {
+    "sha256": "e485ea03acbe5b36566957f9cbc8e3bde3e604b10406389a29b21ec494a12ee2",
+    "bytes": 9939
+  },
+  "moldit/geometry.py": {
+    "sha256": "19b7b4978f2d6c4f518478aa22ff563f9ae716888fc541982d9ca29adb122e78",
+    "bytes": 2076
+  },
+  "moldit/train.py": {
+    "sha256": "15527739c6149510d87fe0f0bbc5f5eb4503c332894375dcc034182348dd6c6b",
+    "bytes": 4853
+  },
+  "moldit/sample.py": {
+    "sha256": "b74f68c21638f1edafaab15f627d0c2a446fc010fcb40772adcf9be8fa146f19",
+    "bytes": 4503
+  },
+  "moldit/chemistry.py": {
+    "sha256": "440f192ec9c7ae8c92a6b1c9006103b9fa392f1338ce4457cf42fceb3ff7e246",
+    "bytes": 6658
+  },
+  "moldit/data.py": {
+    "sha256": "ddbf28dc3afc280ead672248548d49079b75ccd4e1688f7646b5760c84eb1c28",
+    "bytes": 4552
+  },
+  "moldit/validation.py": {
+    "sha256": "c2889a097cb5b662f4640112303cbbc8acc72f466b28653fb1fa0f446af1c59e",
+    "bytes": 3044
+  },
+  "scripts/generate_pretrained_shared.py": {
+    "sha256": "542041478dc88ae4a4c118154560a61b04614259c5270cac10d15926b0fad720",
+    "bytes": 4776
+  },
+  "scripts/train_pretrained_shared.py": {
+    "sha256": "8db7a58a3b07e9de5df36af4bdfd8dbc65e214e083952048e6ec535f80a56782",
+    "bytes": 11452
+  },
+  "omnidit/pair_geometry.py": {
+    "sha256": "7d776504edebd8618d0c3a19ac871cee0d8ca0ac82b0905e96d3e29189230e50",
+    "bytes": 2024
+  },
+  "omnidit/evaluate_ligand.py": {
+    "sha256": "9e19d22e3839258ceb83009236ce165a2490d24b3135594d3051fa9416962842",
+    "bytes": 8015
+  },
+  "omnidit/objective.py": {
+    "sha256": "4074f8be10738ebe74f886e5425e297d48b663d8b7336250215eaf9544e63a2a",
+    "bytes": 17974
+  },
+  "omnidit/batching.py": {
+    "sha256": "7d3b62f0f058d581b7d984633422dc17fa8e42371b8102489abab6f435f8485b",
+    "bytes": 4076
+  },
+  "omnidit/evaluate_designability.py": {
+    "sha256": "775be87f5735c12f75d1cf382f716fd39d37536eed8928b4a0d2b28cf2e9705f",
+    "bytes": 8180
+  },
+  "omnidit/prepare_qm9.py": {
+    "sha256": "ede5dbd59346a3fd133904710b84119be83bfa9cea748c6ef25d024cfd8b9f40",
+    "bytes": 5984
+  },
+  "omnidit/generate.py": {
+    "sha256": "39602c883b80987bc5b67761c7fa7fd8e10ac5f796044470cedb8d15151daf19",
+    "bytes": 7867
+  },
+  "omnidit/backbone.py": {
+    "sha256": "46d31d1daaa6ff220e051b73a1618818c866bf6276b3969e3152b7df0ee914bf",
+    "bytes": 10006
+  },
+  "omnidit/prepare_receptors.py": {
+    "sha256": "644aae12ab6b1f06780c7811356a69b7e3c7a256cdd9635accc2d1abc637d1e4",
+    "bytes": 4070
+  },
+  "omnidit/io.py": {
+    "sha256": "0075400ce3d19cf4b9d2e0f6a8ab1acb3d4f70ffdde02c6516a3197d97e84301",
+    "bytes": 307
+  },
+  "omnidit/frame_flow.py": {
+    "sha256": "69a3d43cd7573acb606eb1b35c4b4a1cc319afb783df0e7d85492661b5e50660",
+    "bytes": 14216
+  },
+  "omnidit/evaluate_bond_geometry.py": {
+    "sha256": "8ad11cc8e007dc454627f32ff17606dbd12483d0d00371061fac2fe9e66aa105",
+    "bytes": 4652
+  },
+  "omnidit/__init__.py": {
+    "sha256": "014af8c9ef190dfcdd108e720c79a4650dacdbc93b2799c90e36f6818cb7cac6",
+    "bytes": 128
+  },
+  "omnidit/export.py": {
+    "sha256": "ff722337ec28aece3c4aa40e66d7e165bfc2001c4c8d1d61b32dd5cef3f6d1e2",
+    "bytes": 1513
+  },
+  "omnidit/extend_data.py": {
+    "sha256": "a3054192e9d8839586af59eefed623968bb838564a33144d288dcc5bb0e2317f",
+    "bytes": 3590
+  },
+  "omnidit/model.py": {
+    "sha256": "f8ca2bad994356376d6bdfd79bbba82008100bd1af990ad909cd8e49f92c853a",
+    "bytes": 23619
+  },
+  "omnidit/initialization.py": {
+    "sha256": "7b07953d69291ac7b3fdaa98124879cca18d140e7062401fe55f5bd309b69172",
+    "bytes": 1513
+  },
+  "omnidit/audit_data.py": {
+    "sha256": "a5a8de18f54d502336ab880e270c6bc063046298caaeef7b3c9f229d7b820c2b",
+    "bytes": 3196
+  },
+  "omnidit/evaluate_angles.py": {
+    "sha256": "60da539d006f98236125f764e2256b331640dc268d25d6ea5203a9c3db67b08c",
+    "bytes": 5092
+  },
+  "omnidit/evaluate_protein.py": {
+    "sha256": "a34be4e0ef2c6e374df8a3a6cf0c62563056dec52290792f558e7e83468e95d3",
+    "bytes": 7168
+  },
+  "omnidit/context.py": {
+    "sha256": "5dc951f846d25950481cc12d89b91c5a82fec6d095ec67637c5b5aba0db7099e",
+    "bytes": 4780
+  },
+  "omnidit/text.py": {
+    "sha256": "db9a2c2cb77b43e8fed8805eee0318e04027e701a40756e9806745ea1653dc27",
+    "bytes": 2900
+  },
+  "omnidit/train.py": {
+    "sha256": "2d16a1b4fcfc97a008c6bde51c96b58162b7d3c38b1256bf3b418b62916e447d",
+    "bytes": 18694
+  },
+  "omnidit/sample.py": {
+    "sha256": "91756d214c088213f5e7ab975f74e4b15d2b2e118e9ae8f1a31489583b619327",
+    "bytes": 19720
+  },
+  "omnidit/frame_attention.py": {
+    "sha256": "fdabbad81fbc74e69f8cef3b537c94f6f8989f4767ef049bb187be5553d505e1",
+    "bytes": 2809
+  },
+  "omnidit/evaluate_novelty.py": {
+    "sha256": "1f6a77353f083b8a015f14ea2e4d7333ca2fca4c48487d33c2fc5ab56935473e",
+    "bytes": 6074
+  },
+  "omnidit/evaluate_secondary_structure.py": {
+    "sha256": "9935339f683f51c0616960ab8936d75b30d5b7276b4b4dde97ddae1b27dcb992",
+    "bytes": 2636
+  },
+  "omnidit/evaluate_composition.py": {
+    "sha256": "eadc940a156862eb7c8b12f6e570c1afd9a43640ca4e5540d0899d1b828693be",
+    "bytes": 3477
+  },
+  "omnidit/internal_flow.py": {
+    "sha256": "75db35fe5d0b8532cbc87550ba6d0bff1f779090837394cb75e8802213351564",
+    "bytes": 3990
+  },
+  "omnidit/prepare.py": {
+    "sha256": "39cf666f113d3ea81ef5cd19b7e72b9770d5ae8a314ee2754603e223846be229",
+    "bytes": 11635
+  },
+  "omnidit/data.py": {
+    "sha256": "42b58751dc760d62850eab949859202eb7f6e3458b5923a9ac3c46a93911830c",
+    "bytes": 7741
+  },
+  "omnidit/coordinates.py": {
+    "sha256": "1e5a4f73c5c118105fbf49d9e5b3467b12b45b23c418244c568cc30d6ff4d4ab",
+    "bytes": 918
+  },
+  "omnidit/distogram.py": {
+    "sha256": "a3fe6367dece3ce9229a8f8c988a537c56c2c25d538c04e96f1d605ccacce1f1",
+    "bytes": 2043
+  },
+  "training_records/summary.json": {
+    "sha256": "83aa2b393fda460e53b3511d8861b2b533901fe74dd50e98325e1b22a2d101ce",
+    "bytes": 248
+  },
+  "training_records/early_weights.backup.json": {
+    "sha256": "5c82e44ba9ce2e2c7fd76cc5207e5366d8b4d927e68e28f570f6c96a592c1935",
+    "bytes": 133
+  },
+  "training_records/protocol.json": {
+    "sha256": "0d5679b1bcafc1bf04ac1a0c52821641a50663920c3f94683d12c3d2f7bff36d",
+    "bytes": 4078
+  },
+  "data/multimodal_qm9/text_encoder.json": {
+    "sha256": "8fd6b2a9924272bb9f46404d276e884c03b2f33c5285fd08ebf53a2fd00216f2",
+    "bytes": 151
+  },
+  "data/multimodal_qm9/qm9_preparation_report.json": {
+    "sha256": "3aa976350bc7f4053bba6a17cc3e39dd8643bffd6c1c099eb0caaaa8bc18634e",
+    "bytes": 6148
+  },
+  "data/multimodal_qm9/split_exclusions.json": {
+    "sha256": "3aaa01e03c7d390edd1954f4044c23ed568d2193e734195f4569fd1030375e48",
+    "bytes": 88967
+  },
+  "data/multimodal_qm9/qm9_source.json": {
+    "sha256": "2f6e366420f15ccda1c8325d687d21141b51764e8b4581ab6558369cf35d2e3d",
+    "bytes": 402
+  },
+  "external/multiflow/LICENSE": {
+    "sha256": "356271cf0ea50717d3a5073dc63b5db5505986939f38111319baa7c0a80f0603",
+    "bytes": 1082
+  },
+  "external/multiflow/UPSTREAM_REVISION": {
+    "sha256": "2c37dde1cacbd9f9795d053a1f6205d165475b72ece70916731917e6365f91bd",
+    "bytes": 41
+  },
+  "external/multiflow/README.md": {
+    "sha256": "c98260a71dbcec960ed2d77605a235b535143d00fb1e9de50a7f52c1e743ff27",
+    "bytes": 6293
+  },
+  "external/multiflow/setup.py": {
+    "sha256": "0de1d750b30adce5b0b15abb4a127ed315f63ccadab9d647d42216ef334e5188",
+    "bytes": 285
+  },
+  "external/multiflow/multiflow.yml": {
+    "sha256": "4727bddf0549617a8602755f32a02f30b7f648df14173ad6f8302fa0f1e9681b",
+    "bytes": 5315
+  },
+  "external/multiflow/openfold/config.py": {
+    "sha256": "d0b7fa4e88c976d5868c454585007c366ad8a256e3b25a839db98eed661715e7",
+    "bytes": 153
+  },
+  "external/multiflow/multiflow/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "external/multiflow/multiflow/analysis/utils.py": {
+    "sha256": "7bd85b45b495cea4c8ccad3bb9a956e965306555ed385aa02290a9bf9f90c61d",
+    "bytes": 2438
+  },
+  "external/multiflow/multiflow/experiments/train_se3_flows.py": {
+    "sha256": "274e5de8e53ee66a87de60944aa337bf21ed859417f0623adf70cac204832827",
+    "bytes": 5422
+  },
+  "external/multiflow/multiflow/experiments/utils.py": {
+    "sha256": "c166db36aee32c48945ecf28a22acf815a042942ff1b999fa4f20e53847f7163",
+    "bytes": 11698
+  },
+  "external/multiflow/multiflow/experiments/inference_se3_flows.py": {
+    "sha256": "6e63fd1925162c9c6986f85c2c1c39069100506a38c5079e0ca7f0116bf2527d",
+    "bytes": 11534
+  },
+  "external/multiflow/multiflow/models/node_feature_net.py": {
+    "sha256": "e6e010d5d84d63b71f7408eafb687863f873d5f7daff3a421bed856a1e9e8014",
+    "bytes": 2602
+  },
+  "external/multiflow/multiflow/models/edge_feature_net.py": {
+    "sha256": "562e4f9ee73db01a7bf2d3aa4e31eeda92dc81629a56e5ceae64c9f4754412c3",
+    "bytes": 2891
+  },
+  "external/multiflow/multiflow/models/flow_model.py": {
+    "sha256": "613bfd86e2fa53325eb87b35909918445fa1ee85659120373b7a871ceece2592",
+    "bytes": 6618
+  },
+  "external/multiflow/multiflow/models/ipa_pytorch.py": {
+    "sha256": "a169ee01c920d2f60750a92287797f71945121daef49ae9e63c7f94668288f46",
+    "bytes": 17381
+  },
+  "external/multiflow/multiflow/models/utils.py": {
+    "sha256": "ff3b2626fb233cecf199a1b08485b61c5b43e91665bfdc451e33ccf2d68c4085",
+    "bytes": 10866
+  },
+  "external/multiflow/multiflow/models/flow_module.py": {
+    "sha256": "ae25eef2aa8486c573c786ca8c39e948bede33d8aa90f3202a6b56d7d9a9fe64",
+    "bytes": 29554
+  },
+  "external/multiflow/multiflow/models/folding_model.py": {
+    "sha256": "aab94b842d748e3c0b99d90b7a44ca8755aebba396ed5d8de7e3bc8db613d130",
+    "bytes": 5625
+  },
+  "external/multiflow/multiflow/configs/folding.yaml": {
+    "sha256": "5f023f777f3600139bc1372b206dcf661e751897da7d754e55c7f64f3f6b96cf",
+    "bytes": 203
+  },
+  "external/multiflow/multiflow/configs/inference_forward_folding.yaml": {
+    "sha256": "cf6c1f5cc0367cb8066ddab0dd2c4d5c0b2dbb7a8f15731d3489899ecafbe08b",
+    "bytes": 1522
+  },
+  "external/multiflow/multiflow/configs/model.yaml": {
+    "sha256": "f110ec6519ccc820944b7ec2c8015fb1c7b918c22024a927fd8a80cf1ad6dcd0",
+    "bytes": 899
+  },
+  "external/multiflow/multiflow/configs/inference_unconditional.yaml": {
+    "sha256": "ce1f9b997fdee69a6821f7e8b0db525fb7309023baa0707806d486ec6daa053c",
+    "bytes": 2075
+  },
+  "external/multiflow/multiflow/configs/pdb_codesign.yaml": {
+    "sha256": "6c83bd862c00b679bbb10ffc162edba115f5f63243cf605a8237247661cbc117",
+    "bytes": 982
+  },
+  "external/multiflow/multiflow/configs/datasets.yaml": {
+    "sha256": "8542e52468c69c309676b71236558b26f1966ad6ea227a0957c901fa92ff8230",
+    "bytes": 1751
+  },
+  "external/multiflow/multiflow/configs/inference_inverse_folding.yaml": {
+    "sha256": "8c92634d88e3650e11df8431c38fa4f1efa9511fc87788057f8d9dd5c3197832",
+    "bytes": 1522
+  },
+  "external/multiflow/multiflow/configs/base.yaml": {
+    "sha256": "7a67048729bdbbf157614d72c68e3bf3c2a30e4d785a3493032dac8fe475ca3a",
+    "bytes": 2520
+  },
+  "external/multiflow/multiflow/data/mmcif_parsing.py": {
+    "sha256": "1447db519dc34a1d5a6d8123a4c0fd886bf81449e138a409a7dfea46b6142966",
+    "bytes": 14208
+  },
+  "external/multiflow/multiflow/data/protein_dataloader.py": {
+    "sha256": "cd3d50ff03099b892c3c2c98f92be817ff5f3e9abc255120a5f1e531b2428b9a",
+    "bytes": 6157
+  },
+  "external/multiflow/multiflow/data/all_atom.py": {
+    "sha256": "5b9a990cb207d62d4e03fa7862f5616ba4dff6bd23cb61319bf231d986ba608d",
+    "bytes": 7816
+  },
+  "external/multiflow/multiflow/data/datasets.py": {
+    "sha256": "7f0b7c7c73f7cdd7f6b6da317cf3ffcf837aa05f5f5968ab0d816d6f747a8762",
+    "bytes": 13011
+  },
+  "external/multiflow/multiflow/data/parsers.py": {
+    "sha256": "64a3bdd69230ef2f1f1ecd9933b6e8d43fdb99e67da1800a209f9c301be97c89",
+    "bytes": 2228
+  },
+  "external/multiflow/multiflow/data/protein.py": {
+    "sha256": "803e8a9057dcbe96ad7c32fe0e2c94d6ffdfbd73833f6d0f47b7c6caeffbb29e",
+    "bytes": 9992
+  },
+  "external/multiflow/multiflow/data/residue_constants.py": {
+    "sha256": "2b4172352d78629b1a7f7d7f53950b6d4af9aef51322a89e3078e3c96d192cf1",
+    "bytes": 34965
+  },
+  "external/multiflow/multiflow/data/utils.py": {
+    "sha256": "07e1817bc8c614efdd4c1aff810e26c6b87742bea592510191123ce153906ce1",
+    "bytes": 19281
+  },
+  "external/multiflow/multiflow/data/errors.py": {
+    "sha256": "6a2056916596bf22504fc946e36cd6554c334ef0fc6664359b7b9ace4593ba28",
+    "bytes": 464
+  },
+  "external/multiflow/multiflow/data/so3_utils.py": {
+    "sha256": "ecfc3864a9b69c5f744c40e78721cae4396117dc548b9d405444fc03d1db445d",
+    "bytes": 70872
+  },
+  "external/multiflow/multiflow/data/interpolant.py": {
+    "sha256": "81962704dacd73def91b77f30b5099f7297f3c5ec11154af85f2b12a8105fc59",
+    "bytes": 25386
+  },
+  "external/multiflow/openfold/resources/stereo_chemical_props.txt": {
+    "sha256": "24510899eeb49167cffedec8fa45363a4d08279c0c637a403b452f7d0ac09451",
+    "bytes": 9119
+  },
+  "external/multiflow/openfold/resources/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "external/multiflow/openfold/utils/import_weights.py": {
+    "sha256": "8553cb6b5a4ed2a44ce8f88ac5bad92c9045baeca4792c316692e33b65ad3fd9",
+    "bytes": 16272
+  },
+  "external/multiflow/openfold/utils/lr_schedulers.py": {
+    "sha256": "343d72a8b21e7b9e7ceaf2d0a3bc9b9aea3fc36395f4fe18a5a17c494e2208bc",
+    "bytes": 3453
+  },
+  "external/multiflow/openfold/utils/rigid_utils.py": {
+    "sha256": "49312c97d5fb5a5d5218cfe33cfc01a1599a872a317e49b8ac35a61181210ae9",
+    "bytes": 46175
+  },
+  "external/multiflow/openfold/utils/precision_utils.py": {
+    "sha256": "5b5e5c6f192c816baded535fd72af81f493d49f84a9a1aae2af13d8a4e93288b",
+    "bytes": 818
+  },
+  "external/multiflow/openfold/utils/logger.py": {
+    "sha256": "e674cd5564a375c3636ed9236dbb5a3c880114480bb00657c6a162272658e300",
+    "bytes": 2801
+  },
+  "external/multiflow/openfold/utils/loss.py": {
+    "sha256": "ba5942418b2e879618b2af4fc2d6e2baeaf4c933aabe9e7f7b94365b6b898ca2",
+    "bytes": 53532
+  },
+  "external/multiflow/openfold/utils/exponential_moving_average.py": {
+    "sha256": "880151c72792d9572adbe384cf2d3d318cbf0169414fce6cc46aa78709cedf7d",
+    "bytes": 2289
+  },
+  "external/multiflow/openfold/utils/tensor_utils.py": {
+    "sha256": "79b3b6fc75787aa7b9caa806c771e2f55e5f0fba307a7709bbdb157078de43ad",
+    "bytes": 13212
+  },
+  "external/multiflow/openfold/utils/seed.py": {
+    "sha256": "72f686b676c2491a85edc22bc740bf92f18aa1a55fc5f2feebb579f7f8f756c8",
+    "bytes": 577
+  },
+  "external/multiflow/openfold/utils/callbacks.py": {
+    "sha256": "631f35b9d2fcce7382961ec20938d78d3642753b094ec6cd4eb5abc37587a2c9",
+    "bytes": 558
+  },
+  "external/multiflow/openfold/utils/argparse.py": {
+    "sha256": "1ed51dcf2c7117d61d3a5fea5e199db3ed86800246b99b309ce9daae602e2bdd",
+    "bytes": 1021
+  },
+  "external/multiflow/openfold/utils/superimposition.py": {
+    "sha256": "a5a7e4ae06ca48ecc3c01be75e79e4df285197ec857c8ba8cfe2e67049365576",
+    "bytes": 3743
+  },
+  "external/multiflow/openfold/utils/suppress_output.py": {
+    "sha256": "41de874e9a4c335aa741e81ae33e21c87a37db776f901fd74133c5e56625e3ff",
+    "bytes": 546
+  },
+  "external/multiflow/openfold/utils/feats.py": {
+    "sha256": "3ee34e4c8243d129c20dbfd385d87b5ed101d3486981e41bbce622c055144cfa",
+    "bytes": 7975
+  },
+  "external/multiflow/openfold/utils/validation_metrics.py": {
+    "sha256": "505af8d2718876eac68857c7e72711c181f8007083b3742f32cf25157c4b1e39",
+    "bytes": 1095
+  },
+  "external/multiflow/openfold/utils/checkpointing.py": {
+    "sha256": "fdf4cd6b360d3043409e71ec4e8897b0bd9fde1cf5bffc2bf48b8413edecb4a8",
+    "bytes": 2504
+  },
+  "external/multiflow/openfold/model/msa.py": {
+    "sha256": "7e2e42ef05ebf6e8b659e98cbb627916884f0f081d837afc06990a7d8f0c2ce1",
+    "bytes": 11147
+  },
+  "external/multiflow/openfold/model/pair_transition.py": {
+    "sha256": "4c0a64d0152ab7e2fb6ed603c103176b3cff8cf5d752156376860c523cc81af9",
+    "bytes": 2777
+  },
+  "external/multiflow/openfold/model/primitives.py": {
+    "sha256": "a2acc4dd70d20cf387f2ac5e0695b59deb9e4226cbadf7eb46586d80c7fc82eb",
+    "bytes": 16707
+  },
+  "external/multiflow/openfold/model/evoformer.py": {
+    "sha256": "ef8d8928314bd05a833a43bbf4ae6db290f9a4974b1048ae1b3b6ecc741f67ab",
+    "bytes": 18690
+  },
+  "external/multiflow/openfold/model/__init__.py": {
+    "sha256": "4c535850635e80225e635d3ff310b3f580e30991ca9697c12709efbababba826",
+    "bytes": 447
+  },
+  "external/multiflow/openfold/model/embedders.py": {
+    "sha256": "c9ccc872cf84d73f3c80b42fecda98d6ca64c5f32ef9ab5196deb4779cda1db2",
+    "bytes": 9084
+  },
+  "external/multiflow/openfold/model/triangular_attention.py": {
+    "sha256": "7287ac4947dd1a94a6a79329b46d94262a0769ba37c71e2e47a672f3c650fc0a",
+    "bytes": 3796
+  },
+  "external/multiflow/openfold/model/model.py": {
+    "sha256": "fbfb23fcdb4eb7692158426db055cd502bbd2584a4b146adbcc4de84ba0de261",
+    "bytes": 15524
+  },
+  "external/multiflow/openfold/model/structure_module.py": {
+    "sha256": "2025b6e0f1e6d27d281c25cbae0e518b157d02a315c53259d04fafd509c61e7d",
+    "bytes": 24589
+  },
+  "external/multiflow/openfold/model/triangular_multiplicative_update.py": {
+    "sha256": "688f1139e733509bb80f29a2f9961c1ea6a8f818ee9d0b2fdefe6ff841ceea8b",
+    "bytes": 3840
+  },
+  "external/multiflow/openfold/model/template.py": {
+    "sha256": "5bee4237d9c546b4394ee695190b77cfe377c292735e7efdf45e5b37d051a4ef",
+    "bytes": 9457
+  },
+  "external/multiflow/openfold/model/dropout.py": {
+    "sha256": "1b36a9537e4b482f0083e5d4ed4e49e9386168d133d771aaf3c5adb0b3a5aa8c",
+    "bytes": 2222
+  },
+  "external/multiflow/openfold/model/torchscript.py": {
+    "sha256": "7e71171f17a5184489acfcc3a50a15ee32ea6b26d5fd01dbb7e7e07e8c5be65d",
+    "bytes": 6285
+  },
+  "external/multiflow/openfold/model/outer_product_mean.py": {
+    "sha256": "871132fddc4d3678e1839214d7643f1403b2ee1011f75defd6c70a87bba8247d",
+    "bytes": 3785
+  },
+  "external/multiflow/openfold/model/heads.py": {
+    "sha256": "61653376c3a221403572c56c1221505051c52a1c651cc2da310c5a3b09d371e7",
+    "bytes": 6597
+  },
+  "external/multiflow/openfold/np/__init__.py": {
+    "sha256": "4c535850635e80225e635d3ff310b3f580e30991ca9697c12709efbababba826",
+    "bytes": 447
+  },
+  "external/multiflow/openfold/np/protein.py": {
+    "sha256": "982e668737599df3a4cf88d6127d19c745be2a0920c9a9e6f4bb4abe6c2b7923",
+    "bytes": 15120
+  },
+  "external/multiflow/openfold/np/residue_constants.py": {
+    "sha256": "f71215104a1e60f7448907d35c4bc0ddd130433f7d25f7ab66d7c08e3227ec82",
+    "bytes": 39562
+  },
+  "external/multiflow/openfold/data/mmcif_parsing.py": {
+    "sha256": "f8b6a07f38a2ff6bd35ac2b03960cc71f5fba188a29cdd0cf309e16d369f0339",
+    "bytes": 17657
+  },
+  "external/multiflow/openfold/data/input_pipeline.py": {
+    "sha256": "d96ef9d5f8a09839cb01baeeb35240a2fdf51d376b692c8223668c0be1da1d53",
+    "bytes": 6295
+  },
+  "external/multiflow/openfold/data/data_pipeline.py": {
+    "sha256": "3cfe24682af860b744282fe32d01496aac788496efb851ef974d2234f0279864",
+    "bytes": 23720
+  },
+  "external/multiflow/openfold/data/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "external/multiflow/openfold/data/data_transforms.py": {
+    "sha256": "13d257fb42e5bca02db9a8ae72c392d94d54b027c0d61454461e57e70c031232",
+    "bytes": 38336
+  },
+  "external/multiflow/openfold/data/parsers.py": {
+    "sha256": "bf173f874908d9924506fdfd8dfe2f6a09cd22fb5cc1c097487b976142875f03",
+    "bytes": 14198
+  },
+  "external/multiflow/openfold/data/templates.py": {
+    "sha256": "9cfa8a25a7d195ed53426c558627e6065aa96e15ed402ffe64c904d22b625b59",
+    "bytes": 42010
+  },
+  "external/multiflow/openfold/data/errors.py": {
+    "sha256": "6604dca339927f9e8d66b04f4c778343f109bc8a445f66eea70729bbabb1539d",
+    "bytes": 872
+  },
+  "external/multiflow/openfold/data/data_modules.py": {
+    "sha256": "77735e35a9010be2b48503e841f8c0ed9d927c56f999d2817e7fd3d237ad689d",
+    "bytes": 25046
+  },
+  "external/multiflow/openfold/data/feature_pipeline.py": {
+    "sha256": "4aef554dc3108a94510a54a2b6683fe63d17e89d0ea22937419b96a1243b8058",
+    "bytes": 3232
+  },
+  "external/multiflow/openfold/data/tools/hhblits.py": {
+    "sha256": "ef9341c07ec47291d59b8faf31433ec274085c0cf3e1518af190d065334d23f1",
+    "bytes": 6255
+  },
+  "external/multiflow/openfold/data/tools/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "external/multiflow/openfold/data/tools/kalign.py": {
+    "sha256": "fb61c681b9818560be616eef3ea8a58d692b15fb1193daa1c866beddba328c3b",
+    "bytes": 3845
+  },
+  "external/multiflow/openfold/data/tools/utils.py": {
+    "sha256": "16baef3e2bbca661c0346d66030612c56aedf2a78d1d258bd2cb6d1d8264743f",
+    "bytes": 1430
+  },
+  "external/multiflow/openfold/data/tools/jackhmmer.py": {
+    "sha256": "8ff8d18e9c8544989a1e1067358d5f766f4d4119c612a36370bbed659b52dcad",
+    "bytes": 8402
+  },
+  "external/multiflow/openfold/data/tools/hhsearch.py": {
+    "sha256": "d42defb89c8ac8e6fd9f8b65b8e96a990a4ba78cccd9d6bd5aba55580efc6f08",
+    "bytes": 3673
+  },
+  "external/multiflow/openfold/np/relax/__init__.py": {
+    "sha256": "4c535850635e80225e635d3ff310b3f580e30991ca9697c12709efbababba826",
+    "bytes": 447
+  },
+  "external/multiflow/openfold/np/relax/amber_minimize.py": {
+    "sha256": "941209d31c2c81efc0400381e47bedf571ed1f3becde652e64d5e2a6de065517",
+    "bytes": 22280
+  },
+  "external/multiflow/openfold/np/relax/cleanup.py": {
+    "sha256": "9afef6ab88c18e9d163879f0dbf409ae20278c1159fc70ae2030d9cbb39ef4a8",
+    "bytes": 5063
+  },
+  "external/multiflow/openfold/np/relax/utils.py": {
+    "sha256": "f66113b43096660ce6ffe782541f2e7af8cd388de4fb8b0486943707f13cce91",
+    "bytes": 3159
+  },
+  "external/multiflow/openfold/np/relax/relax.py": {
+    "sha256": "d90f9663affe6d358f9a38702056f421b6ecf0f6b6454053066d2923e3e32e57",
+    "bytes": 3549
+  },
+  "archived_evaluation/protein_to_protein/011_esmfold.pdb": {
+    "sha256": "4ada46f90760d68bb74e4109ec889c5a2aa465f67ed2b1b0f1934f6c54dde595",
+    "bytes": 59334
+  },
+  "archived_evaluation/protein_to_protein/010_complex.pdb": {
+    "sha256": "613a77ee8c44c0a68af55c828e78b8673a6dee004787e9c62a6fe4f7ef164108",
+    "bytes": 71173
+  },
+  "archived_evaluation/protein_to_protein/003.fasta": {
+    "sha256": "e09e29f609378d68ee76319db7b4e27b1d8c11e83f875d90d1b414074807b30b",
+    "bytes": 119
+  },
+  "archived_evaluation/protein_to_protein/000_protein.pdb": {
+    "sha256": "6b8bdbb510fb6ef32c0aa87961b31ad5726d6918d3261b0fad094bde9664c83a",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/001.fasta": {
+    "sha256": "449ed4a457e44a85ffee61807dbbb10509c24f176e040285753d2971cbfa730e",
+    "bytes": 119
+  },
+  "archived_evaluation/protein_to_protein/015_protein.pdb": {
+    "sha256": "b9fcd0c49733c63dfa637aab233f767fd7dc80e4a824a9983493622ac6adb01e",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/004_esmfold.pdb": {
+    "sha256": "83843115339edeea7243bba0830a5a4463c2c0500778beab487953e32bfc2126",
+    "bytes": 63546
+  },
+  "archived_evaluation/protein_to_protein/005_complex.pdb": {
+    "sha256": "d8eb7b3fc69681f986d863ab2d49b22905b6ec40e7edae4eb7017acf1f1905d4",
+    "bytes": 50633
+  },
+  "archived_evaluation/protein_to_protein/014_raw.npz": {
+    "sha256": "faaa2ccfb551193082be1382bb06f3d0f5221958c4d3ed631e7f111e9ced729f",
+    "bytes": 9547
+  },
+  "archived_evaluation/protein_to_protein/004_raw.npz": {
+    "sha256": "7edd3eb341bb5116cbbdd3e2ef12615d27c73fd88ee06e610de63c922412fc38",
+    "bytes": 12853
+  },
+  "archived_evaluation/protein_to_protein/009_protein.pdb": {
+    "sha256": "e96e6459db4a90a565c35b7f0c1b666c9b412abd7524d03daadefe160c047038",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/000_complex.pdb": {
+    "sha256": "58f9323332d643bfa73af16531b50297186ca44415390eab272818967e33c460",
+    "bytes": 77809
+  },
+  "archived_evaluation/protein_to_protein/001_esmfold.pdb": {
+    "sha256": "cde4f0b2706d5b655437de8ef0cef7c2a985ee1ac6a6969bd36c86c1a0374506",
+    "bytes": 64842
+  },
+  "archived_evaluation/protein_to_protein/010_protein.pdb": {
+    "sha256": "4aa9069bc8573b94a78f6226ad3be54b704413d5108b82976927a55ca492cf9d",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/005.fasta": {
+    "sha256": "6c6d4cb994ada2717bc7eeb6219ad84df128501b2dbd3b7363d5d29fc69077ef",
+    "bytes": 119
+  },
+  "archived_evaluation/protein_to_protein/005_raw.npz": {
+    "sha256": "39a5f8989436174a937dce9d609295f3078fd8e137532c76b12ba0fb630f68df",
+    "bytes": 9446
+  },
+  "archived_evaluation/protein_to_protein/015_raw.npz": {
+    "sha256": "5036bc49d9a33704df9f2d6beda625fd58a09c488bb1a651273adcea955f529f",
+    "bytes": 9416
+  },
+  "archived_evaluation/protein_to_protein/008_esmfold.pdb": {
+    "sha256": "e5f99d86d20501f97604a8327232d9fa609c1056f9b1cbb60d03cc2d108c6445",
+    "bytes": 50748
+  },
+  "archived_evaluation/protein_to_protein/009_complex.pdb": {
+    "sha256": "7e338a92341bec1b00e122507607689ab9c0e8edeebea03d63a376fc9dc77b0e",
+    "bytes": 50633
+  },
+  "archived_evaluation/protein_to_protein/007.fasta": {
+    "sha256": "584f0f48de167aa74893833bd31ca54ca1aa5c2b94e3a2186a5d30db16ad5f6d",
+    "bytes": 119
+  },
+  "archived_evaluation/protein_to_protein/005_protein.pdb": {
+    "sha256": "bb615b0840d4fcb551e0840b4a77ca23df0abbe79c03a674cd42b5dcf897444f",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/015_complex.pdb": {
+    "sha256": "a3bf2d4120fccbb667bd3cb3608c12426870aec5690fbfa5bd17cb9a974ab5c5",
+    "bytes": 50633
+  },
+  "archived_evaluation/protein_to_protein/014_esmfold.pdb": {
+    "sha256": "f97031711814ed69a7e6118af390679b3b6804a32fa1ee324984b91df428af0c",
+    "bytes": 62736
+  },
+  "archived_evaluation/protein_to_protein/000.fasta": {
+    "sha256": "d2d85e12b01db2bc06c652a4a9f88023840b972cc7a2a871138efbdcbbcd772d",
+    "bytes": 119
+  },
+  "archived_evaluation/protein_to_protein/006_protein.pdb": {
+    "sha256": "c83efe2c08df171d009ce3056115efdd7a177a7b40cb0ca5c7033ba8a050729b",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/007_raw.npz": {
+    "sha256": "984f4e387e3e6425271610730016b930fd66fb25483399e0a95adc4b7dfab9bb",
+    "bytes": 9509
+  },
+  "archived_evaluation/protein_to_protein/002.fasta": {
+    "sha256": "9a5ebdc2e84b0035c9b0d3634904a4f8e186e6bc6bad6bba29e10b005ad0af69",
+    "bytes": 119
+  },
+  "archived_evaluation/protein_to_protein/013_protein.pdb": {
+    "sha256": "c1c026ccf579f3a3e3cdd2143aeab4224f4a3da05c176cb1815a2e23aa6509f7",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/results.json": {
+    "sha256": "f171f5bc0933db4e0112639002bf815dd96f15952717c07ab077f5151b6edff5",
+    "bytes": 21200
+  },
+  "archived_evaluation/protein_to_protein/002_esmfold.pdb": {
+    "sha256": "55fe6d35d649d6aed5db9faa54ac179e804eb867e5ce337af866b3997e701f35",
+    "bytes": 62736
+  },
+  "archived_evaluation/protein_to_protein/003_complex.pdb": {
+    "sha256": "d7946562fb18e8c33100eb10f0fbdbebf7f746a317ab4c4c886654eccf612f23",
+    "bytes": 62641
+  },
+  "archived_evaluation/protein_to_protein/006.fasta": {
+    "sha256": "d582510bd40c15e2ce063d153c9d97a4c8ac235820a6f3467ca683a981937739",
+    "bytes": 119
+  },
+  "archived_evaluation/protein_to_protein/006_complex.pdb": {
+    "sha256": "7bd3915db266342bfd1f342f1c20c1c04d8bd0254532437d44c2cc920e31a578",
+    "bytes": 59797
+  },
+  "archived_evaluation/protein_to_protein/007_esmfold.pdb": {
+    "sha256": "8d87f1d24b28772f6fe029707c6325e64d1582745b15c6f2ad0d1976431984cb",
+    "bytes": 57390
+  },
+  "archived_evaluation/protein_to_protein/003_protein.pdb": {
+    "sha256": "9573e0bf4ea3486888cfbc48c30dcb7749ec90613f7a02f10387a2748a99bdc8",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/013_complex.pdb": {
+    "sha256": "16c44febd3fa81a83fa343c9ed04fcf6071bf5226867a36f6db0709c9b5fe13d",
+    "bytes": 50633
+  },
+  "archived_evaluation/protein_to_protein/012_esmfold.pdb": {
+    "sha256": "2fa4551feeba73158efaccfdeb79630172789ac477a9141455333a076a6cde18",
+    "bytes": 53421
+  },
+  "archived_evaluation/protein_to_protein/004.fasta": {
+    "sha256": "a6b427e3ef9403af51ca77ee5a8328d2b6c699863948025af64340b6276492a8",
+    "bytes": 119
+  },
+  "archived_evaluation/protein_to_protein/006_raw.npz": {
+    "sha256": "8d70d48c1eb583a7f0f3f9e54a6574e51ace197dfe2ccf8cac06578ca9d83ef9",
+    "bytes": 10864
+  },
+  "archived_evaluation/protein_to_protein/008.fasta": {
+    "sha256": "4845dd1ee08a6a2b1a5011f7b1f7611bf0fee5ddeb2f21033b712b65ce71412f",
+    "bytes": 119
+  },
+  "archived_evaluation/protein_to_protein/004_protein.pdb": {
+    "sha256": "92d59839ac53f32fa6c6f57e0d74a4b452e9e7f27c5767a3c2ab26d0bdc03e87",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/esmfold_metrics.json": {
+    "sha256": "9136e14b65c1973965a3f2652fae6bd61655205581ed51d0c9688c852a9fcfdf",
+    "bytes": 7042
+  },
+  "archived_evaluation/protein_to_protein/015_esmfold.pdb": {
+    "sha256": "f469fb0b336e230565501e70b5b07ca3112327c0d9b866c33d27517c217580ff",
+    "bytes": 58281
+  },
+  "archived_evaluation/protein_to_protein/013_raw.npz": {
+    "sha256": "c9f723734a3c4d895d688268f40137c5052d5ad51e0767fb9c8e13ba04168700",
+    "bytes": 9482
+  },
+  "archived_evaluation/protein_to_protein/003_raw.npz": {
+    "sha256": "c581e921fce727125b6eea63657aa69d21a2ad36b7fbe68be48af3a08ca14384",
+    "bytes": 11249
+  },
+  "archived_evaluation/protein_to_protein/014_complex.pdb": {
+    "sha256": "023c97569df7435c76348fdece07f45a4b581eea86f9e9a59bc0c4b10a5f02ef",
+    "bytes": 50633
+  },
+  "archived_evaluation/protein_to_protein/011.fasta": {
+    "sha256": "77c7f55927141ab13716b747b3e9c03df989ebc291966228a62dc2d69248e578",
+    "bytes": 120
+  },
+  "archived_evaluation/protein_to_protein/008_complex.pdb": {
+    "sha256": "4e7bd2cb657bd90eb3e7d53ac88e86509ad737af10768e42fd9e952698f02ac6",
+    "bytes": 61693
+  },
+  "archived_evaluation/protein_to_protein/009_esmfold.pdb": {
+    "sha256": "9cc3e42ffcec6895aff10791e7431acb7ec0fcb39de3177b6c5b36fb6d9716a6",
+    "bytes": 58362
+  },
+  "archived_evaluation/protein_to_protein/esmfold_progress.json": {
+    "sha256": "b9fb0b887f79b4f60d2c8330d6d02c646fcf10895de621971e21dd6ec9599aba",
+    "bytes": 5675
+  },
+  "archived_evaluation/protein_to_protein/013.fasta": {
+    "sha256": "fae55b34a072df5427b34e140634e06148abe1d44bd7e39a0865c3d0dba82968",
+    "bytes": 120
+  },
+  "archived_evaluation/protein_to_protein/000_esmfold.pdb": {
+    "sha256": "5782a3695260345f7a3688582dd006ce961ce3633db136307cc99cf175c29246",
+    "bytes": 44268
+  },
+  "archived_evaluation/protein_to_protein/001_complex.pdb": {
+    "sha256": "f71fe389db85107acd68dd6d254d6ebbcfc27b7570982955ad3a66de919e9e0b",
+    "bytes": 50633
+  },
+  "archived_evaluation/protein_to_protein/011_protein.pdb": {
+    "sha256": "6fc2220e1530b30bd20f4bf1e619751d710cb36b9157d6161332d41664568ad8",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/008_protein.pdb": {
+    "sha256": "7c2590042c9b726f2d15639e4bd32f80bc20ee25d45dfb69ccd201f9903051ce",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/014_protein.pdb": {
+    "sha256": "6e640e3dcf2c65ef0f68b9dd527d2c4933543403b98234c142cad95580ea4849",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/004_complex.pdb": {
+    "sha256": "7685fd70cd92f04dd596826085f53e8776499ec72cbcb98ecc4dbc5a320199aa",
+    "bytes": 72121
+  },
+  "archived_evaluation/protein_to_protein/005_esmfold.pdb": {
+    "sha256": "8d647a617f22f59d246d29ade9a2bc68d1a45008a81ba6e9d13c514133dfb30b",
+    "bytes": 60225
+  },
+  "archived_evaluation/protein_to_protein/015.fasta": {
+    "sha256": "cad7119518c6b6a1a1030adf62568aed4d786061d717c5eb0ba328f1271a8a7f",
+    "bytes": 120
+  },
+  "archived_evaluation/protein_to_protein/011_complex.pdb": {
+    "sha256": "7a6fe29b39a971dc33379cb8de292edc7ef8ca698a9c78a5906c9e2b9eebdfb0",
+    "bytes": 61061
+  },
+  "archived_evaluation/protein_to_protein/010_esmfold.pdb": {
+    "sha256": "43f71f873044bfe994e238ee3e7787984542ce3bc8551a0f79d363dd7949fac4",
+    "bytes": 56013
+  },
+  "archived_evaluation/protein_to_protein/001_protein.pdb": {
+    "sha256": "28f248fce361ad683166db56e60567539a31963ec20d8e1e47647e3c722f93ca",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/002_raw.npz": {
+    "sha256": "77814f49a67095f6942f0eaf05524be48433d6e8faa9865745c715874d6aa0cd",
+    "bytes": 9458
+  },
+  "archived_evaluation/protein_to_protein/012_raw.npz": {
+    "sha256": "eba64a2625e53cde7b544ff9b4c7cb2715dda8924725c4149c23893d02512e15",
+    "bytes": 11254
+  },
+  "archived_evaluation/protein_to_protein/protocol.json": {
+    "sha256": "8f46e288b08f2de0de7006872bab0aa4df074387d89995ca11727b1cc13514da",
+    "bytes": 5117
+  },
+  "archived_evaluation/protein_to_protein/012.fasta": {
+    "sha256": "d57479ed4056664180229815132fde18b4f9cfe7feceba6325d7a55327bba462",
+    "bytes": 120
+  },
+  "archived_evaluation/protein_to_protein/009_raw.npz": {
+    "sha256": "c3c371db37f26fe1cf9d5e13f937d5f45207a15cd17e23cca12d48e8b5df2d49",
+    "bytes": 9408
+  },
+  "archived_evaluation/protein_to_protein/002_protein.pdb": {
+    "sha256": "b15816ebec5deb329dbc9112f01b9ba07650411566d3ed6224264c8292398f64",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/013_esmfold.pdb": {
+    "sha256": "3210ec86487f301e5ff05f04ef488780abc09302ebc1e920d75e53990b3f782d",
+    "bytes": 50181
+  },
+  "archived_evaluation/protein_to_protein/012_complex.pdb": {
+    "sha256": "ca7e997ab135c9649fe0d8bfa95b2f81d41011f2bba1fb66fd40f50cf5ef7628",
+    "bytes": 62325
+  },
+  "archived_evaluation/protein_to_protein/006_esmfold.pdb": {
+    "sha256": "680d04aa51fd5d370de3e3f9ca7e8d8d3fd970e72b70cc79b28abcc9d280ef04",
+    "bytes": 57552
+  },
+  "archived_evaluation/protein_to_protein/010_raw.npz": {
+    "sha256": "97b8dd1d77a175f09fe711abadecc966105ab1cfbde774127d73779708c1f689",
+    "bytes": 12660
+  },
+  "archived_evaluation/protein_to_protein/007_complex.pdb": {
+    "sha256": "6ed7c0bd2d9d018b2d7d8c20fc118227207039c0112d935531ddc098e1d8fab0",
+    "bytes": 50633
+  },
+  "archived_evaluation/protein_to_protein/000_raw.npz": {
+    "sha256": "13258ae5535d6975bec1603ca5d38b0da6bce2201845e62513bb8c4e8f88e530",
+    "bytes": 13753
+  },
+  "archived_evaluation/protein_to_protein/009.fasta": {
+    "sha256": "4059d4e8ee1fda42b136afa51e6cec8ed8eb4e75ccbaf33418453dda7c88e74c",
+    "bytes": 119
+  },
+  "archived_evaluation/protein_to_protein/010.fasta": {
+    "sha256": "db13819a560750702743b69421b8b7871f1e7c6bb66b57679e8228acf4d0dcd8",
+    "bytes": 120
+  },
+  "archived_evaluation/protein_to_protein/012_protein.pdb": {
+    "sha256": "49aa82ad73dcf71df03f4c9e6c0f0032346b8206158df6a92864cbec28c096c6",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_to_protein/001_raw.npz": {
+    "sha256": "9b421899fa51447eed55e62d8d1896bfba48ba5f68ff6b6b7255653ef3dc687e",
+    "bytes": 9397
+  },
+  "archived_evaluation/protein_to_protein/011_raw.npz": {
+    "sha256": "d5d5d96fc62150e0e1c0a19bdd051027f08cd232729afbde1bf695ca43a4a07a",
+    "bytes": 11119
+  },
+  "archived_evaluation/protein_to_protein/002_complex.pdb": {
+    "sha256": "8d52d09a320990b9790d831ff66284160169872ceab8744e71fa18d2276f5c80",
+    "bytes": 50633
+  },
+  "archived_evaluation/protein_to_protein/003_esmfold.pdb": {
+    "sha256": "cfd2fb8cdd2a5943d384003b5ecb8081d8476451fc43397b1021c55a6510fc17",
+    "bytes": 50667
+  },
+  "archived_evaluation/protein_to_protein/014.fasta": {
+    "sha256": "939db212df28639277eed8c9bec96d990ac13e69315be59e62b9685a3d7a9b0d",
+    "bytes": 120
+  },
+  "archived_evaluation/protein_to_protein/008_raw.npz": {
+    "sha256": "be7cd24b9521527722b75223dd52637cb81627c809b2062cf009b9b5ccc48cba",
+    "bytes": 11162
+  },
+  "archived_evaluation/protein_to_protein/007_protein.pdb": {
+    "sha256": "edfb44150ad6abaa4ef6777e2993df1df3d46d33e69f9896194c9d021afb163b",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_free/050_raw.npz": {
+    "sha256": "ef7f7c6d8cf3f44e2ddbaf954e2eb559127457892fa2f2966d5b1bccca5e1b2a",
+    "bytes": 1749
+  },
+  "archived_evaluation/ligand_free/040_raw.npz": {
+    "sha256": "bf2b6b61774d7df7a2bee2b52de4a67378f0a4abbe4bef36afbf6200cc8026e0",
+    "bytes": 1760
+  },
+  "archived_evaluation/ligand_free/052_complex.pdb": {
+    "sha256": "a6d746f751f2672956b77b7d0fbd549a3aec14d20709fef88e5053634b8f5ece",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/022_complex.pdb": {
+    "sha256": "0d094bc29ab03d185eabbb875ecc5d9d960650286998b7e3a1142ba067a338a4",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/032_raw.npz": {
+    "sha256": "ed002279efb2b2a1583c3c79b9687636d2ce4f28ea71b3ff66460722daa3496e",
+    "bytes": 1734
+  },
+  "archived_evaluation/ligand_free/022_raw.npz": {
+    "sha256": "525d48895f1bc924b7aa1368ef498ad7f78be8310253674ff30720024503affb",
+    "bytes": 1743
+  },
+  "archived_evaluation/ligand_free/016_ligand.sdf": {
+    "sha256": "5b6323a9276e9d4cc75f44325210f5e08fac025df92c00c7a62f175a4e0afdd2",
+    "bytes": 798
+  },
+  "archived_evaluation/ligand_free/021_ligand.sdf": {
+    "sha256": "537f9c54bd0b9d4ffdb06056af33d86f0568008dec69082fbc15a82c46ef7b74",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/010_complex.pdb": {
+    "sha256": "4564919c977a38a7fc065f904c44220a1fdd7e58000bb91721906c34214df3fc",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/043_ligand.sdf": {
+    "sha256": "9114a4e33a3abfe8c348e388f393621cdee40c67dce3597e208155f1b7a07b3e",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/060_complex.pdb": {
+    "sha256": "631bcd71e512151e5aa745da3f56f0b545198f66836b6edd1eb161cff0d35440",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/049_raw.npz": {
+    "sha256": "dce9261b0cb4a1125a58bb6deb0a14ef380c5212da6f5e9fbbb4171116d733bc",
+    "bytes": 1762
+  },
+  "archived_evaluation/ligand_free/059_raw.npz": {
+    "sha256": "1024bc5e765e2f9dc5544103e3784fe0870da6a0aae082a4cd1dbb79c4fba461",
+    "bytes": 1747
+  },
+  "archived_evaluation/ligand_free/052_ligand.sdf": {
+    "sha256": "c98120e480ec9124a0c2f29e54e61108444195ce2ac62c7be8aca8f868a47052",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/005_complex.pdb": {
+    "sha256": "f6618a208f43bf0a7f5287e589963627b7dbea91b7dff81f1dc46c8a874524c7",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/030_ligand.sdf": {
+    "sha256": "ead090f68c9479ae78d03c7597fd2404729980de8164bdf3d3d74be941a2e02d",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/007_ligand.sdf": {
+    "sha256": "9da5bcd41a3ddc376a2ed1fa286e0a27bf0844075bbfaa63eab5ea8c5324f069",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/014_raw.npz": {
+    "sha256": "4d300009f1aafc2cde014836c8748a57ee1ee091e6d6a29b027b410cc4a49b00",
+    "bytes": 1730
+  },
+  "archived_evaluation/ligand_free/004_raw.npz": {
+    "sha256": "c3e07aaddba29b0aa9edb29d8d93d1a29fc358e9880c2c3c552596849564288b",
+    "bytes": 1753
+  },
+  "archived_evaluation/ligand_free/019_complex.pdb": {
+    "sha256": "9e6ab2b73bbe5c3999da41a8855f869dadfff49924ced15b74112681284ca99e",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/047_complex.pdb": {
+    "sha256": "6ced4f1ae4e241be3e4ac3bd5dd2a6cd523d862a19046adbe3c59e8c4a6f7c7d",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/037_complex.pdb": {
+    "sha256": "1c434205647a58bc861e6435fca1ffe8c903dc1edb4b014c441e43ff8f6fea31",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/060_ligand.sdf": {
+    "sha256": "24f80fe2c97ef8dba38df3e4b50c80e72ebe8ba98423af71ad4a80aa60301670",
+    "bytes": 837
+  },
+  "archived_evaluation/ligand_free/057_ligand.sdf": {
+    "sha256": "2ca7ab21eae699c94cfa9db9352e567a80c61da5015171642b75f9fe6098efbb",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/002_ligand.sdf": {
+    "sha256": "bb6b1fa2015964c4965b6ef25af48520819e433bf9e213865ece5a3e508c5f5f",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/000_complex.pdb": {
+    "sha256": "eab272be93114e8532e5b13434829328d32d761bcc5b6071c72723db05fae989",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/035_ligand.sdf": {
+    "sha256": "512b663eb497d84ff968145ade8d42e386a8744e4be8e8b20ec56d87fef84510",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/058_raw.npz": {
+    "sha256": "b3f740f51a041a90a20e0c83d06692f8840c22aa0c3f23f64ba8352008a131eb",
+    "bytes": 1750
+  },
+  "archived_evaluation/ligand_free/048_raw.npz": {
+    "sha256": "3fb8f30e25fac77d39ee15bf7dd1d3fc3a5b908aa6115d4093580453db89a959",
+    "bytes": 1755
+  },
+  "archived_evaluation/ligand_free/032_complex.pdb": {
+    "sha256": "5c931ab3a62c2aba002dc7008c44c6ea778b2e1fea6321fe8854a664f02ce89a",
+    "bytes": 705
+  },
+  "archived_evaluation/ligand_free/042_complex.pdb": {
+    "sha256": "b51f5b999da3d13754f224e81c62bc685c8283054f1ec279a970186a3d637eba",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/005_raw.npz": {
+    "sha256": "9ffd5e94c7eb6c41a4bb205872761091a6fc719bb398c49923b7cc10431a2e15",
+    "bytes": 1758
+  },
+  "archived_evaluation/ligand_free/015_raw.npz": {
+    "sha256": "7fbf837195bfda9ed372919be3db4cfd5c84a3a8f1a1ebea7c8bcb1853e408a5",
+    "bytes": 1754
+  },
+  "archived_evaluation/ligand_free/029_ligand.sdf": {
+    "sha256": "ab487df4d408f7e7dc919d8ca98a9905f56f2b2dee9c0bb4317687f1c7f90565",
+    "bytes": 728
+  },
+  "archived_evaluation/ligand_free/009_complex.pdb": {
+    "sha256": "5c228d18f517645d55d45af56b3db4a561c1910687f0925994d75071c6c8f0e3",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/041_raw.npz": {
+    "sha256": "fd4dfdf87cadc6309877226437db315403a52ad306e0e2415973ef767d937a0b",
+    "bytes": 1749
+  },
+  "archived_evaluation/ligand_free/051_raw.npz": {
+    "sha256": "11cb45cebe259be9509d59733adcccef352cbdd44ddc8cc5c1aa7339e3175817",
+    "bytes": 1756
+  },
+  "archived_evaluation/ligand_free/038_ligand.sdf": {
+    "sha256": "474b21ef86f90f3a072d76106195639874614b08dcdc12966c6357a87c8d9479",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/027_complex.pdb": {
+    "sha256": "957d50ab5b8afa2638bcb1fb12f8aeadb1aeb2d96d1ca06a01030e24d707565c",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/023_raw.npz": {
+    "sha256": "832439b8083f28cdc03f37f37d8566bb91995e844c9a412391e74d626f1d8944",
+    "bytes": 1754
+  },
+  "archived_evaluation/ligand_free/033_raw.npz": {
+    "sha256": "1fbe13d49fa5939e3aad1086f314670691bf91464922f09a3900e98b95e0602c",
+    "bytes": 1755
+  },
+  "archived_evaluation/ligand_free/057_complex.pdb": {
+    "sha256": "260ddc2b1bcd7bc54171a884cf1b2f246f832f381fa85144c8729d06e4493e82",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/013_ligand.sdf": {
+    "sha256": "b9c5f12d5e74171a43dc03620bbf7e02439e1595e41aa81bd54db95fc9f07e15",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/015_complex.pdb": {
+    "sha256": "cb46a6797f06dd8c398de1b2e4fd9c4340e315d1b3dfadb329bf1d1d94d33c80",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/046_ligand.sdf": {
+    "sha256": "8bff7f12f6f2fa0563d7d7e2e8189621d10d28fb8505b599b6a350b16035842b",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/023_ligand.sdf": {
+    "sha256": "c469239931a62f013d8ba73004bd1f866f17b4b5dde92389d55e12b0db01cdf4",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/014_ligand.sdf": {
+    "sha256": "a5e37d32e0e2053685a07ddb11e39a685123170a1242c817712a380b8893e019",
+    "bytes": 728
+  },
+  "archived_evaluation/ligand_free/041_ligand.sdf": {
+    "sha256": "87289291d9c532781016fad5af33d2a704544bc4572838ca6f60efe266f1f544",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/016_complex.pdb": {
+    "sha256": "0b4ca7867c5aaf7a3464a76457a3aa4729fd618dd1dfe7ce4f4da7dde80c7472",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/028_raw.npz": {
+    "sha256": "18b204c0fb8d0a8224e2b05a42e9b5adce658830fa71ba997d69b00f82b62e9c",
+    "bytes": 1752
+  },
+  "archived_evaluation/ligand_free/038_raw.npz": {
+    "sha256": "0f8033a76a9054d80de1a600c6d662383e19e47e1ff4e31663cbd1cabffdb5d6",
+    "bytes": 1759
+  },
+  "archived_evaluation/ligand_free/048_complex.pdb": {
+    "sha256": "eb55a0f1f6c9a4ba9324b29b22ed4d5e88c37a3a34baa644fc3930f92a33be1f",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/038_complex.pdb": {
+    "sha256": "6f1b62d501228cfdc2a7851ed485870717f3d0c9bb29af2ea2c0bb49e977ec86",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/008_ligand.sdf": {
+    "sha256": "9e132db83bd9493eeb5e18afbfd7ee98e55c59bd6439778a95d74a0d5203c736",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/024_complex.pdb": {
+    "sha256": "ae1b233fcba28832e438fbfb7819ac9648a5e88011215678110d0a73c0db05ae",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/054_complex.pdb": {
+    "sha256": "8ef7fce194591014613c1d24b5a0da55acc6452daaacb74e703dff4fa5249d90",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/017_raw.npz": {
+    "sha256": "f725617516ac74f7dec9e27890013d6a4580fb80a5a8c4c11210bbf51d4f0a4f",
+    "bytes": 1758
+  },
+  "archived_evaluation/ligand_free/007_raw.npz": {
+    "sha256": "92767bc0a5e7a1a9c14aeba84caf09322e88f0829673807864e7be246b0a828d",
+    "bytes": 1747
+  },
+  "archived_evaluation/ligand_free/031_raw.npz": {
+    "sha256": "b997faf306beb4301195728cc62a3328a54a843734bbb25755debc1d413aac4a",
+    "bytes": 1753
+  },
+  "archived_evaluation/ligand_free/021_raw.npz": {
+    "sha256": "9a8feb728fba1594acf5eb95123afff5ceabf11b8c054e5551b1f51705b2a3c6",
+    "bytes": 1752
+  },
+  "archived_evaluation/ligand_free/031_complex.pdb": {
+    "sha256": "b1ce0495c851c1b2b25cf8af7fd5396d080e59e71a978fc81b1e41299ee914b0",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/019_ligand.sdf": {
+    "sha256": "89f98532dbb2dc040b37048b29a872955ffc9b6dd0763854dc62dc278ace265f",
+    "bytes": 850
+  },
+  "archived_evaluation/ligand_free/041_complex.pdb": {
+    "sha256": "7e6efdbc2b9281996bc947e63e6c0c94ad4721557e2adbeb211ad265a3e37d27",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/053_raw.npz": {
+    "sha256": "b8b5c01b2a6812cb17e3baab911aaa9ccd3bd5c2fadcfe7541e88ff516025c39",
+    "bytes": 1755
+  },
+  "archived_evaluation/ligand_free/043_raw.npz": {
+    "sha256": "fb28d96c23138ef9f73f9c1302bf583e48ac7d08aafe5254269541bfd1aa9daf",
+    "bytes": 1760
+  },
+  "archived_evaluation/ligand_free/results.json": {
+    "sha256": "964799066d5d08b25d8946cb8402e227c173e3dde4b376158c1083598d55cb11",
+    "bytes": 26641
+  },
+  "archived_evaluation/ligand_free/050_ligand.sdf": {
+    "sha256": "be71a7ac5a78af68ca4efc311b464301ea4744984670e9bc15d0718d6b865d5a",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/005_ligand.sdf": {
+    "sha256": "24c68119615d703a3ff858e5a5ccd0b53b646aaa0420ce4f05941d8bed6720b1",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/003_complex.pdb": {
+    "sha256": "7d2eaa2903b1aad2dccf0fd83dc15e4f5bec7a8249e4c8b1bc04c1a5abb53e2c",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/032_ligand.sdf": {
+    "sha256": "cdfff46c9af2a983eb7db1e3abc5c3b7fe9d352f3297c4797c7a7bf3631a5d6d",
+    "bytes": 728
+  },
+  "archived_evaluation/ligand_free/044_complex.pdb": {
+    "sha256": "7f3566a31eee1d52aa1b4f4caab93054a577531f186fa18fdb85dfaf2d836476",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/049_ligand.sdf": {
+    "sha256": "7a63483fd307f1794b14cdf825b891cb412dda56e97daa345fd6841bc92c6103",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/034_complex.pdb": {
+    "sha256": "fe0889d57e4b1a2468e7c57e487a7056bc4d08028281c819bbdd74dac49fe755",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/020_raw.npz": {
+    "sha256": "99905576edb3213369a96ee5aebdffa8adf62f1a158619b09d8dbd8f599723f8",
+    "bytes": 1760
+  },
+  "archived_evaluation/ligand_free/030_raw.npz": {
+    "sha256": "73e4f95b24363dd9b96bb9c0852f6da05529e699be7e825f01b5ddd371b0a84d",
+    "bytes": 1754
+  },
+  "archived_evaluation/ligand_free/042_raw.npz": {
+    "sha256": "7b217e5292d0a0c9fb3aad6d297dd87ed0ffdaca7e38733fad756dc506d8640d",
+    "bytes": 1747
+  },
+  "archived_evaluation/ligand_free/052_raw.npz": {
+    "sha256": "cf34f52ef483822c74a7f28217f7f3b5e8dd3371922f213926644154d7a8f66f",
+    "bytes": 1754
+  },
+  "archived_evaluation/ligand_free/006_complex.pdb": {
+    "sha256": "e49f8b3abcc6e9c70ec5efbde85bf6c10ef1f29c8ae4fec6bc83cf68efaaaa33",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/055_ligand.sdf": {
+    "sha256": "a75ae0d1382ddddbc28e7e7de1f66459d0f08ad4dd899e05caaa5a804786998f",
+    "bytes": 837
+  },
+  "archived_evaluation/ligand_free/062_ligand.sdf": {
+    "sha256": "9baaefee98cce77b17b40dd3fa04fbab35fe905a006ee6d4a49cecc275675e9b",
+    "bytes": 728
+  },
+  "archived_evaluation/ligand_free/037_ligand.sdf": {
+    "sha256": "edc6845c6cada64131d2855038fcbeec016148841e2b9c2fa86a631d59986e32",
+    "bytes": 837
+  },
+  "archived_evaluation/ligand_free/028_complex.pdb": {
+    "sha256": "44d6bdcad52746a274d18d9bc2d15c835136bbdd3e53296250b2bc5d1d098819",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/058_complex.pdb": {
+    "sha256": "bd00727120fbaae04775eadf3f49369a40728ba118b6dbb9215c9f76fb9f2e5e",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/013_complex.pdb": {
+    "sha256": "8c2ebce2a5ab45eeeee4a08a582c935a92b2aa680c8d00591aa6be8ce8abcd2e",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/011_ligand.sdf": {
+    "sha256": "7a42bbb8ce62990ee9ccc1cc4fadad6df1b9bbb416b677381c147e3b1d169977",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/026_ligand.sdf": {
+    "sha256": "db130f865af127e4fa1a8d114a895b77a8d245e9d90a5903edc21c3faf2bcaba",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/063_complex.pdb": {
+    "sha256": "0e7a445454cc549718e94dd6e618ee377d8493561ea5533064756cf7c9b96290",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/039_raw.npz": {
+    "sha256": "62bf8060119dd26c10e58ebb7208747dfc7127ef58db4a3fd1a39391735d4b61",
+    "bytes": 1752
+  },
+  "archived_evaluation/ligand_free/029_raw.npz": {
+    "sha256": "77cf3273b26a044f688a901c38ea7cf134220895b459900b9723d2d9ec379640",
+    "bytes": 1735
+  },
+  "archived_evaluation/ligand_free/044_ligand.sdf": {
+    "sha256": "47d38402e05618c5fef9092ca59190a21d0606809af6bd0d7b1a599dbd4f0500",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/051_complex.pdb": {
+    "sha256": "271e24ae694ebfa28d437624db78c30295cc476531ce415504a516ce7d1e017e",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/006_raw.npz": {
+    "sha256": "316e0360f04d65fff9b6c769d960b2c20748c99b5b8953be494a35989fe3f308",
+    "bytes": 1747
+  },
+  "archived_evaluation/ligand_free/016_raw.npz": {
+    "sha256": "8de7849e521d920d077523bf8150880889f3ab660d0735c88e11acb828a55548",
+    "bytes": 1744
+  },
+  "archived_evaluation/ligand_free/058_ligand.sdf": {
+    "sha256": "207a8c62f84950cab9a5ab3ca8b45a6ae1ef7a036dcfd005eea99029d94452ec",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/021_complex.pdb": {
+    "sha256": "e560b687ab956b1528486ca51ad5d8eaa9d5230937dbf6a8c11473112211f309",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/061_raw.npz": {
+    "sha256": "b0c1bdf7c91f4adb87a54ae91a2c1239175ab30479cd7d9090dc03cecc028b3a",
+    "bytes": 1758
+  },
+  "archived_evaluation/ligand_free/061_ligand.sdf": {
+    "sha256": "f141181184b80bb2acec38a9970b756d7ebcbf72c7fff4c47325b268a52e0ca8",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/013_raw.npz": {
+    "sha256": "0413793e6eb710cf1e536b3c7bf51a1ffcee32a64130c3a77f72c2f07d944efd",
+    "bytes": 1750
+  },
+  "archived_evaluation/ligand_free/056_ligand.sdf": {
+    "sha256": "b15d6809d6b02909063d9e05a3df93e564d073553bae35ba220cdea1fa0e4cdd",
+    "bytes": 837
+  },
+  "archived_evaluation/ligand_free/003_raw.npz": {
+    "sha256": "ef7ee3847816e9fe861f8b3617f56ceb15f3b6a2bbcf18d84fc304113dad22eb",
+    "bytes": 1754
+  },
+  "archived_evaluation/ligand_free/014_complex.pdb": {
+    "sha256": "f52f017f5ecf8f650c49109dd335009f11247e2303eeacc056db49eb75aeee1b",
+    "bytes": 705
+  },
+  "archived_evaluation/ligand_free/003_ligand.sdf": {
+    "sha256": "8f5d0225fb17879459b5b7d5c97349da678158636ae17bc4e9f85cc2f007d496",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/034_ligand.sdf": {
+    "sha256": "530bbc44240f30e54c578b356d48ba99ad0281813a8d3270d50e44e33758ef52",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/008_complex.pdb": {
+    "sha256": "0db8257afbf1dc056dd60e6d7841d2774dbcbc5ca78ea74624714e5436ec0859",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/056_complex.pdb": {
+    "sha256": "ef5fd6e119da01755fc1c2c23efb33954b07a6c16d818fd50c74c68ab0e354a3",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/026_complex.pdb": {
+    "sha256": "445b111fddc1cfc4312ebb7b624e483a4a2964e552380c86029617a921337547",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/028_ligand.sdf": {
+    "sha256": "26ad06f17a5658d0a3a65fedc3ca07d877e06a464f53b35b604181c6fc372532",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/039_ligand.sdf": {
+    "sha256": "6cbbb88de7195d962c412111fdb72418cbf68aec525a35c87720d60a7d3ae2b0",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/043_complex.pdb": {
+    "sha256": "7c2b168444059f7e0418292f1b19c2ad4166d9cff0e9fb2f17796410aa72ef40",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/033_complex.pdb": {
+    "sha256": "83468c3f08813e67a843388c177e4aebd31e15365c6af09314ace120cc074b57",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/001_complex.pdb": {
+    "sha256": "8caab5c015a0324d693ee6f025b4e035d1ede2774537fc0d4a3f5426888be9fb",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/025_ligand.sdf": {
+    "sha256": "4b89a6075a315bdc742b910cf486903749e44c16ee836b1445ea66d3151fb6ff",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/012_ligand.sdf": {
+    "sha256": "438a87bab63f09a3f66625db07bbb855379965b0593b8a999b1da5f1b2f14a9b",
+    "bytes": 728
+  },
+  "archived_evaluation/ligand_free/047_ligand.sdf": {
+    "sha256": "08c2a8460afa88e7c8472883e512e25df39bca98175abd2c1ef13223db89a99d",
+    "bytes": 798
+  },
+  "archived_evaluation/ligand_free/035_raw.npz": {
+    "sha256": "a523114ce03f769e56d68ad7364ed2fa2ecdcb331ddb59c24e7da5b3eefe21aa",
+    "bytes": 1755
+  },
+  "archived_evaluation/ligand_free/025_raw.npz": {
+    "sha256": "4612f64759e86b4a66520d4b96417f82035f2a9280ece788d7e440eadaecdb8a",
+    "bytes": 1755
+  },
+  "archived_evaluation/ligand_free/057_raw.npz": {
+    "sha256": "4fda91c068925864764a4f0395c702ee752dc453ac7303e0be7e868f3e9fddb0",
+    "bytes": 1760
+  },
+  "archived_evaluation/ligand_free/047_raw.npz": {
+    "sha256": "ab0a1365408be7d12d02ab8e6db5b9cada650c3f4bda5cae79dba2614f66d99f",
+    "bytes": 1747
+  },
+  "archived_evaluation/ligand_free/018_complex.pdb": {
+    "sha256": "bee62b1bd21e283c79b708a9f58bb05a9faa038dbdb50bde61308aae6a82c0e4",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/036_complex.pdb": {
+    "sha256": "d5a5ad840aad5e62b0ace21f43c16f62f9449837e3988e238abb0c7917bd8114",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/046_complex.pdb": {
+    "sha256": "bffc9dcf7c31c987c75f3355322ef5286a6053eca9125b9b962668c1816d9281",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/024_raw.npz": {
+    "sha256": "d6ddd916b34aeaf0422b6330557dddefeff0924dd14473a21ea349107ef9e52e",
+    "bytes": 1751
+  },
+  "archived_evaluation/ligand_free/034_raw.npz": {
+    "sha256": "0c81cc1256cba2831f5e8dc210814331ecf3a6cc8ff6ab3def82b3446060275a",
+    "bytes": 1748
+  },
+  "archived_evaluation/ligand_free/017_ligand.sdf": {
+    "sha256": "c7d0ae9493f4709b8b0c46125c45f399b0c9e53f88de8beac4aaa648c762ab43",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/020_ligand.sdf": {
+    "sha256": "ee245fb8e96910bf520e0d5d3de88e96fcb3a73c5c6fef685a902e14a2e05485",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/004_complex.pdb": {
+    "sha256": "197eb3c53554d594f89fb5d26834b1be5fc1997da44d36c9ebe57361f2c5ae12",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/046_raw.npz": {
+    "sha256": "607737c6a210df62781d810abe5f7fc5f2fd5349b052a881f0fda3ee43d36b38",
+    "bytes": 1754
+  },
+  "archived_evaluation/ligand_free/042_ligand.sdf": {
+    "sha256": "fd9f79026a8a50dd8ef6811ae091c65b3fbc73c6038ad76ecda10c4266c2d11e",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/056_raw.npz": {
+    "sha256": "2064d428f76999c6de61e2ff7ca43d3210a83eb0fa6fe9120c5cf2c4be7692f7",
+    "bytes": 1760
+  },
+  "archived_evaluation/ligand_free/061_complex.pdb": {
+    "sha256": "965504fa3174232f4b0ea47306bf3e30711f3e42af1586cc1805240d570a7dcb",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/053_ligand.sdf": {
+    "sha256": "14fff32253fe48012d3e24e3c059564e1e190adae9482f9515ca069e22848e23",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/060_raw.npz": {
+    "sha256": "10e7a766f3bc15f2204dd842c10283587d83a890a3e25f5c0375f505eefc62ac",
+    "bytes": 1749
+  },
+  "archived_evaluation/ligand_free/011_complex.pdb": {
+    "sha256": "d4450f4efa2c3dfeb7ae2ba3221b04222c6756bd95b8f3d9af213d37302b9fda",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/031_ligand.sdf": {
+    "sha256": "7df202e8a6cbc8904c654034ecdb2c8d884f43082d3cd90b99edf5b32c83fe41",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/006_ligand.sdf": {
+    "sha256": "38f1fb1192f9576c38e54a6a79d9d981305891e0be825d515125576369a9640f",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/002_raw.npz": {
+    "sha256": "fcd56ae1d5bc36630c8fba7faa733b52f73a68c391b5e1b5c9c24c4b259f169c",
+    "bytes": 1756
+  },
+  "archived_evaluation/ligand_free/012_raw.npz": {
+    "sha256": "1b0412f73944707e5fafd663068e52bd08efb46190b85a88ec44909656ccad99",
+    "bytes": 1735
+  },
+  "archived_evaluation/ligand_free/protocol.json": {
+    "sha256": "f699f7f1b73f91956a0ef63dd1fe9992aebcc66278b92a004849aa7ca1daef6c",
+    "bytes": 5104
+  },
+  "archived_evaluation/ligand_free/023_complex.pdb": {
+    "sha256": "4e469c59748148271746796d0f0c3b34435bbc3798881f3783ad0d1340cf284f",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/053_complex.pdb": {
+    "sha256": "13cc2c283055fbfd17eb198556e977405062cd3509a282148f4a0b6a90f926a7",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/ligand_metrics.json": {
+    "sha256": "4378045068f61111b7d179991fff018d1909153fad3c4f54d95b3e45d95a350a",
+    "bytes": 48328
+  },
+  "archived_evaluation/ligand_free/020_complex.pdb": {
+    "sha256": "24d47ecc1fa980554c0ed81ce0337396c8b225008b7db4a377aedbc929a963fa",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/048_ligand.sdf": {
+    "sha256": "f60327631c7d22177a1af22399fc38c472f638fdae973c8b3bd4b1251febc397",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/050_complex.pdb": {
+    "sha256": "240ee4984eaa274ac079b9ba365c53568883afc90e59a173e369ba848d5e7468",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/009_raw.npz": {
+    "sha256": "91746880d4445604278639f4d7ea8fde108896515f1b78b1f61a6d33d608c076",
+    "bytes": 1740
+  },
+  "archived_evaluation/ligand_free/019_raw.npz": {
+    "sha256": "f1c24614a478f4de9ebcc2b2fca703b63d3feb2204c0b1c1561f9343380771f0",
+    "bytes": 1750
+  },
+  "archived_evaluation/ligand_free/054_raw.npz": {
+    "sha256": "45a3b3f9759732716e12e5a6e88f8884e46bd6b237ff78b3eeb09b1d0d25ee16",
+    "bytes": 1753
+  },
+  "archived_evaluation/ligand_free/044_raw.npz": {
+    "sha256": "a33651cdce4479f5184fb837e9f2b820aa5dfb649f4829c3e754028123544ffb",
+    "bytes": 1749
+  },
+  "archived_evaluation/ligand_free/054_ligand.sdf": {
+    "sha256": "a238071b2e64c5173ee85b4cdea8790cf7fde2aa63ccdd1995e8becba863b4f4",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/036_raw.npz": {
+    "sha256": "22f53dbf2c39e0d753641ff79d12a520d4b945ca83512f54b65833d1b02817c5",
+    "bytes": 1744
+  },
+  "archived_evaluation/ligand_free/063_ligand.sdf": {
+    "sha256": "301f8210216071b744ab51538ca37c670eab757f5612a50cd05366df96d78e13",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/026_raw.npz": {
+    "sha256": "42bb8e854179c54ecd3886581c73f3c916d5af18e41b9a163d0df9e53a6aac77",
+    "bytes": 1749
+  },
+  "archived_evaluation/ligand_free/062_complex.pdb": {
+    "sha256": "2f05a0db5e1501ee870b73542199acda84c56e4f5ce1aefcb81d4d887b343560",
+    "bytes": 705
+  },
+  "archived_evaluation/ligand_free/036_ligand.sdf": {
+    "sha256": "8d1f98bc62c2ed0561a62d6d2a6943132b261f2fb430a506cd5addefaae46bce",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/001_ligand.sdf": {
+    "sha256": "c1bc2be7613f54b30e8cf0001ec20f038d9564e7f0e02ee051a9ec3466aa2fd3",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/012_complex.pdb": {
+    "sha256": "2cbb6f967f9c7a0c882f49e2d6f81b323b747523ee8b8d702bc87122a6b8bc38",
+    "bytes": 705
+  },
+  "archived_evaluation/ligand_free/010_ligand.sdf": {
+    "sha256": "66eba1587b7efd906f135366b7cc7a8cdac6bfd8746630e33322f3fdf418462f",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/027_ligand.sdf": {
+    "sha256": "03bf36056db3ee98a5c833b12f4451368b0c0804b6640619aec9755d437c7d66",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/010_raw.npz": {
+    "sha256": "92a6e823ffc9df1ce754bf9e1c725e172b3ca76b6f1917f24b5fde235ab834f9",
+    "bytes": 1754
+  },
+  "archived_evaluation/ligand_free/007_complex.pdb": {
+    "sha256": "f1774d40e2ac2e346927effc5711e0410756de4564d66818646ab3c7bd80d755",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/000_raw.npz": {
+    "sha256": "5301d042da6ea3ce349e9fd2e0205434ad67bd3b3fd6c23be10905deaa376d02",
+    "bytes": 1754
+  },
+  "archived_evaluation/ligand_free/045_ligand.sdf": {
+    "sha256": "ca5bef5a8ce97a33d5065abc0f95a7e1d1263fd177e90d820245d64940661dba",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/062_raw.npz": {
+    "sha256": "2fe8629efa0a3bef3192378b20b87b3011212491f09b888682d87b0cef2f8e53",
+    "bytes": 1731
+  },
+  "archived_evaluation/ligand_free/059_complex.pdb": {
+    "sha256": "4faa9a67dda3e239f348f37f6b8739299f4610b100aec398db71f1836b30af33",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/029_complex.pdb": {
+    "sha256": "ab179454405111bcaab15ae4cfb042bb4efb84b4ba41c7827dff4a23bfcdcdb7",
+    "bytes": 705
+  },
+  "archived_evaluation/ligand_free/035_complex.pdb": {
+    "sha256": "c2db8f7f973a839f24fd149fd8b6aacb3669f4857966957e78008effc8b2408c",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/059_ligand.sdf": {
+    "sha256": "bb11c27d5f7d3ff4d99b0974c47abd40a13277a57898db7d06b8d91edfacc195",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/045_complex.pdb": {
+    "sha256": "59e4d749f4c44c75766d06cd94e5ea7b5873076ae06706a836f33205dc0ccd32",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/001_raw.npz": {
+    "sha256": "bea664aecbed23927bde9d0ca3546500688e5e50388de3e9a5a50476bc74fbc8",
+    "bytes": 1751
+  },
+  "archived_evaluation/ligand_free/011_raw.npz": {
+    "sha256": "57bd3d1684f8745391257be9333a23290ed23df24250b0b3a3c808ee36af9fdd",
+    "bytes": 1757
+  },
+  "archived_evaluation/ligand_free/022_ligand.sdf": {
+    "sha256": "cf0bfa78282f1c52d4ae9a535a14ce0be8e1e38b9f6a04a20ab7ef805db1d453",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/015_ligand.sdf": {
+    "sha256": "87246f78ffc793ea3a4c20072b175a536a087920d71e1f2413768bc9893e989e",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/002_complex.pdb": {
+    "sha256": "36245d4eaf945c5b9c604e77744b959b178553e0b79949e3d5c4c0f11cd11d0e",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/040_ligand.sdf": {
+    "sha256": "28bb34ba8b11f759395daaff79c63870994096cb8574c591187d1bc3de94c59a",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/063_raw.npz": {
+    "sha256": "e2b7238584344791372ac7990647c6436c8e20f6c179317bf2f42632a100725c",
+    "bytes": 1750
+  },
+  "archived_evaluation/ligand_free/040_complex.pdb": {
+    "sha256": "cbf93022fca3bfa619bd569a5648e8247d83789dba16f224ea142d59c5b1f1e1",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/009_ligand.sdf": {
+    "sha256": "572c5d71dcb7131ac1e9d7573e254acc4f3fcb61b72460df2f833bd0de3a1091",
+    "bytes": 811
+  },
+  "archived_evaluation/ligand_free/030_complex.pdb": {
+    "sha256": "ad4817203df27490a8e21523eda0bce67cb8915bd1c90958de250ee31ec4a8cd",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/055_complex.pdb": {
+    "sha256": "60dde2da7925c2164fe46b15fb920411dc7c68832ce9733dfe351ddd76941f2d",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/025_complex.pdb": {
+    "sha256": "59f863c45801037e4a446b7cb67abff689efe08fa1113a35995e7e57fa2aef61",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/018_ligand.sdf": {
+    "sha256": "d24b966a62a42871624587aea31ca3aea1a76cc34fac8379f16b7d0ee72d5206",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/018_raw.npz": {
+    "sha256": "2255fbc53e118dd9c5b408dbe54cd7e0e7eae0ab08a46910f69d243b85375308",
+    "bytes": 1752
+  },
+  "archived_evaluation/ligand_free/008_raw.npz": {
+    "sha256": "55b61fd173e79562b0f3d4c49e0009a1306d367604781490098bb024c981019b",
+    "bytes": 1759
+  },
+  "archived_evaluation/ligand_free/017_complex.pdb": {
+    "sha256": "6bdebb13197986b88c42aafd65ddcc4f3182eefd6c6071335bd87a0b4f8ce3cb",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/045_raw.npz": {
+    "sha256": "1ac1a8f4d68b6d215d3de606c297678294be69b1726dcf0196ce36d54a230b27",
+    "bytes": 1753
+  },
+  "archived_evaluation/ligand_free/055_raw.npz": {
+    "sha256": "e52a28068cce3376c9d768934daf7c0387d4bb1052b279bdf3f9a233b915c4b0",
+    "bytes": 1757
+  },
+  "archived_evaluation/ligand_free/051_ligand.sdf": {
+    "sha256": "0fc829c78ddac920b1c63e9148054a1f67c62e3a7e0e01c17a397f45e435b2d2",
+    "bytes": 837
+  },
+  "archived_evaluation/ligand_free/004_ligand.sdf": {
+    "sha256": "bfc2dfa66a8af0791edc937e84612f35376033d41807567bbb0fe0d3bd073c38",
+    "bytes": 824
+  },
+  "archived_evaluation/ligand_free/033_ligand.sdf": {
+    "sha256": "20856f38ed53e8c2b008979e4bd3783cad4406649966506c42f3104afad70c17",
+    "bytes": 798
+  },
+  "archived_evaluation/ligand_free/039_complex.pdb": {
+    "sha256": "eaf8ff274f416618dbac3eacfa9b00b98b22e57d558ba4f497b221d0c0cd1bf9",
+    "bytes": 784
+  },
+  "archived_evaluation/ligand_free/027_raw.npz": {
+    "sha256": "c7dff826bb3f81a581ad82ab43d216f6442f7ea291c2f0a9816a1abf669a313f",
+    "bytes": 1760
+  },
+  "archived_evaluation/ligand_free/037_raw.npz": {
+    "sha256": "faf305469d84e11878288ffb571bb6206ea19f04969fd6dc45f6a407ab29a472",
+    "bytes": 1754
+  },
+  "archived_evaluation/ligand_free/049_complex.pdb": {
+    "sha256": "51b41c31b4d5b3d7cbe4c01a26e2e9fe637a8455994991186ab4ce9ea3eee5b0",
+    "bytes": 784
+  },
+  "archived_evaluation/protein_to_ligand/010_complex.pdb": {
+    "sha256": "3916c2dd00c77eaa5c4300fbc8d4fb1a1b03594588f6621abde1836812c7ee82",
+    "bytes": 37440
+  },
+  "archived_evaluation/protein_to_ligand/005_complex.pdb": {
+    "sha256": "c32fa9571b97c6373bb12a49ee0adbcd597cff2113f474158089a729fc01493a",
+    "bytes": 71647
+  },
+  "archived_evaluation/protein_to_ligand/007_ligand.sdf": {
+    "sha256": "adde199fe29bc5ad983d0a363039375fbf6b630ebf280f5bcfa0d72d100c4e5e",
+    "bytes": 1034
+  },
+  "archived_evaluation/protein_to_ligand/014_raw.npz": {
+    "sha256": "84c15f220c36064f40cec52c909e20deb3d79ebe3c3422ee089e1e60ca442961",
+    "bytes": 11512
+  },
+  "archived_evaluation/protein_to_ligand/004_raw.npz": {
+    "sha256": "88f74b7496df57d786fc357f2cd2578187eb93eb9c056267fa2b712c24127ada",
+    "bytes": 12348
+  },
+  "archived_evaluation/protein_to_ligand/000_complex.pdb": {
+    "sha256": "50e521a955cfce12a73e21169cd30368f3d4ccb73aea387f7d3655b801c5c74e",
+    "bytes": 68408
+  },
+  "archived_evaluation/protein_to_ligand/005_raw.npz": {
+    "sha256": "b7b6dfb6bca8c864e40e7bf75bd9ecfbb49cd120b6f4d3a0dd6a127a4c80869a",
+    "bytes": 13306
+  },
+  "archived_evaluation/protein_to_ligand/015_raw.npz": {
+    "sha256": "6087872a9fb4f328ac9477b555585bb58091746653602ccaa87b181ac218def8",
+    "bytes": 7408
+  },
+  "archived_evaluation/protein_to_ligand/009_complex.pdb": {
+    "sha256": "01e99ecda4f38b960e4c819a2075f0de72769ecb6b6d8710d6c0b142726836dd",
+    "bytes": 71489
+  },
+  "archived_evaluation/protein_to_ligand/015_complex.pdb": {
+    "sha256": "4366ac01b38eda55bb560a42fc08f74b737214bb1f98eff995dd32273cd33e9d",
+    "bytes": 36097
+  },
+  "archived_evaluation/protein_to_ligand/007_raw.npz": {
+    "sha256": "8d9e66a60eb09ea31dcd41d4392872f4e70e4e3c41edfc197d4d96c447e74dc5",
+    "bytes": 6870
+  },
+  "archived_evaluation/protein_to_ligand/results.json": {
+    "sha256": "97fe97843b51da9f3f41a7a3c19ff4a1723d83c4c679ae2bd8d808475967c0eb",
+    "bytes": 10786
+  },
+  "archived_evaluation/protein_to_ligand/003_complex.pdb": {
+    "sha256": "3c4950ad83a3595996044fb1f8e4e43c7f60c00be0bf7465b4bc1ef3b4551c19",
+    "bytes": 74807
+  },
+  "archived_evaluation/protein_to_ligand/006_complex.pdb": {
+    "sha256": "1a8bf3784e223ac9b98dd57f5c41839bdc865913a2ab16a43a1b26d2f387d845",
+    "bytes": 54583
+  },
+  "archived_evaluation/protein_to_ligand/013_complex.pdb": {
+    "sha256": "969b09fe56737fecda8933b234a1b884a8db0e69e31d3b2b6e494e7a252c04db",
+    "bytes": 74333
+  },
+  "archived_evaluation/protein_to_ligand/006_raw.npz": {
+    "sha256": "431dbbcdbeadc70a08d7f31dc4a9c567d97abcb61385477967791bf09660b685",
+    "bytes": 10607
+  },
+  "archived_evaluation/protein_to_ligand/013_raw.npz": {
+    "sha256": "59ac2dda2fa1e727245ac651f6d0ddb074d6e6c65b461408a18f7e15c890f16a",
+    "bytes": 13859
+  },
+  "archived_evaluation/protein_to_ligand/003_raw.npz": {
+    "sha256": "7e3c7e41a20c202cff474e5770b61ab13c25e324f8a9e643d1e0d470ccec9bb7",
+    "bytes": 13840
+  },
+  "archived_evaluation/protein_to_ligand/014_complex.pdb": {
+    "sha256": "c87eda86f87e658fe17ce3fc4c41b229891bb46653574489493a2ec2e72a8215",
+    "bytes": 56479
+  },
+  "archived_evaluation/protein_to_ligand/008_complex.pdb": {
+    "sha256": "70451e4bd2e2c5cfe61b7fb3852f6bd9d64135d276553d6e4b2e776e0083ef2b",
+    "bytes": 23378
+  },
+  "archived_evaluation/protein_to_ligand/001_complex.pdb": {
+    "sha256": "cbbb856c750d8508e012b8a26f8b56c22f311269f025d8faf7bc72664368c67e",
+    "bytes": 77414
+  },
+  "archived_evaluation/protein_to_ligand/004_complex.pdb": {
+    "sha256": "91183c2dc06cad6edfde145f9620f60796663127b1252de7a7becc266c349f0b",
+    "bytes": 66433
+  },
+  "archived_evaluation/protein_to_ligand/011_complex.pdb": {
+    "sha256": "b03e78ed06955b392b10b5a85f1bb3ea230520387e12e81549fb42814dfd4e5b",
+    "bytes": 72753
+  },
+  "archived_evaluation/protein_to_ligand/002_raw.npz": {
+    "sha256": "80ec5fa2e411faddf02ab7692647087eea316dbbbf93c7da0921a37996c21985",
+    "bytes": 13713
+  },
+  "archived_evaluation/protein_to_ligand/012_raw.npz": {
+    "sha256": "2192b4ceb3cea8588c4eb1be9803bfbe9ca7d691967da59fdebc879d997979e3",
+    "bytes": 11762
+  },
+  "archived_evaluation/protein_to_ligand/protocol.json": {
+    "sha256": "6e3b1d41ed1890e62f3cab3ebdc0f219aa410dd1a69aeaecccb1865c0467553e",
+    "bytes": 5115
+  },
+  "archived_evaluation/protein_to_ligand/ligand_metrics.json": {
+    "sha256": "6707731100877450f4861a291c5e1a7d429182657e73ef8b3a7365c99f3063e4",
+    "bytes": 5119
+  },
+  "archived_evaluation/protein_to_ligand/009_raw.npz": {
+    "sha256": "fdd5925c391a319e6a2b0948f329617353f077b350361553be7f8be4ad4e7556",
+    "bytes": 13164
+  },
+  "archived_evaluation/protein_to_ligand/012_complex.pdb": {
+    "sha256": "a549437472eaad86f2ed544fa80b922e3fa085fc426e80928e463a35dc64566b",
+    "bytes": 60745
+  },
+  "archived_evaluation/protein_to_ligand/010_raw.npz": {
+    "sha256": "a7db0a013c066f78c961886c47fd93e542debec6167cc0e4605add2e55706520",
+    "bytes": 7829
+  },
+  "archived_evaluation/protein_to_ligand/007_complex.pdb": {
+    "sha256": "cbd72e3f3d4b47609316934d52cbadcb1ad4d41f7cdb2078459df531d03885b2",
+    "bytes": 32937
+  },
+  "archived_evaluation/protein_to_ligand/000_raw.npz": {
+    "sha256": "22210031b52e1aed297494e5f04760f90ae824c42df38bc588ce8620d8b2662e",
+    "bytes": 13225
+  },
+  "archived_evaluation/protein_to_ligand/001_raw.npz": {
+    "sha256": "4e998c4a7dfc2da530ad9f50ec8cb530db5fa56f5a5e4c9a10b9a98fd499489e",
+    "bytes": 14062
+  },
+  "archived_evaluation/protein_to_ligand/011_raw.npz": {
+    "sha256": "29cc18c6936f7081ea10759a31f1d6630958831f21823f49682ff38664d47906",
+    "bytes": 13418
+  },
+  "archived_evaluation/protein_to_ligand/015_ligand.sdf": {
+    "sha256": "f66990e1f3d0b045a86cc01e91cd8c33a9ef285b9d1876574baf78c76bbf7682",
+    "bytes": 1366
+  },
+  "archived_evaluation/protein_to_ligand/002_complex.pdb": {
+    "sha256": "4fc2c6bbfa19762aef6c4f5f5ab3cf438181fa3ee7c15c4372c160c8cad119e7",
+    "bytes": 73622
+  },
+  "archived_evaluation/protein_to_ligand/008_raw.npz": {
+    "sha256": "271936ad5ed733261b694c5f80d1a8ad085ad7f52607b46eaf91a4406cf4330e",
+    "bytes": 5536
+  },
+  "archived_evaluation/ligand_to_protein/011_esmfold.pdb": {
+    "sha256": "508160cb18b56a2c6212d4999c9fa89be7c50429368696147891f8d359f78563",
+    "bytes": 54879
+  },
+  "archived_evaluation/ligand_to_protein/010_complex.pdb": {
+    "sha256": "b1a1f33bd960fcf9e88435506a87cf0416c9abae1b69f4b8732ab4eafb499e35",
+    "bytes": 32700
+  },
+  "archived_evaluation/ligand_to_protein/003.fasta": {
+    "sha256": "d832843ed9e6f098be3ddec2519d2adfbf8ff1da76f36bc478f9d1c306e19c9d",
+    "bytes": 118
+  },
+  "archived_evaluation/ligand_to_protein/000_protein.pdb": {
+    "sha256": "39d35db1af314d7a67487300df4e4464fd5bae631b9c9ab031eb51bcd67643bd",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/001.fasta": {
+    "sha256": "db7951440101ec75444dcff7ce8c94516943b14c011fa0a923823df65562f298",
+    "bytes": 118
+  },
+  "archived_evaluation/ligand_to_protein/015_protein.pdb": {
+    "sha256": "045411e8dea04c48828ed2c25c176d833a8e7480227d624911c0ed2bcaf51349",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/004_esmfold.pdb": {
+    "sha256": "5aef8c01b14f67dbb5d0de1b0f2b20a901b25f73e7a350a8b9a40e3ee70c3ddf",
+    "bytes": 62250
+  },
+  "archived_evaluation/ligand_to_protein/005_complex.pdb": {
+    "sha256": "bb034ab864d19e8653c225038195ab481926ba7aa619c7845b3a571b538488b4",
+    "bytes": 32463
+  },
+  "archived_evaluation/ligand_to_protein/014_raw.npz": {
+    "sha256": "e45f1964e17c02a4ea091df7cbef92eb2fdd3264a6cf775ba2711e82860856d4",
+    "bytes": 7938
+  },
+  "archived_evaluation/ligand_to_protein/004_raw.npz": {
+    "sha256": "9f87b6a7c558a626a7538841630360984bf420744dde488ff8d187ba3d8d9498",
+    "bytes": 7056
+  },
+  "archived_evaluation/ligand_to_protein/009_protein.pdb": {
+    "sha256": "c6b138638f349ac23eafa4956632f179461344cc3ad2f7182401600a32d74636",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/000_complex.pdb": {
+    "sha256": "8360f9072470ceead45e57463fa58c16b0c064f3a0b37347f74bb1f2e7c0d195",
+    "bytes": 34596
+  },
+  "archived_evaluation/ligand_to_protein/001_esmfold.pdb": {
+    "sha256": "db162682ad6ff6f6efeda10a3792ff638ba752e5913a9b5335ef69df0f339d01",
+    "bytes": 64437
+  },
+  "archived_evaluation/ligand_to_protein/010_protein.pdb": {
+    "sha256": "3de9eabfcbb4137fabc2be4450f7151adf5c0233e3d94197fc633ad10b85bfae",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/005.fasta": {
+    "sha256": "dddc4c31154cf95c2b26ce81d7caa84067f16a876ebea8a52217feec483f7e12",
+    "bytes": 118
+  },
+  "archived_evaluation/ligand_to_protein/005_raw.npz": {
+    "sha256": "f29efe8a7df137bae9ec553c69a84d95b990cd51e8446255fd1b9461c48fe90f",
+    "bytes": 6974
+  },
+  "archived_evaluation/ligand_to_protein/015_raw.npz": {
+    "sha256": "7fdb863204763c39d5a03cb01b0d34f8b7fdce66ebd1ff2d9ac6ba3932c814c1",
+    "bytes": 6760
+  },
+  "archived_evaluation/ligand_to_protein/008_esmfold.pdb": {
+    "sha256": "0bff5309549ddc68420a5720e5040a9c9e9a23e6cc2ffcb849784dc265489d78",
+    "bytes": 56256
+  },
+  "archived_evaluation/ligand_to_protein/009_complex.pdb": {
+    "sha256": "dbd920a2962ba670d86f19639af6d71c69b0e665937d3be91f71ba8ffa606073",
+    "bytes": 31989
+  },
+  "archived_evaluation/ligand_to_protein/007.fasta": {
+    "sha256": "c4a43de1bdecac0aecfd7d10a027f576e9b99115c7f33e3dd64e8220840dfffa",
+    "bytes": 118
+  },
+  "archived_evaluation/ligand_to_protein/005_protein.pdb": {
+    "sha256": "eb780f01343bed107c03d8f5e767acaffd7517f4a8393764237b84b4dce00479",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/015_complex.pdb": {
+    "sha256": "37f6a2017b0910695e0c9b26c3dced6898d0474d553a51dfd93812f79ae8403a",
+    "bytes": 31673
+  },
+  "archived_evaluation/ligand_to_protein/014_esmfold.pdb": {
+    "sha256": "d59b27734868b077a343f1892295f0dba627c671b15452ef9b887b5dc39cdd64",
+    "bytes": 46617
+  },
+  "archived_evaluation/ligand_to_protein/000.fasta": {
+    "sha256": "e9d57e03c009dc5926295fbdfffcc2c0b2c985fb1c2d199f2c86a8cd61979d03",
+    "bytes": 118
+  },
+  "archived_evaluation/ligand_to_protein/006_protein.pdb": {
+    "sha256": "31715e0776162fd28ca8be9f5a14843986ed30078bca21a1cb42b44cf91b4e26",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/007_raw.npz": {
+    "sha256": "37e2a5a03d16e3e67369e9192074cfa6825edb26ae23276424a5894ff80d714d",
+    "bytes": 6643
+  },
+  "archived_evaluation/ligand_to_protein/002.fasta": {
+    "sha256": "dbf49d4bf54c1fbc912a286aebdb86cd52a2def7f5cf700539c950aadbeffa6d",
+    "bytes": 118
+  },
+  "archived_evaluation/ligand_to_protein/013_protein.pdb": {
+    "sha256": "53f36b7965ab085e7987703ed1b9522174ab2e3fe7d2e888d981e2304eb2c293",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/results.json": {
+    "sha256": "b0f9a52e04cfef5d5864165df669b0de946227f5483410198baac3d81ca92362",
+    "bytes": 21223
+  },
+  "archived_evaluation/ligand_to_protein/002_esmfold.pdb": {
+    "sha256": "e3c5461ffab3552e4b688b2966521666c6207831d675b9cc0a3ef908c4781043",
+    "bytes": 66786
+  },
+  "archived_evaluation/ligand_to_protein/003_complex.pdb": {
+    "sha256": "1ec635d916e58ec5478a14fc199d1b083db868f06540dc99bfd1acc32e72d9b0",
+    "bytes": 32463
+  },
+  "archived_evaluation/ligand_to_protein/006.fasta": {
+    "sha256": "6ef5eaa16271ab280eb80c4405af563f0217dec40d7cb761748710f98e183e6b",
+    "bytes": 118
+  },
+  "archived_evaluation/ligand_to_protein/006_complex.pdb": {
+    "sha256": "06084f671330da3884a7dd417c902969e32c942c7025e0285328c6396dc418db",
+    "bytes": 32779
+  },
+  "archived_evaluation/ligand_to_protein/007_esmfold.pdb": {
+    "sha256": "875d945a31f2e2b0e1919125cb361599eb6bc8e68ae85f8326bad9270760932b",
+    "bytes": 65490
+  },
+  "archived_evaluation/ligand_to_protein/003_protein.pdb": {
+    "sha256": "da73588a3255dc902448688f77df6b806f112e686041404744eb983ea8e63404",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/013_complex.pdb": {
+    "sha256": "c92dc684b8cf58c53e784c255845fdd048b8f9c6f7e4786651dff77dc70236e8",
+    "bytes": 32621
+  },
+  "archived_evaluation/ligand_to_protein/012_esmfold.pdb": {
+    "sha256": "381f0025c769779e3267963615d24c1e826d0d9c363877a442fa9117b4ef97af",
+    "bytes": 62736
+  },
+  "archived_evaluation/ligand_to_protein/004.fasta": {
+    "sha256": "872b834b00c1ffa8cf86bf7438cc88c1692521a8fd3b977556b7664701cf5687",
+    "bytes": 118
+  },
+  "archived_evaluation/ligand_to_protein/006_raw.npz": {
+    "sha256": "1b361981d83735cb19e955548bfba3bd9b4977d4fafb5820c971fb6d5d7059fd",
+    "bytes": 7144
+  },
+  "archived_evaluation/ligand_to_protein/008.fasta": {
+    "sha256": "2b61cfd0f83749aa4c8226314ba2abe86d5ffe8aac801189d2a23b18fd8a23a1",
+    "bytes": 118
+  },
+  "archived_evaluation/ligand_to_protein/004_protein.pdb": {
+    "sha256": "02f8f32fb39e17ea0802c39db6675d9c5af9bfddc2a457cdedf434ae16c0f81c",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/esmfold_metrics.json": {
+    "sha256": "9284ae89dab6fde155bdbaef2107a28e5bc20dc52b025181e68171ade624bfca",
+    "bytes": 7043
+  },
+  "archived_evaluation/ligand_to_protein/015_esmfold.pdb": {
+    "sha256": "fbb09fde06e091462ff54829aec634060728ae9d2cff0c540e23f47be113dab5",
+    "bytes": 55608
+  },
+  "archived_evaluation/ligand_to_protein/013_raw.npz": {
+    "sha256": "cad4f8565a0913310e9eee9f6f6abe2e9822b30adaa93b2197193614d39d0cc5",
+    "bytes": 7052
+  },
+  "archived_evaluation/ligand_to_protein/003_raw.npz": {
+    "sha256": "f4b274fc830519a224e5428aef93a4eb4c0302d56b095c14883c5f2adc93ae52",
+    "bytes": 7021
+  },
+  "archived_evaluation/ligand_to_protein/014_complex.pdb": {
+    "sha256": "ed8e8b1fecb56e5fefe6cefe3bdadb5b3d80b38d74419add531df2f3a7dbcf01",
+    "bytes": 35307
+  },
+  "archived_evaluation/ligand_to_protein/011.fasta": {
+    "sha256": "a8b325642ef5ccc22e1fac4d62c12363aab392a5a62a2f6056667c73323d4181",
+    "bytes": 119
+  },
+  "archived_evaluation/ligand_to_protein/008_complex.pdb": {
+    "sha256": "bd53fae6ac5dfba90e94f7d00cbee81b7f866f947f9a0f85d46df595d0225da5",
+    "bytes": 32226
+  },
+  "archived_evaluation/ligand_to_protein/009_esmfold.pdb": {
+    "sha256": "ac39852cd2bbccadcc49a569b565acfe780c698d383507231feec03ff78609e0",
+    "bytes": 68325
+  },
+  "archived_evaluation/ligand_to_protein/esmfold_progress.json": {
+    "sha256": "6126289dd2e3e27344231b1d444b37cd141ba2e2b9131f6dd766dd28e48e2aba",
+    "bytes": 5676
+  },
+  "archived_evaluation/ligand_to_protein/013.fasta": {
+    "sha256": "3544ccb6d2e1008dbbb991ffcebf4a5f1a3722388eda21f442c82f63fd73f8d0",
+    "bytes": 119
+  },
+  "archived_evaluation/ligand_to_protein/000_esmfold.pdb": {
+    "sha256": "60fe1200d507b7cef4146f7d8bff83e1266c520286ca0fd43782462459ab6a09",
+    "bytes": 48399
+  },
+  "archived_evaluation/ligand_to_protein/001_complex.pdb": {
+    "sha256": "d73874b9a9fe3625ac531687d78da452c1ba790a7337407d97ccaaf8ef6230da",
+    "bytes": 31594
+  },
+  "archived_evaluation/ligand_to_protein/011_protein.pdb": {
+    "sha256": "53afdc6fac2f0c5385a6ce4c0c3a558439e637db5776d972fd0edfc87e4f84da",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/008_protein.pdb": {
+    "sha256": "60966f47255ee10d3922ab649d6eeb519995daf4108e5a8b92817733c6ee4ca2",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/014_protein.pdb": {
+    "sha256": "23b8f176c4fd8ec735b4eccc39592bbfd5fc598b9ff2563f81acc66d91a5707a",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/004_complex.pdb": {
+    "sha256": "c450fc2c38d4c70cffa0560ae38015cdf08c5bb62043d1abc7beded6b9f2d020",
+    "bytes": 32621
+  },
+  "archived_evaluation/ligand_to_protein/005_esmfold.pdb": {
+    "sha256": "5ff3eb0dc43cdf5a52c1def643f1b5875b8c288fa28e4d4c78f7624bae84ee63",
+    "bytes": 47589
+  },
+  "archived_evaluation/ligand_to_protein/015.fasta": {
+    "sha256": "f5966eee414f441bdb7d778d4ee4c071d3b76cbe7c0695bc064c551d55087bbf",
+    "bytes": 119
+  },
+  "archived_evaluation/ligand_to_protein/011_complex.pdb": {
+    "sha256": "74f01f76e08f29cbe8e285a2cd44198721df523333cee565529bd32a433a7450",
+    "bytes": 32305
+  },
+  "archived_evaluation/ligand_to_protein/010_esmfold.pdb": {
+    "sha256": "bb7b05b4745fcbe039e74f55aad01d13bade9db3f3c11a5551eac6b56a88fbe1",
+    "bytes": 54555
+  },
+  "archived_evaluation/ligand_to_protein/001_protein.pdb": {
+    "sha256": "3e24d6712bd760058e0daf254324b47a16b3278fedfd07cd97c5f240bc4e3d16",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/002_raw.npz": {
+    "sha256": "e67542bca02976d727c8333296de310088b754d8f427be68a27c582a4bd59973",
+    "bytes": 7099
+  },
+  "archived_evaluation/ligand_to_protein/012_raw.npz": {
+    "sha256": "023d3327126228e7416bfa970149edee62055b44718852a451ff0ba22ce4ac6e",
+    "bytes": 7333
+  },
+  "archived_evaluation/ligand_to_protein/protocol.json": {
+    "sha256": "cb85ed679576e060a76c5034e3d1d24e0e7620d2ce6c3b85ee6680f09947858a",
+    "bytes": 5115
+  },
+  "archived_evaluation/ligand_to_protein/012.fasta": {
+    "sha256": "a09ad03e04094c4931502d65d57419ff3187fd83eef117481a30dc296d37e024",
+    "bytes": 119
+  },
+  "archived_evaluation/ligand_to_protein/009_raw.npz": {
+    "sha256": "495f56bc0710259a1d7fab73ab55d699eab303c75249214734d3307d4b774427",
+    "bytes": 6846
+  },
+  "archived_evaluation/ligand_to_protein/002_protein.pdb": {
+    "sha256": "5634f641582e551446d22365c8473884a31e783b57a950f4efba87d5e7f10e41",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/013_esmfold.pdb": {
+    "sha256": "11ab9ac8d575d489cdaefce4e206319c748a02a84880bf04be231bf2ffcf3b9a",
+    "bytes": 59982
+  },
+  "archived_evaluation/ligand_to_protein/012_complex.pdb": {
+    "sha256": "2fd7116a077221e71e58ca8acadeb90e2574bb9512b62ebd44dabb81af5bd2b4",
+    "bytes": 33569
+  },
+  "archived_evaluation/ligand_to_protein/006_esmfold.pdb": {
+    "sha256": "f0b8e92d9072238848a4a5d037035ca667b10aea0a478f9bcd7d2d635a9a23ef",
+    "bytes": 50505
+  },
+  "archived_evaluation/ligand_to_protein/010_raw.npz": {
+    "sha256": "f46c86db135f86600638eee62692ceb3d6e02e043a4582d4cfbd8a107b00283d",
+    "bytes": 7086
+  },
+  "archived_evaluation/ligand_to_protein/007_complex.pdb": {
+    "sha256": "52687cdec1f1336c9635a0a3f34560e892aed90d5d1b40b09643d71f9a88b512",
+    "bytes": 31357
+  },
+  "archived_evaluation/ligand_to_protein/000_raw.npz": {
+    "sha256": "bd6567880efdf25294755bd17dc599c0aa269113378f5abe3ccac547da930865",
+    "bytes": 7678
+  },
+  "archived_evaluation/ligand_to_protein/009.fasta": {
+    "sha256": "a1c4038d24065d216fc783bbed8ee9297bccb29a809e7886256aa6e8a878cd47",
+    "bytes": 118
+  },
+  "archived_evaluation/ligand_to_protein/010.fasta": {
+    "sha256": "e7ec84f01221382440a860cce32e20b9e5e9d621a90e737d7fce9353d9ac5cfb",
+    "bytes": 119
+  },
+  "archived_evaluation/ligand_to_protein/012_protein.pdb": {
+    "sha256": "04b6c2dfc12736128979bcb25e3cdfbfd0d75110979f32fa48f95c589b46225e",
+    "bytes": 30399
+  },
+  "archived_evaluation/ligand_to_protein/001_raw.npz": {
+    "sha256": "683e2cb2e185bc7a2ff57085e8b7e836266b78881f9126a36822090d03b72124",
+    "bytes": 6717
+  },
+  "archived_evaluation/ligand_to_protein/011_raw.npz": {
+    "sha256": "0b9b247960abd5bb02a6b0e8ec868835445eb1dc6eaf267873f1274c71ffccb2",
+    "bytes": 6950
+  },
+  "archived_evaluation/ligand_to_protein/002_complex.pdb": {
+    "sha256": "1dd0acde1f27a7e90a77922d8b8a0d5bba33f653bec88a26eb9540109370f538",
+    "bytes": 32858
+  },
+  "archived_evaluation/ligand_to_protein/003_esmfold.pdb": {
+    "sha256": "fc34bd0fd456f7fe4cc5ca226a8f90949be9ea51661f2e589fdc2e5669932229",
+    "bytes": 66705
+  },
+  "archived_evaluation/ligand_to_protein/014.fasta": {
+    "sha256": "86ea7193d6ae967bc2acc3b30044934ddb71dcd1f010286ce9856fd9c59878a3",
+    "bytes": 119
+  },
+  "archived_evaluation/ligand_to_protein/008_raw.npz": {
+    "sha256": "267acb2e041778c298571e39216b4a73cbc9bc987e41b0e8d3c641a03f256a6e",
+    "bytes": 6931
+  },
+  "archived_evaluation/ligand_to_protein/007_protein.pdb": {
+    "sha256": "c23dc50ee5e8c4355c8a361de9a9bf25313b45fa621c7c80740c001423d9fe14",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/027.fasta": {
+    "sha256": "46bb857a7b99ff6ccfbfb9c3ef408624e9b16c62c330ddb3f162e999d2720cb5",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/023_esmfold.pdb": {
+    "sha256": "51ce9aafc082e1058263ebc180134166324a9e15c6e4fc78639ab25686274a36",
+    "bytes": 64761
+  },
+  "archived_evaluation/protein_free/022_complex.pdb": {
+    "sha256": "1bbdd0c1620fda6b3dd1b214ec30fc592f0a868980cd88affddfd35fe94f2e84",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/022_raw.npz": {
+    "sha256": "82c5ddf3469f360b7a2054a7cf71f4a8ccaa150f93fa267e06e4355439e76bc0",
+    "bytes": 6335
+  },
+  "archived_evaluation/protein_free/011_esmfold.pdb": {
+    "sha256": "0f3dd55d366649470fa999d437669bc28e67db73a00ec1592518a42353408dc2",
+    "bytes": 56418
+  },
+  "archived_evaluation/protein_free/010_complex.pdb": {
+    "sha256": "00bb7b7462e75dacc4ccf6cbc56dee7a90d9fb0add17c19dee1a6b861f623df6",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/003.fasta": {
+    "sha256": "f189e8a7aa579260e7169dc3e50e1db788110ed9556ac0bb4425374ce76a0d3d",
+    "bytes": 113
+  },
+  "archived_evaluation/protein_free/000_protein.pdb": {
+    "sha256": "d2d4cb15c29c3bce0650bf7f6331db2663355dd9e51975b36b0fcd162a52d072",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/001.fasta": {
+    "sha256": "1c0fa305b8cf0b03eb056e90f052934d7a81b152758547a805022be1f7187d0a",
+    "bytes": 113
+  },
+  "archived_evaluation/protein_free/015_protein.pdb": {
+    "sha256": "bb48f9087820fec71c4677e95d83c60da4f882dadb5204bb04f0870e85b58b22",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/004_esmfold.pdb": {
+    "sha256": "cc320cab10696a9811e0bf8659cf466a6cf411f89d9940465daf847d80378318",
+    "bytes": 54393
+  },
+  "archived_evaluation/protein_free/005_complex.pdb": {
+    "sha256": "56f181f68ab26e1bea9142f3fe25d4580d84048cac33856fcd5f95498dbf9bc5",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/014_raw.npz": {
+    "sha256": "7dcd3072a056f7fdfa2fac667b3f6efff21541f9d48de70b9e567eb1af2d9817",
+    "bytes": 6348
+  },
+  "archived_evaluation/protein_free/004_raw.npz": {
+    "sha256": "dc6fe2de3a176fd9554818c3bf8297bcb2fbec2c83545095ef95b02d9e393df4",
+    "bytes": 6335
+  },
+  "archived_evaluation/protein_free/019_complex.pdb": {
+    "sha256": "ebd92d92335913484cdb5cab323029e45756ffcad9c8418d2c45365c56819864",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/018_esmfold.pdb": {
+    "sha256": "c92051aa29dd3aed55272ed6315a178a83441d190a635d51962113d6a46c5026",
+    "bytes": 63546
+  },
+  "archived_evaluation/protein_free/027_protein.pdb": {
+    "sha256": "aed38d11b1a840fa03fefaf5495a0b31d4d2e80c41f16c33058e7123bc7451c5",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/018.fasta": {
+    "sha256": "437ffcb373522a76071820909922a2e7a435463f3838711db9a80e8c6d649d80",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/025.fasta": {
+    "sha256": "2e36446980024b217b3b2c43906a9d0cd11a9ccad20f4bdf23073169d4d2b762",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/009_protein.pdb": {
+    "sha256": "fe224044440ec7f724db5b9d8c055c67a41a84122e717b2a023836be9957c6c4",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/000_complex.pdb": {
+    "sha256": "843c77d40295db47dffe18e688e5f6afebf6b5e4a2c53ff6a11caa728ad56c11",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/001_esmfold.pdb": {
+    "sha256": "b6c9169b09831490db0bb0f02d2d970150e312833270531e8ff7ae9a03333c31",
+    "bytes": 58767
+  },
+  "archived_evaluation/protein_free/010_protein.pdb": {
+    "sha256": "5325b4aa6f0284a08a88fbedb1687dc0897e1c596ff10a3c0f3e8504dc72004b",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/021.fasta": {
+    "sha256": "ac15ce32ec4e296839f692943e537c249f14ac378e3baff200afb8c30a027588",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/005.fasta": {
+    "sha256": "09ff2944e46cc56afe750680b6453a42fa6606037e81e224447307136e156fd5",
+    "bytes": 113
+  },
+  "archived_evaluation/protein_free/005_raw.npz": {
+    "sha256": "9302bceb7d37c959f4c8d2e0237c6b4d8c489837e72a8afee69134614b15367d",
+    "bytes": 6304
+  },
+  "archived_evaluation/protein_free/015_raw.npz": {
+    "sha256": "5ddde7e3d0516744dc63aa59b4500fa41d32e269f2a761bb2889124995c435a1",
+    "bytes": 6334
+  },
+  "archived_evaluation/protein_free/022_protein.pdb": {
+    "sha256": "66279e8240a8c7d5946cfb7482291c43ecee6682ba6a7191580251fff44080a3",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/008_esmfold.pdb": {
+    "sha256": "a7fbba7b01f51f82fdbb114e947e30ae33e70f9ad649f8aba28f4e44b8948bc3",
+    "bytes": 62979
+  },
+  "archived_evaluation/protein_free/009_complex.pdb": {
+    "sha256": "6f537d1bf3f8999aa3f8c9924193a29530d10c64d692ce04c88a152137ee8781",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/027_complex.pdb": {
+    "sha256": "4783571fa5e34dc91e258dbb15d946ee899b83a8eb9b6f3f80d4921b005ad5e9",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/019_protein.pdb": {
+    "sha256": "cbd5c9ecc24391e08cfbc1b0af28d43fd8aee008849a0b9169373923dcba81e2",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/023_raw.npz": {
+    "sha256": "e67a3e982a24c4c7a5a82cb0edaa92e18a73ff9fcd7b91476afc84f6378da641",
+    "bytes": 6323
+  },
+  "archived_evaluation/protein_free/026_esmfold.pdb": {
+    "sha256": "ab85e0a843b95288da3b878a0e151225f7d9fbb02c9facb02afcfade495aaeff",
+    "bytes": 62817
+  },
+  "archived_evaluation/protein_free/007.fasta": {
+    "sha256": "ecea6c2fb2779d85b34add9ea49358f74348b87aeb00fba4c16a307ee86ef934",
+    "bytes": 113
+  },
+  "archived_evaluation/protein_free/023.fasta": {
+    "sha256": "37117e419f90d329c83b647c496b7e9309224304f39382bb9bdc9591821f3c17",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/005_protein.pdb": {
+    "sha256": "c52367da2ee3b99ca6db7ba81680273cfdbc2378eb7a8c414ab88082faa7049b",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/015_complex.pdb": {
+    "sha256": "7ff939eee35738eb49d4701cb54bf31f4f0c2fe56dac44966330cd2c1217abd9",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/014_esmfold.pdb": {
+    "sha256": "619ff8f502502a0cfd483312b1d7ad2757cdead8662bb9036117f3d863c74b2c",
+    "bytes": 63870
+  },
+  "archived_evaluation/protein_free/017_esmfold.pdb": {
+    "sha256": "c1ce1da301be82c8eba65491ba1485ee9a3aeb9a54504e5fffc139efd61812a7",
+    "bytes": 64518
+  },
+  "archived_evaluation/protein_free/028_protein.pdb": {
+    "sha256": "62051e7fa1ab00abe0f353c0f594ac455ce740fea54b506d485a8fe2528ba1b1",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/016_complex.pdb": {
+    "sha256": "ed1c363ca5e4339208d004ff2340b613b18d5a161f19220e1f7093fc8c9b324d",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/028_raw.npz": {
+    "sha256": "859ab0643697182d8235c5f59db8eb871658d20d14f859f0bcf49ce9225656c8",
+    "bytes": 6358
+  },
+  "archived_evaluation/protein_free/000.fasta": {
+    "sha256": "65bda05101ebf6f2fa8c6cd2ef804f96e738562e4b499288dcde4ca2b6ec2bb6",
+    "bytes": 113
+  },
+  "archived_evaluation/protein_free/006_protein.pdb": {
+    "sha256": "2d601b45e82a666e2b9ce7e6fb2f289c0e019680789553629bfc2ff810561b74",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/025_esmfold.pdb": {
+    "sha256": "1bc5c2e6ec5604cc2e022109720a0a24e072398b3584cb79da6eca033d094808",
+    "bytes": 60792
+  },
+  "archived_evaluation/protein_free/024_complex.pdb": {
+    "sha256": "466a454015c8c643e19a044240fe619a564c34bbebadca8a372578e2662be57c",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/024.fasta": {
+    "sha256": "87b7714ff288fbf326233d379d93fc383f2de3db5e559828ce84fc409a78b921",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/019.fasta": {
+    "sha256": "090f39a4143cbf0cdb1c62371b44c6fb0fc89b22ebda7e00f2cbb72bcbad5fab",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/017_raw.npz": {
+    "sha256": "d350df34fd0ad0796fb56dd0a1a6d5c7076aaf2bf2f586d084a9f7e547ca0718",
+    "bytes": 6305
+  },
+  "archived_evaluation/protein_free/007_raw.npz": {
+    "sha256": "2012516675e507102dea166667c4d525a28e4633d511ab5cbc48212b98c717d2",
+    "bytes": 6355
+  },
+  "archived_evaluation/protein_free/031_raw.npz": {
+    "sha256": "7d36e3eb21c3cd953daa1bb6f564c836c63ce99285c9650784a71aff96982269",
+    "bytes": 6325
+  },
+  "archived_evaluation/protein_free/021_raw.npz": {
+    "sha256": "c92ed3fb339014a5dce1fc43cb5b34ee30ae997fe39e14db766368063d2d7021",
+    "bytes": 6332
+  },
+  "archived_evaluation/protein_free/021_protein.pdb": {
+    "sha256": "fb7de7492f045c52fa752c49a43e3a9491f1286d731a03dae943f3bac0ca9f8c",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/030_esmfold.pdb": {
+    "sha256": "06182a2e3b1f73aab5f9ff45ecf9a6bda291b32457071cc617165c6db58b517a",
+    "bytes": 52044
+  },
+  "archived_evaluation/protein_free/031_complex.pdb": {
+    "sha256": "5715b516ad5ffedace4a274cee128c4c3cbd1543829bc4b6cef92c17eaf19699",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/026.fasta": {
+    "sha256": "60236a24a5ca8fad1d2bf88eab849ebce1e6aa8a5668bb7e81a3a27264f6ef4b",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/002.fasta": {
+    "sha256": "d5c3b2fd2183cd4e79e2cec212a53e7afc30699fa167cc7b9b20caeaec28a385",
+    "bytes": 113
+  },
+  "archived_evaluation/protein_free/013_protein.pdb": {
+    "sha256": "9904c348c367599f72b68c56c69d51c5608eb36cc3b88089b4c6550a7936d0a9",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/results.json": {
+    "sha256": "6d87c59ff0a2a514f16346dbb87740ee1f74331afc8dc3d8076ac9d027d59432",
+    "bytes": 34916
+  },
+  "archived_evaluation/protein_free/002_esmfold.pdb": {
+    "sha256": "be8f8b5eb5df6a9ef357e41fa6581cce061d02648b9105bf16fbf49c8e6b2faf",
+    "bytes": 56013
+  },
+  "archived_evaluation/protein_free/003_complex.pdb": {
+    "sha256": "bec2cf1f208293bb9b780750c5bfe69c63fb0df7078b146ebea8697851bd3d2b",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/006.fasta": {
+    "sha256": "c5ff7248c97e93a59afe73db97e69fe03447c60243ff6a57a9222d1a0a9d860d",
+    "bytes": 113
+  },
+  "archived_evaluation/protein_free/020_raw.npz": {
+    "sha256": "1d09f1848b635750c635de902c7e8bc2a08e0cd3335af7d8930510ba0bf4357f",
+    "bytes": 6338
+  },
+  "archived_evaluation/protein_free/030_raw.npz": {
+    "sha256": "374e86dd5a8a5ee6c8f40436ce88967198ab9c9472bcc3ea758190a4ce189bc3",
+    "bytes": 6309
+  },
+  "archived_evaluation/protein_free/024_protein.pdb": {
+    "sha256": "8e16cfe38fb98848823d143fe1602d3e17a0b9f5f04dddec0f3a88844a94d23e",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/006_complex.pdb": {
+    "sha256": "d67b2266ae5e925b654c4f90c54a62430a79ec3cb8e231c198c4840f4e490b7e",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/007_esmfold.pdb": {
+    "sha256": "ca847688cb0b2f2f65cc024a6370c057fc05a55291c7c12da69aefc267d00c6c",
+    "bytes": 62574
+  },
+  "archived_evaluation/protein_free/016_protein.pdb": {
+    "sha256": "db368bd44f0ad3a712480bdb182cd6851ce295e241ef07e179952ad70a4b3f4d",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/022.fasta": {
+    "sha256": "ac6d07dfaafc50a6f06fa9a8e3b285cd7503a43bf8901287a0d40344f06c4ae0",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/029_esmfold.pdb": {
+    "sha256": "40c10ef8afbd84fa9a0459602d4be237671eb6682deda581d71ed5c389d7b7d3",
+    "bytes": 54231
+  },
+  "archived_evaluation/protein_free/028_complex.pdb": {
+    "sha256": "1d898c181553b49ce9c92521c71a359a97d4c3500b1fe9145577f45805d14885",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/003_protein.pdb": {
+    "sha256": "74c9a69a8c9b20f82fa96e6a87e40a70e70c229dfe52d9b19254f40ba8a7cf00",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/020.fasta": {
+    "sha256": "4d8a6f857357c19eec075f76e4ef6dd89004c29e462989597ee5b9ebb695d42b",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/013_complex.pdb": {
+    "sha256": "c6ef4cff85d804331a90603a89722bbd8f8307e4b24d67692a8b4aa9babfe6c1",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/012_esmfold.pdb": {
+    "sha256": "c9e354a4741b67eb5b183689bf85bc171fd5a838fb95e706828fe4be1e923588",
+    "bytes": 66219
+  },
+  "archived_evaluation/protein_free/029_raw.npz": {
+    "sha256": "1c5526b7ec02ba8ca05652c27c534f3297b7b864546da97b36e9c32fda96c9ad",
+    "bytes": 6316
+  },
+  "archived_evaluation/protein_free/031_protein.pdb": {
+    "sha256": "af06a9bbd104c11c72b0fd919d8cf5741e1a37e3ce86c3c721ffafaaa9b9562d",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/004.fasta": {
+    "sha256": "b9d10b5b32a6744b7e2d55c0637e016139580d47628606f76f8935429c6dd5d5",
+    "bytes": 113
+  },
+  "archived_evaluation/protein_free/006_raw.npz": {
+    "sha256": "26942e4ec21bd6228169c6313f9a08f62e5c73d9df86b3cc10849494f68a6b3a",
+    "bytes": 6337
+  },
+  "archived_evaluation/protein_free/016_raw.npz": {
+    "sha256": "a7c0db7ff6a52a21a2a788f6f6a2cde3391761a3f6b26707386d42823671ba45",
+    "bytes": 6333
+  },
+  "archived_evaluation/protein_free/021_complex.pdb": {
+    "sha256": "b62b7c3df0a847d3ff38e9cb01b6cdca3da0b9c5c46beeb6dc1d3762ba3d00fb",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/020_esmfold.pdb": {
+    "sha256": "a6cafb854f6f17433f9663358eb7b231860df1e972aec0b5cd8743f1c8819656",
+    "bytes": 62736
+  },
+  "archived_evaluation/protein_free/008.fasta": {
+    "sha256": "9d99ed6e943819cbd37c4af1af05554f5c007eeedb21b78fadd8fe890833c0ce",
+    "bytes": 113
+  },
+  "archived_evaluation/protein_free/004_protein.pdb": {
+    "sha256": "f9d1fb4f599bf7a4e683c5f3d97fb7cbf1132024f4287d8af004aad7936112dc",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/esmfold_metrics.json": {
+    "sha256": "ed5cb68dfd14e313ef3a3048a578c0c8eb2e0c7c043763bcde7b27b62371f597",
+    "bytes": 13210
+  },
+  "archived_evaluation/protein_free/015_esmfold.pdb": {
+    "sha256": "ee7830d8d7fce32c0bdd909ae6b3c251a3e2ff746ce1797690bdb831b20a19b8",
+    "bytes": 55527
+  },
+  "archived_evaluation/protein_free/013_raw.npz": {
+    "sha256": "60c140f4ef631a4beda83e6579fc26499c3d1923c1b6b92944690599b100068a",
+    "bytes": 6340
+  },
+  "archived_evaluation/protein_free/003_raw.npz": {
+    "sha256": "72df2f7e9bc411d52a1efc89bb5d2faad08456180d3ebd9d15449562d192a96d",
+    "bytes": 6305
+  },
+  "archived_evaluation/protein_free/014_complex.pdb": {
+    "sha256": "ef490905bcbdc2c711e4bc758b133293b48de721a18b7c761f662e6fc5981d8a",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/011.fasta": {
+    "sha256": "bb50c57d9b8e99ac45f5291e81fe6ce46ddc10cccab6a753c3eca465a8d6a1a6",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/008_complex.pdb": {
+    "sha256": "dca763e4c48e85194d19e6d3467ddde978ca8e87fb97a13e47386cd3b866dfac",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/009_esmfold.pdb": {
+    "sha256": "d1c595f96b4bf67c4dde82fb6d87a5ac56c0cd64818433295d8833def88311e4",
+    "bytes": 59253
+  },
+  "archived_evaluation/protein_free/027_esmfold.pdb": {
+    "sha256": "353e8233fdaf197c313b914346c2872b8c600850f3bd1544c61f3206cadc6e54",
+    "bytes": 64599
+  },
+  "archived_evaluation/protein_free/018_protein.pdb": {
+    "sha256": "f1ed5a6af018ac70161509977a4a2b1e2a52f7b1f979ed7a66c4fc595631e1bc",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/026_complex.pdb": {
+    "sha256": "2a7175dca18317f2c4c9ea46d00c7015ded7ee4b1c6b24b687aff887c66e1ce2",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/esmfold_progress.json": {
+    "sha256": "f9f701b392f9644ad350e8dfb93a78d8f8d677d9963a3ec7c4405ce47423963c",
+    "bytes": 11487
+  },
+  "archived_evaluation/protein_free/023_protein.pdb": {
+    "sha256": "329b77a8faaa5cf5132dc0106e36d9f0a3ce3e69176ac0fae549634a9bb2abd7",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/013.fasta": {
+    "sha256": "80405438a8bf2da1151a4841e5d5e935f75325a848bbabd8abba8fc59cfb8097",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/000_esmfold.pdb": {
+    "sha256": "65ad9dc5e370d416325ef621cf7a69a9609b434e5a0b48b715d56f4dd497db04",
+    "bytes": 65895
+  },
+  "archived_evaluation/protein_free/001_complex.pdb": {
+    "sha256": "e7120f6464c9350fb56f5fbf5e0e835a62299f1b855e5fb57e621f1356869bb0",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/025_raw.npz": {
+    "sha256": "546125b5e2ed88c734f623f7eff1f45795b4c598a6febf05d17fd11bd96c633c",
+    "bytes": 6324
+  },
+  "archived_evaluation/protein_free/011_protein.pdb": {
+    "sha256": "3e831aff4a0ad920ae416b2c8cfd825ad52821f51ea0a55a103973c074965f50",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/026_protein.pdb": {
+    "sha256": "ac99fcedbc700ff18245c9687677e3d3280d655b4ed54c5308d38a65ff753af9",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/019_esmfold.pdb": {
+    "sha256": "7f5c3fe254bfd7ca8c5e362e5f350d55bb77adf3d43085f5a0ab938089a1a49a",
+    "bytes": 62736
+  },
+  "archived_evaluation/protein_free/018_complex.pdb": {
+    "sha256": "ac99736a6166f7ad076ed446da3b369334dcccb0e64e767c8d4f676cea484e15",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/008_protein.pdb": {
+    "sha256": "cc822bb2c88424e4ab8f236d48542ef11e142081794fe17dfddc55208cb5e7d1",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/024_raw.npz": {
+    "sha256": "06ec12c2096314912d4a45cbd3827703089b94e303a47f35ec30bca9fe59ab02",
+    "bytes": 6331
+  },
+  "archived_evaluation/protein_free/014_protein.pdb": {
+    "sha256": "e108d16f45f6a3d9b49e314a32f9a559b4e2570b4dc0fa1b41b928ef0d6551a6",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/017.fasta": {
+    "sha256": "6d874f0a12620b066b3990a031a7759dca0c113ee6a03d11e9dd488eb2afd171",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/004_complex.pdb": {
+    "sha256": "79f2f091330785df0f0c10967179b196d0c81cbcb93d8a80bf0fa24fd6e99f95",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/005_esmfold.pdb": {
+    "sha256": "b2c2b622859f5b30f5ebbd75a8265664f83333eb4e7e067708670ccd5443e5c9",
+    "bytes": 54798
+  },
+  "archived_evaluation/protein_free/015.fasta": {
+    "sha256": "d00d673630f9789c8c87613cdf451fcf38a4d8e388e76b8e382b9f6ee80705bf",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/011_complex.pdb": {
+    "sha256": "991b64e316d992ca81c185e4967a612b4768de9252a0edce3f129d01d5efb028",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/010_esmfold.pdb": {
+    "sha256": "4f67ef0f98b071f402258ffb903da4a494e2c40c21d9ac6bd6205f13d577aa96",
+    "bytes": 63465
+  },
+  "archived_evaluation/protein_free/028.fasta": {
+    "sha256": "3af9c04724e3f9f3787eac3295bc8515972d022b8b47b3cb4d071c78081f512c",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/001_protein.pdb": {
+    "sha256": "8cbf45fb918fa19e86176008599fc5f5fe9ff102cc42d276f0479de4fc313e35",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/002_raw.npz": {
+    "sha256": "7207456179c9d3a64ca9a988e254e178560d86cb4616f33b4f1bc28afaf4bc6b",
+    "bytes": 6325
+  },
+  "archived_evaluation/protein_free/012_raw.npz": {
+    "sha256": "cc16e4b47ed2b27512452ce2b6edafded5422dd3c9809fd2a3f12538ed5f5e2d",
+    "bytes": 6320
+  },
+  "archived_evaluation/protein_free/protocol.json": {
+    "sha256": "2fb1d293d21aa62b0886981e635a43a0e960979d00ef35e5f2e6db6837ac5102",
+    "bytes": 5105
+  },
+  "archived_evaluation/protein_free/023_complex.pdb": {
+    "sha256": "f5fa96d75f80dfc20a51d4dfc339d401181e2cfd32974f429df8ebab42075e71",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/022_esmfold.pdb": {
+    "sha256": "c37cb52b824ee9b7e62e74ef113612864979d0f54eaff8ffc1a7c4f82a286c95",
+    "bytes": 65733
+  },
+  "archived_evaluation/protein_free/031.fasta": {
+    "sha256": "765321d0010c6f647ff908dfcb8d703a3601799174bd682f2a4fd91b941ad683",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/012.fasta": {
+    "sha256": "5b6cb0c613dd5afce3a5fb25fbf040b86c38b20dd94375fbdffc5d57b0723dbf",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/030_protein.pdb": {
+    "sha256": "0de68a9fc7cd77e2e7c80aa8d6ef112bc937f2583182211f19ed99371bd24197",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/021_esmfold.pdb": {
+    "sha256": "f97d561bdb1999761771ea6b41b00061538388c0c97d57a983b7351c7271d4cd",
+    "bytes": 63141
+  },
+  "archived_evaluation/protein_free/020_complex.pdb": {
+    "sha256": "ea682c2f37be4bd1da67f51e6433232a348415e45a73e2eeefd2f5231945bcaf",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/009_raw.npz": {
+    "sha256": "bd605883b0b0211e93a504d224d192354e7a73811ab5a29473e8ac8629bf3464",
+    "bytes": 6330
+  },
+  "archived_evaluation/protein_free/019_raw.npz": {
+    "sha256": "23b3f730c59eb566d0a7dbfafaa1e04b86baae630e4ebb2ead22ac3b267b8098",
+    "bytes": 6345
+  },
+  "archived_evaluation/protein_free/002_protein.pdb": {
+    "sha256": "143dc2e733ba901df0b2faaa8bf08693d2e466390cb18673127a6b0590d71a16",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/026_raw.npz": {
+    "sha256": "038beb91aae52bd29a1a3ff89b28334e73b84744ab6840fd9b79f0ccf58ebd9c",
+    "bytes": 6333
+  },
+  "archived_evaluation/protein_free/013_esmfold.pdb": {
+    "sha256": "4bda5471bd6c44c7ad1cb59f8f7e40e787df78cb67fc0d7e44fe9762e762e673",
+    "bytes": 63951
+  },
+  "archived_evaluation/protein_free/012_complex.pdb": {
+    "sha256": "e1e867e55fbe46eaa694527e59772fe047fff100a8d56245bb208204e7718025",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/006_esmfold.pdb": {
+    "sha256": "84d79cdd4896185db083cb02cad350737e3ad8dc29132b6bc2acabea8f8556ca",
+    "bytes": 65085
+  },
+  "archived_evaluation/protein_free/010_raw.npz": {
+    "sha256": "e3496d5a9ce17b38123a1d1419f1909674ca216b38141172c24c738e763a774a",
+    "bytes": 6318
+  },
+  "archived_evaluation/protein_free/007_complex.pdb": {
+    "sha256": "298163b5ac27398c76133e3f46ac35f9cab86760ad85e53aaf70de16b59fc014",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/000_raw.npz": {
+    "sha256": "28cb634b97f65f657ee073d04384db737bedad33faf6a47bcaae693fcb4d7063",
+    "bytes": 6325
+  },
+  "archived_evaluation/protein_free/029_complex.pdb": {
+    "sha256": "09dbfcc340720f109f33cce5918b75427823c720ec6db83b4788f27eeb18d208",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/009.fasta": {
+    "sha256": "dd4bb5b3072978e8748397c0ce608820d9af0d11e4e03827f34703fd5a696ee3",
+    "bytes": 113
+  },
+  "archived_evaluation/protein_free/028_esmfold.pdb": {
+    "sha256": "b3d354ee69e01cd25fabfeb895f452bc6909878c6f9b7240752133c75edaeea1",
+    "bytes": 60630
+  },
+  "archived_evaluation/protein_free/017_protein.pdb": {
+    "sha256": "947a38752cf1907c814326cedee8cb599caeb8d8459e7eb5609a038b984b0b5c",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/010.fasta": {
+    "sha256": "5357771f387533f0e1152eccafe67868ed58820e393ae9195baa4c7e7e81b466",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/025_protein.pdb": {
+    "sha256": "2f1e6e34ed060d98e227d822bfc1e669898abec9b6914713cc9d62a23b788870",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/029.fasta": {
+    "sha256": "3f164518ae6778b8cad76ec3629a84f78e7cefe5dc520e542789cd461339ab16",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/012_protein.pdb": {
+    "sha256": "42c2b866e650dca7a49410255b31371b93a0860430dcee65cbb74d4c164a4e8f",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/001_raw.npz": {
+    "sha256": "aca3bcfc841673e24a16500447b22efecc82047f4cc71fde8022b37c0a0baa47",
+    "bytes": 6333
+  },
+  "archived_evaluation/protein_free/011_raw.npz": {
+    "sha256": "49afd8010003302984f268fdb0e26b14ef1bd4d0d5fd07c0fbda936e64539abc",
+    "bytes": 6333
+  },
+  "archived_evaluation/protein_free/002_complex.pdb": {
+    "sha256": "4d0ba8b56ddfe4208b5944a1235a9e1f1cd43f1c1eb6b677894ed323d029b02a",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/003_esmfold.pdb": {
+    "sha256": "a24355ed646e44aabd025973dd643fe2c7fd5c907f1cdfd1885f0c19141ed86d",
+    "bytes": 66057
+  },
+  "archived_evaluation/protein_free/014.fasta": {
+    "sha256": "773247babfda63248a7f516716ffc03df84dbdc9843764e09cdeb766161798f8",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/030.fasta": {
+    "sha256": "c2f1f60b1b8143876bb651266005a102e2db20900706a051ab8cf9fa8d723305",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/020_protein.pdb": {
+    "sha256": "2844fe3514ad1f1c654ee1bf7892998231de8e0effe5e773ad530ed916f1d26d",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/030_complex.pdb": {
+    "sha256": "96eb90d81cc628e59d1fdf1d135de6b9597b1edf9bf048064bfdc22eb91732af",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/031_esmfold.pdb": {
+    "sha256": "ccc720fcf6a8eec20652029c4bd361c804ea94ec8d4c70cb22f9d478b172e922",
+    "bytes": 64680
+  },
+  "archived_evaluation/protein_free/diversity_metrics.json": {
+    "sha256": "819be9050ad2459c97861ca63a817af385ba7732cdd230ef6b32e331bd3b6054",
+    "bytes": 67612
+  },
+  "archived_evaluation/protein_free/025_complex.pdb": {
+    "sha256": "898bceedbd89bcb0bb29c4f6c2626e496d2963d948973aece82ccf573ac1d64d",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/024_esmfold.pdb": {
+    "sha256": "c1125073c6c68ffa9498f002b3275567763af60b94766e5e837a7203005d6682",
+    "bytes": 63870
+  },
+  "archived_evaluation/protein_free/018_raw.npz": {
+    "sha256": "d95e8ff1d8ca4b5175c9dae417e1f446daa0d7a68a25d8f6dccc795cc4640c64",
+    "bytes": 6328
+  },
+  "archived_evaluation/protein_free/008_raw.npz": {
+    "sha256": "7e6515fc22d46f6890cc92ab6abf1622407d8f8804d3d702acbcdb632cfd0310",
+    "bytes": 6320
+  },
+  "archived_evaluation/protein_free/017_complex.pdb": {
+    "sha256": "4506b452a25373d87a6191ce4d6825d643f3a545433def6195cba654cbf6e15f",
+    "bytes": 30409
+  },
+  "archived_evaluation/protein_free/029_protein.pdb": {
+    "sha256": "a0f0113eff93c352704c5f48654724f964336c8736c43eb8026dd7fe826c3abd",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/016_esmfold.pdb": {
+    "sha256": "89de7c9b6c8d54377ed06bce92e6f2ad8ca5915fec6647ebb5982b2472d32eaf",
+    "bytes": 65976
+  },
+  "archived_evaluation/protein_free/016.fasta": {
+    "sha256": "0a3e2f7659d41f6286812d5166e2a70e3e7858fec72600d1c1f0c09038f1062f",
+    "bytes": 114
+  },
+  "archived_evaluation/protein_free/007_protein.pdb": {
+    "sha256": "457d6b18a1e023212f8129fa2041c2cea73dd2068579a2141c197d4990c6328a",
+    "bytes": 30399
+  },
+  "archived_evaluation/protein_free/027_raw.npz": {
+    "sha256": "edbbd7c23c699443ce173315031c5cc5c275dabc526b493863c4a0651a7601d4",
+    "bytes": 6320
+  },
+  "paper/data/task_success_source_data.csv": {
+    "sha256": "89143f580b4e4c22c3dcb842698b962b264820dbd1056b36730b3716a39e6239",
+    "bytes": 383
+  },
+  "paper/data/training_protocol.json": {
+    "sha256": "0d5679b1bcafc1bf04ac1a0c52821641a50663920c3f94683d12c3d2f7bff36d",
+    "bytes": 4078
+  },
+  "paper/data/caption_audit.json": {
+    "sha256": "2e4f239a341101fa79a325c4d612c4e42f7824e2e4204419d7078a8c348ae121",
+    "bytes": 1554
+  },
+  "paper/data/pairwise_sequence_identity.csv": {
+    "sha256": "d37b1004e143e0fbd95cbf7464cc3e6a43331e74ba56f41c164bc34c2e9d391a",
+    "bytes": 14920
+  },
+  "paper/data/size_context_source_data.csv": {
+    "sha256": "3d0f6da9992d4dc267b7a6f19156648b6598103a7266e02f84f6ee41abbaccb0",
+    "bytes": 418
+  },
+  "paper/data/nearest_project_training_sequence.csv": {
+    "sha256": "b88308558299f399d64b2f15f7799f3e670cafec9f389279206e6aa2e3b711d1",
+    "bytes": 1870
+  },
+  "paper/data/prompt_metrics.json": {
+    "sha256": "bb9dcf64ebfa8c0834a7f652e1ae0cb782466a2b08dfc24e309b980f02bdc4ff",
+    "bytes": 8856
+  },
+  "paper/data/diversity_summary.json": {
+    "sha256": "4b894cce49b928f3391f9bca13686009abf734e7c171e5902d482f6d402cf0fc",
+    "bytes": 1384
+  },
+  "paper/assets/protein_overlay_007.png": {
+    "sha256": "51443b0fd4d751df87b024f18befbbc73154d79d5d6c094fa952bfe9e217fc3a",
+    "bytes": 292288
+  },
+  "paper/assets/protein_overlay_000.png": {
+    "sha256": "bc6ce90f3d5321bb8250cd7ab17dc09ec66829b13077d6d179b8fefaa0f7121c",
+    "bytes": 391541
+  },
+  "paper/assets/ligand_free_001.png": {
+    "sha256": "9bf38b28af5309cc6919a20c103c895657f5571b0040a9aa9335e30567b3f917",
+    "bytes": 72449
+  }
+}

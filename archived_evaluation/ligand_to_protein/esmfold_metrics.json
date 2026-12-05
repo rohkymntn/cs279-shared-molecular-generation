@@ -1,0 +1,208 @@
+{
+  "protocol": {
+    "model": "facebook/esmfold_v1",
+    "revision": "75a3841ee059df2bf4d56688166c8fb459ddd97a",
+    "criterion": "scRMSD < 2 A AND mean pLDDT >= 70",
+    "device": "cuda",
+    "esm_precision": "float16",
+    "folding_trunk_precision": "float32",
+    "scope": "Monomer sequence/backbone self-consistency; binder affinity is not measured",
+    "attempts": 16,
+    "generated_sequences": 16,
+    "missing_sequences_count_as_failure": true,
+    "limit": null,
+    "sequence_source": "Model-generated sequence; no inverse-folding redesign",
+    "native_structure_control": false,
+    "scTM": "TM-align, normalized by generated sequence length",
+    "tmtools_version": "0.3.0"
+  },
+  "threshold_counts": {
+    "attempts": 16,
+    "completed_refolds": 16,
+    "scRMSD_under_2A": 8,
+    "scTM_at_least_0_5": 15,
+    "pLDDT_at_least_70": 14,
+    "scRMSD_under_2A_and_pLDDT_at_least_70": 8
+  },
+  "missing_sequences": 0,
+  "successes": 8,
+  "joint_geometry_and_refolding_successes": 8,
+  "per_attempt": [
+    {
+      "attempt": 0,
+      "reference": "pl_7QTY_FAD_0",
+      "success": false,
+      "scRMSD_A": 11.276948160319657,
+      "scTM": 0.6206196715739173,
+      "mean_pLDDT": 76.99868083000183,
+      "raw_sha256": "bd6567880efdf25294755bd17dc599c0aa269113378f5abe3ccac547da930865",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 1,
+      "reference": "pl_4RZJ_NAG_0",
+      "success": true,
+      "scRMSD_A": 1.847221867596401,
+      "scTM": 0.8679386182481394,
+      "mean_pLDDT": 79.93995547294617,
+      "raw_sha256": "683e2cb2e185bc7a2ff57085e8b7e836266b78881f9126a36822090d03b72124",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 2,
+      "reference": "pl_3A5N_ATP_1",
+      "success": false,
+      "scRMSD_A": 2.9779087852742885,
+      "scTM": 0.8157225858909731,
+      "mean_pLDDT": 85.5415940284729,
+      "raw_sha256": "e67542bca02976d727c8333296de310088b754d8f427be68a27c582a4bd59973",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 3,
+      "reference": "pl_5ZAG_94I_0",
+      "success": false,
+      "scRMSD_A": 2.813574102025857,
+      "scTM": 0.7207800666078853,
+      "mean_pLDDT": 85.97474098205566,
+      "raw_sha256": "f4b274fc830519a224e5428aef93a4eb4c0302d56b095c14883c5f2adc93ae52",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 4,
+      "reference": "pl_7BBN_GDP_0",
+      "success": false,
+      "scRMSD_A": 2.386093385555805,
+      "scTM": 0.7876888096988393,
+      "mean_pLDDT": 82.68150091171265,
+      "raw_sha256": "9f87b6a7c558a626a7538841630360984bf420744dde488ff8d187ba3d8d9498",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 5,
+      "reference": "pl_9H0G_SAH_0",
+      "success": false,
+      "scRMSD_A": 4.376054848945997,
+      "scTM": 0.5904773693783228,
+      "mean_pLDDT": 78.93422842025757,
+      "raw_sha256": "f29efe8a7df137bae9ec553c69a84d95b990cd51e8446255fd1b9461c48fe90f",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 6,
+      "reference": "pl_6DBK_G5D_0",
+      "success": true,
+      "scRMSD_A": 1.2403905937968165,
+      "scTM": 0.8986485456340755,
+      "mean_pLDDT": 78.23523283004761,
+      "raw_sha256": "1b361981d83735cb19e955548bfba3bd9b4977d4fafb5820c971fb6d5d7059fd",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 7,
+      "reference": "pl_2PYS_MAN_0",
+      "success": true,
+      "scRMSD_A": 1.1985337910703056,
+      "scTM": 0.9057523089937827,
+      "mean_pLDDT": 89.32312726974487,
+      "raw_sha256": "37e2a5a03d16e3e67369e9192074cfa6825edb26ae23276424a5894ff80d714d",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 8,
+      "reference": "pl_1Q3E_PCG_1",
+      "success": true,
+      "scRMSD_A": 1.7268814778764088,
+      "scTM": 0.8467533872278348,
+      "mean_pLDDT": 80.02017736434937,
+      "raw_sha256": "267acb2e041778c298571e39216b4a73cbc9bc987e41b0e8d3c641a03f256a6e",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 9,
+      "reference": "pl_2WJU_GSH_0",
+      "success": true,
+      "scRMSD_A": 1.3693053486867774,
+      "scTM": 0.8765437791892272,
+      "mean_pLDDT": 85.48095226287842,
+      "raw_sha256": "495f56bc0710259a1d7fab73ab55d699eab303c75249214734d3307d4b774427",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 10,
+      "reference": "pl_7MS6_ZPV_0",
+      "success": false,
+      "scRMSD_A": 3.5626338388303656,
+      "scTM": 0.6334767122235162,
+      "mean_pLDDT": 81.41419291496277,
+      "raw_sha256": "f46c86db135f86600638eee62692ceb3d6e02e043a4582d4cfbd8a107b00283d",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 11,
+      "reference": "pl_4O7Z_5GP_0",
+      "success": true,
+      "scRMSD_A": 1.6642242252915347,
+      "scTM": 0.8402288894980751,
+      "mean_pLDDT": 71.84755206108093,
+      "raw_sha256": "0b9b247960abd5bb02a6b0e8ec868835445eb1dc6eaf267873f1274c71ffccb2",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 12,
+      "reference": "pl_8TG4_9SO_0",
+      "success": true,
+      "scRMSD_A": 1.27177218449597,
+      "scTM": 0.8935680339410963,
+      "mean_pLDDT": 91.1922812461853,
+      "raw_sha256": "023d3327126228e7416bfa970149edee62055b44718852a451ff0ba22ce4ac6e",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    },
+    {
+      "attempt": 13,
+      "reference": "pl_9KFF_GDP_1",
+      "success": false,
+      "scRMSD_A": 7.61619983194191,
+      "scTM": 0.4441745103164949,
+      "mean_pLDDT": 54.711055755615234,
+      "raw_sha256": "cad4f8565a0913310e9eee9f6f6abe2e9822b30adaa93b2197193614d39d0cc5",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 14,
+      "reference": "pl_9BHP_ZNI_0",
+      "success": false,
+      "scRMSD_A": 3.184115907341015,
+      "scTM": 0.6906411763967354,
+      "mean_pLDDT": 63.93846273422241,
+      "raw_sha256": "e45f1964e17c02a4ea091df7cbef92eb2fdd3264a6cf775ba2711e82860856d4",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": false
+    },
+    {
+      "attempt": 15,
+      "reference": "pl_5VXE_CER_2",
+      "success": true,
+      "scRMSD_A": 1.09387225816937,
+      "scTM": 0.9187948974381932,
+      "mean_pLDDT": 71.11358046531677,
+      "raw_sha256": "7fdb863204763c39d5a03cb01b0d34f8b7fdce66ebd1ff2d9ac6ba3932c814c1",
+      "raw_backbone_valid": true,
+      "joint_geometry_and_refolding_success": true
+    }
+  ]
+}

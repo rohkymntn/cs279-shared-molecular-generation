@@ -1,0 +1,13 @@
+stage,size,context,attempts,connected,chemistry_geometry,full_receptor_joint
+Before,small,none,16,9,8,
+Before,small,correct,16,0,0,0
+Before,small,wrong,16,0,0,
+Before,large,none,16,2,2,
+Before,large,correct,16,0,0,0
+Before,large,wrong,16,0,0,
+After,small,none,16,15,13,
+After,small,correct,16,8,7,0
+After,small,wrong,16,7,5,
+After,large,none,16,5,1,
+After,large,correct,16,3,1,0
+After,large,wrong,16,1,1,

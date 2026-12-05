@@ -1,0 +1,674 @@
+[
+  {
+    "attempt": 0,
+    "seed": 4000,
+    "reference": "ppi_7DP2_0_1",
+    "source_group": "7DP2",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: CRYSTAL STRUCTURE OF FMN AND NADPH-DEPENDENT NITROREDUCTASE NFNB MUTANT Y88F DERIVED FROM SPHIGOPYXIS SP. STRAIN HMH",
+    "context_unchanged": true,
+    "sequence": "AARAAALAAALAAAAAAAAALAALPAAERAALAAALAAVAAAAAAGDAAALAAAAAALAAALAAAAAAAAAAGDAATAAAYAALAAALAAAAAAAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3552601337432861,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 15.159887313842773,
+    "interface": {
+      "minimum_distance_A": 7.091565132141113,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 0
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 1,
+    "seed": 4000,
+    "reference": "ppi_8I82_0_1",
+    "source_group": "8I82",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: CRYSTAL STRUCTURE OF CPH001-D189N IN COMPLEX WITH CMN IIA",
+    "context_unchanged": true,
+    "sequence": "KEKEEELKKKKEELEKKLEELKKKAEELGKIALETGDEELAKKAEEIYKFLVEAEKELEEAEKELEKLKKEGKEEEGIELLKKKLEEIEKKLKELE",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606143236160278,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3087600469589233,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 16.489437103271484,
+    "interface": {
+      "minimum_distance_A": 3.229701280593872,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 43
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 2,
+    "seed": 4000,
+    "reference": "ppi_2WJU_0_1",
+    "source_group": "2WJU",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: GLUTATHIONE TRANSFERASE A2-2 IN COMPLEX WITH GLUTATHIONE",
+    "context_unchanged": true,
+    "sequence": "SEEKKKIVLIGLALIELGGTKEEKEKALKIGEELIKKYNAEEEVEELKKELEELKKLPEEEAKKKLEEIKKKGLEAYAEYLKELGKKLGIEVTILK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.32657790184021,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 14.185373306274414,
+    "interface": {
+      "minimum_distance_A": 2.4850754737854004,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 74
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 3,
+    "seed": 4000,
+    "reference": "ppi_3EQ5_0_1",
+    "source_group": "3EQ5",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: CRYSTAL STRUCTURE OF FRAGMENT 137 TO 238 OF THE HUMAN SKI-LIKE PROTEIN",
+    "context_unchanged": true,
+    "sequence": "AVAAAAAAAEAALAALAPTLPPELLARLRAVLDLLRAAAEATDPAAAGALLAAALAGLEALAAEAEALAATDPALAPLAAALRALAAAVRAALAAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606143236160278,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300001382827759,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3415559530258179,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.17302417755127,
+    "interface": {
+      "minimum_distance_A": 3.331451416015625,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 22
+    },
+    "batch_first_attempt": 0,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 4,
+    "seed": 4004,
+    "reference": "ppi_1SB2_0_1",
+    "source_group": "1SB2",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: HIGH RESOLUTION STRUCTURE DETERMINATION OF RHODOCETIN",
+    "context_unchanged": true,
+    "sequence": "AEEVLKKLEEIIEKLKKAKETADVVIYYGTEEKKKEAEKLKKILEALGAKVEVVEINEKELEKLLEELKEEAKKEGKSEEEVEKILKEIEKKLKEI",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606143236160278,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.317561149597168,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 17.01191520690918,
+    "interface": {
+      "minimum_distance_A": 3.2144408226013184,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 56
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 5,
+    "seed": 4004,
+    "reference": "ppi_5ENR_0_3",
+    "source_group": "5ENR",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: MBX3135 BOUND STRUCTURE OF BACTERIAL EFFLUX PUMP.",
+    "context_unchanged": true,
+    "sequence": "SKLEELKKKLEKLKELLKDPSKLPEVAKELEKLLKELEKDPELKELLKELAKLLAEAAAKDPSLKPLVAKALKNIKDPALGGGAKKALEKAKKALK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3076350688934326,
+        "fraction_in_range": 0.9789473684210527
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 15.452258110046387,
+    "interface": {
+      "minimum_distance_A": 1.4860481023788452,
+      "atom_pairs_under_1_5A": 1,
+      "atom_pairs_under_5A": 145
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 6,
+    "seed": 4004,
+    "reference": "ppi_9BHP_0_1",
+    "source_group": "9BHP",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: CRYSTAL STRUCTURE OF KRAS G12C IN A TRANSITION STATE MIMETIC COMPLEX WITH CYPA AND RMC-7977",
+    "context_unchanged": true,
+    "sequence": "KAIIIVTGGGGKGGAEGLKELAEELKKKGIEEITVIGDKGGAKAAEEAKKLGVDIKVEPLDRPLTPEELKKILEEAKKKAEELEKEGKKAEVIVIG",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.460614562034607,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3214263916015625,
+        "fraction_in_range": 0.9789473684210527
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.760453224182129,
+    "interface": {
+      "minimum_distance_A": 2.6621904373168945,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 44
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 7,
+    "seed": 4004,
+    "reference": "ppi_6PEJ_0_1",
+    "source_group": "6PEJ",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: STRUCTURE OF SORBITOL DEHYDROGENASE FROM SINORHIZOBIUM MELILOTI 1021 BOUND TO SORBITOL",
+    "context_unchanged": true,
+    "sequence": "PLSLELLLRLLAVLGLLLGLLGNLLLRLLLSRPELPLPREVGVGVGLALGLLALRRAGEAGIALDRLVVRGPPAVAEALRALAERLTGAPIEVEVR",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300001382827759,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3319545984268188,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 17.498674392700195,
+    "interface": {
+      "minimum_distance_A": 4.51500129699707,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 2
+    },
+    "batch_first_attempt": 4,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 8,
+    "seed": 4008,
+    "reference": "ppi_3ALU_0_1",
+    "source_group": "3ALU",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: CRYSTAL STRUCTURE OF CEL-IV COMPLEXED WITH RAFFINOSE",
+    "context_unchanged": true,
+    "sequence": "AAAAAALAAALAACLAAAAAAAPGATLTLTLTVPADLAAEVTAALTAALAALAAATGGTLTTTTDGNTTTLTLTVGDNTLTVTITVVTYDPNAVYP",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3244138956069946,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 15.70247745513916,
+    "interface": {
+      "minimum_distance_A": 3.41473126411438,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 11
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 9,
+    "seed": 4008,
+    "reference": "ppi_6ZMC_0_1",
+    "source_group": "6ZMC",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: STRUCTURE OF THE TRNA-MONOOXYGENASE ENZYME MIAE FROZEN UNDER 2000 BAR USING THE HIGH PRESSURE FREEZING METHOD",
+    "context_unchanged": true,
+    "sequence": "MPSLEELLAALRERLAAAAALSPEERRAALRELAAELRALAEELEALAAATGDPELAALAGGLRALALALEAETLTEEEKKKLEEEGKKLEEELKK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3280584812164307,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 17.371013641357422,
+    "interface": {
+      "minimum_distance_A": 2.9140114784240723,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 47
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 10,
+    "seed": 4008,
+    "reference": "ppi_7BBN_1_2",
+    "source_group": "7BBN",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: CRYSTAL STRUCTURE OF AN ANCIENT SEQUENCE-RECONSTRUCTED ELONGATION FACTOR TU (NODE 317)",
+    "context_unchanged": true,
+    "sequence": "LRERLAALRARLAAAGITLGGVGVGVLGGGDRSVVVREGRLTVTGDPAAYAALRAELAPLLAELRADPRLRRREVTDPAEVAAGRARLAAALAARA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606143236160278,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3147865533828735,
+        "fraction_in_range": 0.9789473684210527
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 18.2939395904541,
+    "interface": {
+      "minimum_distance_A": 0.4415743947029114,
+      "atom_pairs_under_1_5A": 25,
+      "atom_pairs_under_5A": 811
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 11,
+    "seed": 4008,
+    "reference": "ppi_4TZG_1_3",
+    "source_group": "4TZG",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: CRYSTAL STRUCTURE OF ECGP123, AN EXTREMELY THERMOSTABLE GREEN FLUORESCENT PROTEIN",
+    "context_unchanged": true,
+    "sequence": "KKLEEAKKKAEEALEKAEKGEKVVVTVEVDSEEEAKELAEYVKELAKKKGAEVVESESTISLPGEKPVKVLTVTILLKDENGKVKGVAVLTVTVKE",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3167173862457275,
+        "fraction_in_range": 0.9789473684210527
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 14.03261947631836,
+    "interface": {
+      "minimum_distance_A": 4.199065685272217,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 1
+    },
+    "batch_first_attempt": 8,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 12,
+    "seed": 4012,
+    "reference": "ppi_2PYS_0_1",
+    "source_group": "2PYS",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: CRYSTAL STRUCTURE OF A FIVE SITE MUTATED CYANOVIRIN-N WITH A MANNOSE DIMER BOUND AT 1.8 A RESOLUTION",
+    "context_unchanged": true,
+    "sequence": "APVTLADGETSTTVDSNGTVTVTSKRTVPGGGTRTVTTTTTGTANGTTVTTTTTVTGSDTFTLPAPVAPAGATYTTTTTVTDADGTVLSTTTTTYK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3527415990829468,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 1,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": false,
+    "radius_of_gyration_A": 14.431941986083984,
+    "interface": {
+      "minimum_distance_A": 2.4974069595336914,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 34
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 13,
+    "seed": 4012,
+    "reference": "ppi_1IND_0_1",
+    "source_group": "1IND",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: HOW THE ANTI-(METAL CHELATE) ANTIBODY CHA255 IS SPECIFIC FOR THE METAL ION OF ITS ANTIGEN: X-RAY STRUCTURES FOR TWO FAB'(SLASH)HAPTEN COMPLEXES WITH DIFFERENT METALS IN THE CHELATE",
+    "context_unchanged": true,
+    "sequence": "APVARVTVVRVSDAPADRAAAAAALASLPGGALVVEVAPGDTLTLDLRGGGGVAVVVPDTLPAAALAAALAAIEAAARAAGVGVDLTVVDAAAAAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3383885622024536,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.206013679504395,
+    "interface": {
+      "minimum_distance_A": 0.2442651093006134,
+      "atom_pairs_under_1_5A": 6,
+      "atom_pairs_under_5A": 352
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 14,
+    "seed": 4012,
+    "reference": "ppi_7BGP_0_1",
+    "source_group": "7BGP",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: CRYSTAL STRUCTURE OF MG-132 COVALENTLY BOUND TO THE MAIN PROTEASE (3CLPRO/MPRO) OF SARS-COV-2 IN ABSENCE OF DTT.",
+    "context_unchanged": true,
+    "sequence": "KVVIKPGDEESLKKAKEAIEKYKKGEIKEIELIVDGKVPEELLPEIEELVKKKIEELKKKAEEAKKKGLPELAAKYEGLAEELEKKLKELKEKLKK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606143236160278,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300000190734863,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3287724256515503,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 15.656798362731934,
+    "interface": {
+      "minimum_distance_A": 3.452468156814575,
+      "atom_pairs_under_1_5A": 0,
+      "atom_pairs_under_5A": 27
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 15,
+    "seed": 4012,
+    "reference": "ppi_2PJ1_0_1",
+    "source_group": "2PJ1",
+    "task": "protein_to_protein",
+    "prompt": "Design a protein binding partner. Experimental complex context: CRYSTAL STRUCTURE OF ACTIVATED PORCINE PANCREATIC CARBOXYPEPTIDASE B (3-AMINOMETHYL-PHENYL)-[((R)-1-BENZYLOXYCARBONYLAMINO-2-METHYL- PROPYL)-HYDROXY-PHOSPHINOYLOXY]-ACETIC ACID COMPLEX",
+    "context_unchanged": true,
+    "sequence": "DEKVKKLAEEYAKKAYEKAKKAAEEGKPAVITYGEGEIGEAAKKGVEEAKKKLEEYAKKTGKKAPEIKVIPYGIGPNGEEAGKAGGEGLKKLGIEV",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2300001382827759,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3130587339401245,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 14.610647201538086,
+    "interface": {
+      "minimum_distance_A": 0.424700528383255,
+      "atom_pairs_under_1_5A": 25,
+      "atom_pairs_under_5A": 755
+    },
+    "batch_first_attempt": 12,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  }
+]

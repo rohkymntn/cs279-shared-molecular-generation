@@ -1,0 +1,328 @@
+{
+  "protocol": {
+    "created_epoch": 1796324441.9025989,
+    "checkpoint": "runs/shared-full-joint-20261118_artifacts/weights.pt",
+    "checkpoint_sha256": "4bbfbc4bd33c686f74be4f5ee7efea6c122ef3550715d59024b651ad43fb6fe6",
+    "branch": "MultiFlow-derived shared spatial transformer; original DiT is a separate branch",
+    "prompts": {
+      "protein": {
+        "helix": "Generate a mainly alpha-helical protein.",
+        "sheet": "Generate a mainly beta-sheet protein.",
+        "empty": ""
+      },
+      "ligand": {
+        "oxygen": "Generate a small molecule with 9 heavy atoms: 7 C, 2 O.",
+        "nitrogen": "Generate a small molecule with 9 heavy atoms: 7 C, 2 N.",
+        "carbon": "Generate a small molecule with 9 heavy atoms: 9 C.",
+        "empty": ""
+      }
+    },
+    "protein_count": 8,
+    "ligand_count": 16,
+    "protein_length": 96,
+    "ligand_heavy_atoms": 9,
+    "seeds": {
+      "protein": [
+        91000,
+        91001,
+        91002,
+        91003,
+        91004,
+        91005,
+        91006,
+        91007
+      ],
+      "ligand": [
+        92000,
+        92001,
+        92002,
+        92003,
+        92004,
+        92005,
+        92006,
+        92007,
+        92008,
+        92009,
+        92010,
+        92011,
+        92012,
+        92013,
+        92014,
+        92015
+      ]
+    },
+    "sampling": {
+      "steps": 500,
+      "temperature": 0.1,
+      "sequence_noise": 20.0,
+      "bond_noise": 20.0,
+      "batch_size": 1,
+      "device": "cpu",
+      "readout": "legacy"
+    },
+    "matching": "Reset torch and numpy RNG to the same seed before every prompt; verify first noisy coordinates/frames/categories/bonds. The released purity sampler uses state-dependent binomial draws, so later RNG advancement may differ when prompts change sampled categories. Record this instead of assuming identical terminal RNG. Verify exact same-prompt replay separately.",
+    "primary_protein": "Per-seed contrast (H_helix-H_sheet + E_sheet-E_helix)/2 measured by PyDSSP on raw N/CA/C/O. Also report both directional contrasts and raw validity.",
+    "primary_ligand": "Exact element counts and count L1 error under matched versus swapped targets, including empty-prompt outputs scored against every target; total atom count fixed externally.",
+    "analysis": "All planned seeds retained; exact paired sign-flip test and paired bootstrap 95% CI for protein composite; descriptive per-target ligand adherence and paired aggregate error contrast. No sample selection by validity.",
+    "limits": "Coarse structure and composition control; no functional binding or enzyme claims. No energy relaxation or graph repair.",
+    "pilot_correction": "First seed had identical priors but different terminal RNG states; no model, prompt, seed or sampling settings were changed."
+  },
+  "protein": {
+    "composite": {
+      "n_pairs": 8,
+      "mean_difference": -0.010416666666666664,
+      "bootstrap_95_CI": [
+        -0.035156249999999986,
+        0.0039062499999999965
+      ],
+      "exact_signflip_two_sided_p": 0.875,
+      "positive_pairs": 2,
+      "negative_pairs": 2,
+      "ties": 4,
+      "per_pair": [
+        0.0,
+        0.0,
+        -0.09374999999999997,
+        -0.005208333333333315,
+        0.005208333333333315,
+        0.0,
+        0.0,
+        0.010416666666666657
+      ]
+    },
+    "helix_difference": {
+      "n_pairs": 8,
+      "mean_difference": -0.006510416666666664,
+      "bootstrap_95_CI": [
+        -0.036458333333333315,
+        0.011718749999999986
+      ],
+      "exact_signflip_two_sided_p": 1.0,
+      "positive_pairs": 4,
+      "negative_pairs": 1,
+      "ties": 3,
+      "per_pair": [
+        0.0,
+        0.0,
+        -0.10416666666666663,
+        0.010416666666666685,
+        0.01041666666666663,
+        0.010416666666666685,
+        0.0,
+        0.020833333333333315
+      ]
+    },
+    "sheet_difference": {
+      "n_pairs": 8,
+      "mean_difference": -0.014322916666666664,
+      "bootstrap_95_CI": [
+        -0.03515624999999999,
+        -0.0013020833333333356
+      ],
+      "exact_signflip_two_sided_p": 0.25,
+      "positive_pairs": 0,
+      "negative_pairs": 3,
+      "ties": 5,
+      "per_pair": [
+        0.0,
+        0.0,
+        -0.08333333333333331,
+        -0.020833333333333315,
+        0.0,
+        -0.010416666666666685,
+        0.0,
+        0.0
+      ]
+    },
+    "conditions": {
+      "helix": {
+        "n": 8,
+        "mean_helix_fraction": 0.5963541666666667,
+        "mean_sheet_fraction": 0.203125,
+        "raw_backbone_valid": 8
+      },
+      "sheet": {
+        "n": 8,
+        "mean_helix_fraction": 0.6028645833333333,
+        "mean_sheet_fraction": 0.18880208333333334,
+        "raw_backbone_valid": 8
+      },
+      "empty": {
+        "n": 8,
+        "mean_helix_fraction": 0.6223958333333334,
+        "mean_sheet_fraction": 0.17838541666666666,
+        "raw_backbone_valid": 8
+      }
+    },
+    "output_sensitivity": {
+      "mean_sequence_identity": 0.56640625,
+      "median_aligned_CA_RMSD_A": 1.8309041632542506,
+      "identical_coordinate_pairs": 0
+    }
+  },
+  "ligand": {
+    "conditions": {
+      "oxygen": {
+        "attempts": 16,
+        "exact_composition": 14,
+        "sanitizable": 16,
+        "connected_and_no_radicals": 13,
+        "exact_and_connected": 11,
+        "exact_and_raw_posebusters": 10
+      },
+      "nitrogen": {
+        "attempts": 16,
+        "exact_composition": 12,
+        "sanitizable": 15,
+        "connected_and_no_radicals": 14,
+        "exact_and_connected": 11,
+        "exact_and_raw_posebusters": 9
+      },
+      "carbon": {
+        "attempts": 16,
+        "exact_composition": 16,
+        "sanitizable": 8,
+        "connected_and_no_radicals": 8,
+        "exact_and_connected": 8,
+        "exact_and_raw_posebusters": 5
+      }
+    },
+    "target_matrix": {
+      "oxygen": {
+        "oxygen": {
+          "exact": 14,
+          "attempts": 16,
+          "mean_L1_error": 0.25
+        },
+        "nitrogen": {
+          "exact": 0,
+          "attempts": 16,
+          "mean_L1_error": 4.0
+        },
+        "carbon": {
+          "exact": 0,
+          "attempts": 16,
+          "mean_L1_error": 3.75
+        }
+      },
+      "nitrogen": {
+        "oxygen": {
+          "exact": 0,
+          "attempts": 16,
+          "mean_L1_error": 4.0
+        },
+        "nitrogen": {
+          "exact": 12,
+          "attempts": 16,
+          "mean_L1_error": 0.5
+        },
+        "carbon": {
+          "exact": 0,
+          "attempts": 16,
+          "mean_L1_error": 3.5
+        }
+      },
+      "carbon": {
+        "oxygen": {
+          "exact": 0,
+          "attempts": 16,
+          "mean_L1_error": 4.0
+        },
+        "nitrogen": {
+          "exact": 0,
+          "attempts": 16,
+          "mean_L1_error": 4.0
+        },
+        "carbon": {
+          "exact": 16,
+          "attempts": 16,
+          "mean_L1_error": 0.0
+        }
+      },
+      "empty": {
+        "oxygen": {
+          "exact": 1,
+          "attempts": 16,
+          "mean_L1_error": 2.125
+        },
+        "nitrogen": {
+          "exact": 0,
+          "attempts": 16,
+          "mean_L1_error": 3.375
+        },
+        "carbon": {
+          "exact": 0,
+          "attempts": 16,
+          "mean_L1_error": 3.0
+        }
+      }
+    },
+    "swapped_minus_matched_L1": {
+      "n_pairs": 16,
+      "mean_difference": 3.625,
+      "bootstrap_95_CI": [
+        3.375,
+        3.875
+      ],
+      "exact_signflip_two_sided_p": 3.0517578125e-05,
+      "positive_pairs": 16,
+      "negative_pairs": 0,
+      "ties": 0,
+      "per_pair": [
+        3.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        3.0
+      ]
+    },
+    "empty_minus_matched_L1": {
+      "n_pairs": 16,
+      "mean_difference": 2.583333333333333,
+      "bootstrap_95_CI": [
+        2.333333333333333,
+        2.9166666666666665
+      ],
+      "exact_signflip_two_sided_p": 3.0517578125e-05,
+      "positive_pairs": 16,
+      "negative_pairs": 0,
+      "ties": 0,
+      "per_pair": [
+        2.0,
+        2.6666666666666665,
+        2.6666666666666665,
+        4.666666666666666,
+        2.6666666666666665,
+        2.6666666666666665,
+        2.0,
+        2.6666666666666665,
+        2.6666666666666665,
+        2.6666666666666665,
+        2.0,
+        2.6666666666666665,
+        2.0,
+        2.6666666666666665,
+        2.6666666666666665,
+        2.0
+      ]
+    }
+  },
+  "matching_verified_pairs": 24,
+  "branch": "MultiFlow-derived shared model",
+  "evaluation_scope": "Raw generated secondary structure and elemental composition; protein refolding, functional binding and biochemical activity are unmeasured here",
+  "primary_Holm_adjusted_p": {
+    "protein_composite": 0.875,
+    "ligand_composition": 6.103515625e-05
+  }
+}

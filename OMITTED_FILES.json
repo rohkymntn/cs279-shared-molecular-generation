@@ -1,0 +1,18 @@
+{
+  "data/multimodal_qm9/cath_manifest.json": {
+    "bytes": 14930924,
+    "sha256": "78bdcd6b58e290391be9d484fab96b37f3976df5fab12b28e097c714cd9864f3"
+  },
+  "data/multimodal_qm9/complex_manifest.json": {
+    "bytes": 4057242,
+    "sha256": "84e0a370860049de0e21bbe117b7d6580fb7014dad8ea252f08e9aa0087ed786"
+  },
+  "data/multimodal_qm9/ligand_manifest.json": {
+    "bytes": 48531543,
+    "sha256": "83799ac14b9556e78a2ed2fd596a8b1c4213a11dbc0c0ca2bdb084b2faef3877"
+  },
+  "weights/shared_model.pt": {
+    "bytes": 101678181,
+    "sha256": "4bbfbc4bd33c686f74be4f5ee7efea6c122ef3550715d59024b651ad43fb6fe6"
+  }
+}

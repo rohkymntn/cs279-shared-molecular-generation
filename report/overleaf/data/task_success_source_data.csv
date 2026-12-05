@@ -1,0 +1,6 @@
+task,successes,attempts,criterion
+protein_free,29,32,Raw backbone and scRMSD < 2 A and pLDDT >= 70
+ligand_free,50,64,Connected chemistry and raw PoseBusters geometry
+protein_to_protein,4,16,Raw backbone and scRMSD < 2 A and pLDDT >= 70
+ligand_to_protein,8,16,Raw backbone and scRMSD < 2 A and pLDDT >= 70
+protein_to_ligand,0,16,Connected chemistry and raw PoseBusters geometry

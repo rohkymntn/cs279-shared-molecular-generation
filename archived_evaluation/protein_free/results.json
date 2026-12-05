@@ -1,0 +1,1186 @@
+[
+  {
+    "attempt": 0,
+    "seed": 4000,
+    "reference": "cath_3fg6.A_51_150",
+    "source_group": "3FG6",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.40.20.",
+    "context_unchanged": true,
+    "sequence": "SKLEEFAKKLLENFKKIIETTDEEEIKKNVKEIKELIDTLDISEEFKKKLYELLEKIEKTKDKEERKKLIKEIAKLIAEELPELKPYVEEIEKLLE",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3172636032104492,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.001540184020996,
+    "batch_first_attempt": 0,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 1,
+    "seed": 4000,
+    "reference": "cath_3aup.D_128_205",
+    "source_group": "3AUP",
+    "task": "protein_free",
+    "prompt": "Generate a mainly beta-sheet protein. CATH topology 2.40.70.",
+    "context_unchanged": true,
+    "sequence": "ATITITTTVTVTVSSDETSVTVTVTLTIDGKEYTLTLTNDGKTSTTEDPELNITFTYTSQKLKPGETHTMTLTSTNKNKNTTIVHNVNITAVEVPE",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3111661672592163,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 14.340568542480469,
+    "batch_first_attempt": 0,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 2,
+    "seed": 4000,
+    "reference": "cath_1gz2.A_3_142",
+    "source_group": "1GZ2",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.10.100.",
+    "context_unchanged": true,
+    "sequence": "SAAAVRAAVRARAAALGLAPETVARLLALADAALAGLSDEEIAALAAELLGVPPEVVREVVRLARTQSPEAIRARFAGDPELEALAWLFAEVEAAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299997806549072,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.328318476676941,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 11.616121292114258,
+    "batch_first_attempt": 0,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 3,
+    "seed": 4000,
+    "reference": "cath_2a90.A_21_81",
+    "source_group": "2A90",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.720.",
+    "context_unchanged": true,
+    "sequence": "EIEEKIKKLFEEALKELEKICKKLEEYPEVKEEAEELKKLVEEIKKNKDDIEKLKELIPKIKELLKKIQEKLPELKEEVEKVLKKLEEIEKLLEEL",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.325566053390503,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.798887252807617,
+    "batch_first_attempt": 0,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 4,
+    "seed": 4004,
+    "reference": "cath_1f6f.A_56_106",
+    "source_group": "1F6F",
+    "task": "protein_free",
+    "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.20.1250.",
+    "context_unchanged": true,
+    "sequence": "PLTVTHVHITLTAPDMTPEEAAAILADLKARLAAAAAGGDATTVVNVTLVYADGTTLTTSFTVPGAVAPEALAAVVAEVEAKYGITSTVTTSTETV",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.2975804805755615,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.191706657409668,
+    "batch_first_attempt": 4,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 5,
+    "seed": 4004,
+    "reference": "cath_3vcx.A_21_122",
+    "source_group": "3VCX",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.720.",
+    "context_unchanged": true,
+    "sequence": "APTTTTVTITVTENTTGTYTITVTTTSASGTTTTSATVTLNNATTTLTFTTTDTGTHTVTVTVTKGSTTTTKTTTLTNTDAGSTDVVTVVITYTAT",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3010960817337036,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 14.331686019897461,
+    "batch_first_attempt": 4,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 6,
+    "seed": 4004,
+    "reference": "cath_2kjz.A_22_144",
+    "source_group": "2KJZ",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.720.",
+    "context_unchanged": true,
+    "sequence": "EEELKNLILYYIAKLMKEKGITKEEALEELKKEFKDNPFLQELIEKIFEETKLSEEEIIKKGEEILKEIEKKIGKKLSLEEIKELIKKKAEELAKK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3282341957092285,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.33402156829834,
+    "batch_first_attempt": 4,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 7,
+    "seed": 4004,
+    "reference": "cath_3a7s.A_161_226",
+    "source_group": "3A7S",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.40.532.",
+    "context_unchanged": true,
+    "sequence": "MKEEIEKAIEELSKEYGIEVIDASKLAKTREEAEELARKIAKEKNKPVLLKIEENGKYSFILAVPQPDGSVEIEVLENVSPEEIKKKILERLEKLK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3028024435043335,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.363192558288574,
+    "batch_first_attempt": 4,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 8,
+    "seed": 4008,
+    "reference": "cath_5b1a.J_0_58",
+    "source_group": "5B1A",
+    "task": "protein_free",
+    "prompt": "Generate a with few regular secondary structures protein. CATH topology 4.10.91.",
+    "context_unchanged": true,
+    "sequence": "MKEKIKEEIEKAIEEAKKNPGETVTVEIEYEVKGTKEEFEKKVEEIKKYLEELAKKYNAKVTIEEKKEGNTVTITATLEIDGSTVIVKITIKYIEE",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3036946058273315,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.861838340759277,
+    "batch_first_attempt": 8,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 9,
+    "seed": 4008,
+    "reference": "cath_1v7m.V_6_151",
+    "source_group": "1V7M",
+    "task": "protein_free",
+    "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.20.1250.",
+    "context_unchanged": true,
+    "sequence": "AASEEGKKLLEELLAEAEAEPEEVREVTITTEEDGKTTTETFTATSRELAERIKEALKIEGKTVIISIDLPDGSTLVITIENKDGKTIISSELLLP",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.2982207536697388,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.82423210144043,
+    "batch_first_attempt": 8,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 10,
+    "seed": 4008,
+    "reference": "cath_1d0q.A_1_103",
+    "source_group": "1D0Q",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.90.580.",
+    "context_unchanged": true,
+    "sequence": "MKEEIEKLIKEIEKLAKEVVEKANLSEEEKKEFEKLVKELVELLKKLAKDPSKAEEALKIAKEVLELLKKALKDLSTLPEVKEKLKKLLEELKKKL",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3120297193527222,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.713052749633789,
+    "batch_first_attempt": 8,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 11,
+    "seed": 4008,
+    "reference": "cath_1kc6.C_119_256",
+    "source_group": "1KC6",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.40.600.",
+    "context_unchanged": true,
+    "sequence": "SAAARRERLAAAVRAVLAETPGITPEDAEEVAEVIRTSSLEEAARRLAELLIAAGLSPEEARALAERLRAALLAAGVPAEEAERMVAIILAAVEAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.30552339553833,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 11.722212791442871,
+    "batch_first_attempt": 8,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 12,
+    "seed": 4012,
+    "reference": "cath_3vpp.B_1_93",
+    "source_group": "3VPP",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.10.100.",
+    "context_unchanged": true,
+    "sequence": "MSLEEKLKEIKENAKYLSEETQKEIKEEIKKLFKELGLEEPPEGMSLEELIELLEKFYKETTDPEKKKKIEEFLEKLLKKLKEEVEKRKKEEELKK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.315758228302002,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.846123695373535,
+    "batch_first_attempt": 12,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 13,
+    "seed": 4012,
+    "reference": "cath_2ou3.A_1_161",
+    "source_group": "2OU3",
+    "task": "protein_free",
+    "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.10.3680.",
+    "context_unchanged": true,
+    "sequence": "SEKKEKVLEELKKIKEDKNSDIEVIIEEVKSKEEAEKKVEEVKKYVKENPDKKLIVLIASDLSEEEKKEILEKLKDLNVEVVVLPPEELKELKEKL",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.2928011417388916,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.014811515808105,
+    "batch_first_attempt": 12,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 14,
+    "seed": 4012,
+    "reference": "cath_2ogq.A_6_130",
+    "source_group": "2OGQ",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.1120.",
+    "context_unchanged": true,
+    "sequence": "MKEEEFEATKEELYKKLEELEKTLPESAKPAIEEIKKLIDERNIDEPVKVKIKEEYDEETNSTIIEIEIEFPDGSKIKITITLHEDGTVEIEVEEL",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.2980440855026245,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.031961441040039,
+    "batch_first_attempt": 12,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 15,
+    "seed": 4012,
+    "reference": "cath_4ehs.A_25_149",
+    "source_group": "4EHS",
+    "task": "protein_free",
+    "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.10.860.",
+    "context_unchanged": true,
+    "sequence": "SRLEELRRAAAAGEVRALAVTPADEPLLAEARALGVEVVVCGPDETPEEARARAEAALAAHPDRPVVLVARGPRAAEMAAVGAELAARRAAARAAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3357958793640137,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.476421356201172,
+    "batch_first_attempt": 12,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 16,
+    "seed": 4016,
+    "reference": "cath_4tzm.B_150_251",
+    "source_group": "4TZM",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.900.",
+    "context_unchanged": true,
+    "sequence": "GLSEEEKKVEEELLKFLEEKLPEIKKNPEKIEEFKEELLKKVDELIEKTGISPEKAKKIVEKVLEEVEKKYPELKEEIEELKKEIFEYLEKKEKEL",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3248658180236816,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.725704193115234,
+    "batch_first_attempt": 16,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 17,
+    "seed": 4016,
+    "reference": "cath_4rs1.A_23_112",
+    "source_group": "4RS1",
+    "task": "protein_free",
+    "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.20.1250.",
+    "context_unchanged": true,
+    "sequence": "EEREKKLEEALKKLEEAKKELKETGDIEKVVKLLEEALKLLKEANVPKELLEKVEKLLKEIKENKLPKEEILKKLEELEKELKEYKKKLKEEGLPG",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3220782279968262,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.965744018554688,
+    "batch_first_attempt": 16,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 18,
+    "seed": 4016,
+    "reference": "cath_3gvz.A_25_104",
+    "source_group": "3GVZ",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.60.60.",
+    "context_unchanged": true,
+    "sequence": "MEEEFKKIAEEIKKEIEEEIKKLTDGKVEVEVKFEGDSVVITVKVEGKLTEEQIKELEKKIKEILEKYDVESEVEVKKEKEGDKTVLTITIKLTKK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3039051294326782,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.304752349853516,
+    "batch_first_attempt": 16,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 19,
+    "seed": 4016,
+    "reference": "cath_3hzh.B_51_170",
+    "source_group": "3HZH",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.40.1550.",
+    "context_unchanged": true,
+    "sequence": "KGEEELKKKLEEELKKLPEDTIIVVGVKTEKLAKLILEVLKELNIKREVIVMIGKSKEELKEEAKKILEETGKPVVLITVEEKDGKWEIEVEILEP",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.300146460533142,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.562958717346191,
+    "batch_first_attempt": 16,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 20,
+    "seed": 4020,
+    "reference": "cath_3bxj.A_150_426",
+    "source_group": "3BXJ",
+    "task": "protein_free",
+    "prompt": "Generate a mainly beta-sheet protein. CATH topology 2.20.170, 1.10.506.",
+    "context_unchanged": true,
+    "sequence": "ACGEKALEEIAKLLAENPEILEKFIEELSKDPRLKELAEKLKKAKGNEEAIKKILKEYMKEKGISAEELIELIEKALKEINEEEMLKKLKEIKEKC",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299997806549072,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3061344623565674,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 11.903642654418945,
+    "batch_first_attempt": 20,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 21,
+    "seed": 4020,
+    "reference": "cath_1fjr.A_0_188",
+    "source_group": "1FJR",
+    "task": "protein_free",
+    "prompt": "Generate a mainly beta-sheet protein. CATH topology 2.30.160, 2.170.180.",
+    "context_unchanged": true,
+    "sequence": "MRERIRERFRALLEELLANPELSEEEIRARLRALVEELLAIPGVTVEEVEEEFEEVVAEMRAEHADDPEAQARIERIERIAREVLAEVRAELEAAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.316963791847229,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.087182998657227,
+    "batch_first_attempt": 20,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 22,
+    "seed": 4020,
+    "reference": "cath_1m4j.A_6_139",
+    "source_group": "1M4J",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.40.20.",
+    "context_unchanged": true,
+    "sequence": "MEEEEKLEKEIEELAKEAEKIEVPEELKKEVEELVEFIKKNIDNPELIEKKLREFLEKHPENADLYLALLYKEAKKLSPEELEKFKKALIKVRKEL",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299997806549072,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3075510263442993,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.19955825805664,
+    "batch_first_attempt": 20,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 23,
+    "seed": 4020,
+    "reference": "cath_2vy2.A_6_169",
+    "source_group": "2VY2",
+    "task": "protein_free",
+    "prompt": "Generate a mainly alpha-helical protein. CATH topology 1.10.4180.",
+    "context_unchanged": true,
+    "sequence": "MEEEIKKEEKKAIEEAFKEAAEKVKDIDPEIAKLLEKGKGKSEEEREKILKEIEEYAKKNPELKEKVEKIIEEIKKKIEEAKKKAEEKKKKEEELK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3285413980484009,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 14.965641975402832,
+    "batch_first_attempt": 20,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 24,
+    "seed": 4024,
+    "reference": "cath_1kps.C_3_159",
+    "source_group": "1KPS",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.10.110.",
+    "context_unchanged": true,
+    "sequence": "VSREEVRALLEELVEALKARGLTPEEVEKWVRENWEELVKEAGITDITEEEKEELVELFRLALEDPEAAAERIAARPDAERWARLLRVLLERLKAE",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299997806549072,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.310633897781372,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 11.870200157165527,
+    "batch_first_attempt": 24,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 25,
+    "seed": 4024,
+    "reference": "cath_2jys.A_7_98",
+    "source_group": "2JYS",
+    "task": "protein_free",
+    "prompt": "Generate a mainly beta-sheet protein. CATH topology 2.40.70.",
+    "context_unchanged": true,
+    "sequence": "MAAAQAKLNEVLAKLEAKDPEAAKELKKKIEALLEKLAKLSPEEAKKYGEKEVKKIVEEVKKKLNLPEEEVKELEEALKALLAERIANPEAKVTLP",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3163187503814697,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.372556686401367,
+    "batch_first_attempt": 24,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 26,
+    "seed": 4024,
+    "reference": "cath_4ww7.B_37_111",
+    "source_group": "4WW7",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.2380.",
+    "context_unchanged": true,
+    "sequence": "MKGKVIEIEVENATPEEIKKILLEEAKKLYPEKAEEVEEKIAKVKLEESDEPKVYVLELENGELKFSSFKATEEEIEKIKKEAEEKGIDVVIVKVK",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3006497621536255,
+        "fraction_in_range": 0.9894736842105263
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.457296371459961,
+    "batch_first_attempt": 24,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 27,
+    "seed": 4024,
+    "reference": "cath_4rs6.A_26_239",
+    "source_group": "4RS6",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.1120.",
+    "context_unchanged": true,
+    "sequence": "MEEIEKELEKETDLEELKELLVKLLEEFAKKTKNKELAEKLKEMAKKIKESDPEGILKEIKEAKKLIEEDKEISEEEKEKILKILDKAEEKIKKEL",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.313836693763733,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.19147777557373,
+    "batch_first_attempt": 24,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 28,
+    "seed": 4028,
+    "reference": "cath_4yli.E_6_155",
+    "source_group": "4YLI",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.10.100.",
+    "context_unchanged": true,
+    "sequence": "MTKIKITVNSEKLLALLKEAAEKLDDPELAKLILENTTLVPGPEADAYRVTVTDEKGSKEFIIPNDPEELLKKLKEIVEEIKKEGVKEATITISPI",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3069748878479004,
+        "fraction_in_range": 0.9789473684210527
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.12360954284668,
+    "batch_first_attempt": 28,
+    "index_in_batch": 0,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 29,
+    "seed": 4028,
+    "reference": "cath_2dyu.A_12_334",
+    "source_group": "2DYU",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.60.110.",
+    "context_unchanged": true,
+    "sequence": "SRAERLALLREAAAEAVAAGLSPEEALALVAARLRAAAAARGLPPLSPEAVRAEVAALAREYLAARGVELADDASDAEITARFLAAAAAEAAAAAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3370137214660645,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.772581100463867,
+    "batch_first_attempt": 28,
+    "index_in_batch": 1,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 30,
+    "seed": 4028,
+    "reference": "cath_2drv.A_1_65",
+    "source_group": "2DRV",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.30.1960.",
+    "context_unchanged": true,
+    "sequence": "TVTLTLTLPGFSPEEAERLAAAVAAAAPGATVTLEVPPGAPPVLRLTLAPEDLAAARAAMRAAAAEIDPARAAELAARLDAAAAAAEAAAAAAAAA",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.322175145149231,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 13.065558433532715,
+    "batch_first_attempt": 28,
+    "index_in_batch": 2,
+    "inference_batch_size": 4
+  },
+  {
+    "attempt": 31,
+    "seed": 4028,
+    "reference": "cath_3b49.A_7_211",
+    "source_group": "3B49",
+    "task": "protein_free",
+    "prompt": "Generate a mixed alpha and beta protein. CATH topology 3.20.80.",
+    "context_unchanged": true,
+    "sequence": "MGEKLLEILEEAIKLLEEGKSFEEIEKELKKLAKEKFDDPEEQEKIEKIIDLILEKLKGKSREEQIELLKKLLEELKKLIEEGKEITLEEIEKLLE",
+    "finite": true,
+    "peptide_planarity_fraction": 1.0,
+    "bond_checks": {
+      "N_CA": {
+        "mean_A": 1.4606142044067383,
+        "fraction_in_range": 1.0
+      },
+      "CA_C": {
+        "mean_A": 1.5260000228881836,
+        "fraction_in_range": 1.0
+      },
+      "C_O": {
+        "mean_A": 1.2299998998641968,
+        "fraction_in_range": 1.0
+      },
+      "peptide_CN": {
+        "mean_A": 1.3101989030838013,
+        "fraction_in_range": 1.0
+      }
+    },
+    "nonlocal_CA_clashes": 0,
+    "nonlocal_backbone_atom_clashes_under_1_5A": 0,
+    "backbone_valid": true,
+    "radius_of_gyration_A": 12.43276596069336,
+    "batch_first_attempt": 28,
+    "index_in_batch": 3,
+    "inference_batch_size": 4
+  }
+]
